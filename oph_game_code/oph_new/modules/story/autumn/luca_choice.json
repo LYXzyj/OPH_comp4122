@@ -1,0 +1,127 @@
+{
+ "start": {
+  "speaker": "narrator",
+  "background": "14",
+  "text": "There's no practice today. Luca needs to stop by his university, so you volunteer to tag along. You had no idea what you'd find.",
+  "next": "start1"
+ },
+ "start1": {
+  "speaker": "player",
+  "background": "14",
+  "text": "Luca Balsa! You never said you went to the best university in the country! Or that you work in THIS lab!",
+  "next": "start2"
+ },
+ "start2": {
+  "speaker": "Luca",
+  "background": "14",
+  "text": "(He opens the lab door.) You never asked.",
+  "next": "start3"
+ },
+ "start3": {
+  "speaker": "player",
+  "background": "14",
+  "text": "Of course. Genius boy.",
+  "next": "start4"
+ },
+ "start4": {
+  "speaker": "Luca",
+  "background": "14",
+  "text": "(A hamster runs on the wheel on his desk.) That's Capacitor. Cute, right? Don't touch the cage. It's live. ...Kidding.",
+  "next": "start5"
+ },
+ "start5": {
+  "speaker": "Luca",
+  "background": "14",
+  "text": "(He pauses.) Professor Lorenz says if I don't show up next September, my PhD place goes to someone else.",
+  "next": "start6"
+ },
+ "start6": {
+  "speaker": "Luca",
+  "background": "14",
+  "text": "(He hands you the hamster, smiling as you scramble to hold it.) I love OPH. I dream of playing, maybe even representing my country at the Asian Games. But I've wanted to build that machine since I was ten.",
+  "next": "promise",
+  "options": [
+   {
+    "text": "Play the Abyss, then go build your machine.",
+    "next": "promise",
+    "effects": {
+     "affinity": {
+      "Luca": 15
+     },
+     "flags": {
+      "luca_dream": true
+     },
+     "axes": {
+      "decode": 3
+     }
+    }
+   },
+   {
+    "text": "OPH needs you. What happens if you leave?",
+    "next": "promise",
+    "effects": {
+     "affinity": {
+      "Luca": -5
+     },
+     "flags": {
+      "luca_wavers": true
+     }
+    }
+   },
+   {
+    "text": "Ask the professor for an extension. Try for both.",
+    "next": "promise",
+    "effects": {
+     "affinity": {
+      "Luca": 10
+     },
+     "axes": {
+      "decode": 3
+     }
+    }
+   }
+  ]
+ },
+ "promise": {
+  "speaker": "Luca",
+  "background": "14",
+  "text": "Well, I'm not leaving OPH now. I promised the captain.",
+  "next": "promise1"
+ },
+ "promise1": {
+  "speaker": "narrator",
+  "background": "14",
+  "text": "Lily texts that she's brought the others to campus. When you open the lab door, she's the only one there.",
+  "next": "promise2"
+ },
+ "promise2": {
+  "speaker": "player",
+  "background": "14",
+  "text": "Where's the captain?",
+  "next": "promise3"
+ },
+ "promise3": {
+  "speaker": "Lily",
+  "background": "14",
+  "text": "(She clears her throat solemnly.) {name}, do you know just how famous our captain is?",
+  "next": "promise4"
+ },
+ "promise4": {
+  "speaker": "Luca",
+  "background": "14",
+  "text": "Don't tell me someone recognized him again.",
+  "next": "promise5"
+ },
+ "promise5": {
+  "speaker": "Lily",
+  "background": "14",
+  "text": "(She gives him a knowing look.) A superfan. You know how shy he is. It got... awkward. Qi went to rescue him.",
+  "next": "promise6"
+ },
+ "promise6": {
+  "speaker": "player",
+  "background": "14",
+  "text": "Operation Rescue the Captain is already underway?",
+  "next": "done"
+ }
+}

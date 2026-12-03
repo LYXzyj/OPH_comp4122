@@ -1,0 +1,21 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://oph_new/modules/story/dialogue.tscn" id="story"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/assessment/prep.png" id="prep"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/assessment/win.png" id="win"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/assessment/arena.png" id="arena"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/assessment/meal.png" id="meal"]
+[node name="Assessment" instance=ExtResource("story")]
+training = true
+assessment = true
+[node name="Entrance" parent="." index="0"]
+texture = ExtResource("prep")
+material = null
+[node name="BaseMap" parent="." index="1"]
+texture = ExtResource("win")
+material = null
+[node name="Backstage" parent="." index="2"]
+texture = ExtResource("arena")
+material = null
+[node name="Doorway" parent="." index="3"]
+texture = ExtResource("meal")
+material = null

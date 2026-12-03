@@ -1,0 +1,129 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "narrator",
+      "next": "song",
+      "text": "Ten weeks until the Summer Finals.",
+      "background": "doorway"
+    },
+    "song": {
+      "speaker": "Luca",
+      "next": "lily",
+      "text": "(Humming) Summer League again! I can hardly sit still. Luca Balsa, alpha of the universe! OB, OB, king of interference!",
+      "background": "doorway"
+    },
+    "lily": {
+      "speaker": "Lily",
+      "next": "schedule",
+      "text": "(Pushing open the meeting room door) Save the encore, Luca. The captain has the floor.",
+      "background": "doorway"
+    },
+    "schedule": {
+      "speaker": "Naib",
+      "next": "guide",
+      "text": "Summer League starts now. From this week on, everyone gets a fixed training plan. As for you, {name}...",
+      "background": "doorway"
+    },
+    "Naib": {
+      "speaker": "Naib",
+      "next": "choice",
+      "text": "Think it through. We're all on much the same schedule. I won't choose for you. Kiting or something else, tell me what you want to practice. I'll find you a partner.",
+      "background": "doorway"
+    },
+    "Qi": {
+      "speaker": "Qi",
+      "next": "choice",
+      "text": "Take your time. Pick what you need most. It's easier to keep your nerve in a match when you've worked on your weak spots.",
+      "background": "doorway"
+    },
+    "Luca": {
+      "speaker": "Luca",
+      "next": "choice",
+      "text": "Specialize! According to my guides and the league data, the marginal return on specialization is— (Shiyi gives him a look.) Fine, fine. Your call.",
+      "background": "doorway"
+    },
+    "Lily": {
+      "speaker": "Lily",
+      "next": "choice",
+      "text": "Pick team practice! Then we can train together every day. Duo queue, here we come!",
+      "background": "doorway"
+    },
+    "choice": {
+      "speaker": "player",
+      "next": "",
+      "text": "Which plan should I follow for extra sessions?",
+      "background": "doorway",
+      "options": [
+        {
+          "text": "Specialize: main 6 + 4 free. Extra Operation & Awareness.",
+          "next": "focus",
+          "effects": {
+            "plan": "focus"
+          }
+        },
+        {
+          "text": "Cover weaknesses: main 4, others 2. Extra Awareness & Reaction.",
+          "next": "balance",
+          "effects": {
+            "plan": "balance"
+          }
+        },
+        {
+          "text": "Team practice: main 4 + 6 free. Extra Teamwork & Mentality. One teammate gains 3 Bond now.",
+          "next": "team",
+          "effects": {
+            "plan": "team"
+          }
+        }
+      ]
+    },
+    "focus": {
+      "speaker": "player",
+      "next": "coach",
+      "text": "I'll specialize in my main role.",
+      "background": "doorway"
+    },
+    "balance": {
+      "speaker": "player",
+      "next": "coach",
+      "text": "I'll work on my weak spots.",
+      "background": "doorway"
+    },
+    "team": {
+      "speaker": "player",
+      "next": "coach",
+      "text": "I want to practice with the team.",
+      "background": "doorway"
+    },
+    "coach": {
+      "speaker": "Naib",
+      "next": "sre",
+      "text": "(Nods.) Settled, then. I'll go over tactics with Coach. We're due at the arena for the draw in a few days.",
+      "background": "doorway"
+    },
+    "sre": {
+      "speaker": "Luca",
+      "next": "rookie",
+      "text": "I hope we don't draw SRE. My professor's lab actually sponsors them. Can you believe it?",
+      "background": "doorway"
+    },
+    "rookie": {
+      "speaker": "Lily",
+      "next": "food",
+      "text": "Chin up, Luca. We've got the captain, you, me, Shiyi... and our golden rookie!",
+      "background": "doorway"
+    },
+    "food": {
+      "speaker": "Qi",
+      "next": "cheer",
+      "text": "She's right. This is the best chance we've had in years. Let's give it everything. Dinner's on me tonight.",
+      "background": "doorway"
+    },
+    "cheer": {
+      "speaker": "Luca, Lily & You",
+      "next": "done",
+      "text": "Three cheers for Shiyi!",
+      "background": "doorway"
+    }
+  }
+}

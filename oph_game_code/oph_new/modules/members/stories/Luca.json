@@ -1,0 +1,340 @@
+[
+ {
+  "title": "Capacitor",
+  "nodes": {
+   "1": {
+    "text": "I'm fine! Just a little static! Perfect timing. Hold this board down!",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "2"
+   },
+   "2": {
+    "text": "A hamster is sprinting on the wheel on his desk.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "3"
+   },
+   "3": {
+    "text": "Meet Capacitor. Capacitor, meet {name}. I'm building him an automatic feeder. A hundred laps earns one sunflower seed!",
+    "speaker": "Luca",
+    "background": "1",
+    "options": [
+     {
+      "text": "Are you sure it won't shock the hamster?",
+      "effects": {
+       "bond": 5
+      },
+      "next": "3_0_0"
+     },
+     {
+      "text": "Crouch down to look at Capacitor.",
+      "effects": {
+       "bond": 3
+      },
+      "next": "3_1_0"
+     }
+    ],
+    "next": "4"
+   },
+   "4": {
+    "text": "A seed drops. Capacitor clutches it in astonishment.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "5"
+   },
+   "5": {
+    "text": "Success! (Sits beside the cage.) My old ID was ShockHazard. When I was little I took apart the radio and got zapped. Dad handed me a screwdriver. “Next time, unplug it first.”",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "6"
+   },
+   "6": {
+    "text": "After that I figured there wasn't anything I couldn't take apart and fix.",
+    "speaker": "Luca",
+    "background": "1",
+    "options": [
+     {
+      "text": "Even a cipher machine?",
+      "effects": {
+       "bond": 5,
+       "decode": 1
+      },
+      "next": "6_0_0"
+     },
+     {
+      "text": "Unplug it before your next experiment.",
+      "effects": {
+       "bond": 3
+      },
+      "next": "6_1_0"
+     }
+    ],
+    "next": "7"
+   },
+   "7": {
+    "text": "When Capacitor has babies, you can have one!",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "8"
+   },
+   "8": {
+    "text": "Isn't he male?",
+    "speaker": "player",
+    "background": "1",
+    "next": "9"
+   },
+   "9": {
+    "text": "I'll have to verify that.",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "done"
+   },
+   "start": {
+    "text": "Luca's room is strewn with wires and spare parts. A crack and a yelp bring you to the door.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "1"
+   },
+   "3_0_0": {
+    "text": "Of course! Capacitor's perfectly safe. I'm the only one who gets shocked.",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "4"
+   },
+   "3_1_0": {
+    "text": "Capacitor stops, stares at you for three seconds, and starts running again.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "3_1_1"
+   },
+   "3_1_1": {
+    "text": "He likes you! He usually hides from Naib.",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "4"
+   },
+   "6_0_0": {
+    "text": "Exactly! Find its rhythm and you'll decode it faster than anyone.",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "7"
+   },
+   "6_1_0": {
+    "text": "…You sound exactly like Dad.",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "7"
+   }
+  },
+  "reward": {
+   "bond": 5
+  }
+ },
+ {
+  "title": "The Lorenz Lab",
+  "nodes": {
+   "1": {
+    "text": "Students whisper as you pass. “Is that Luca from OPH?” “He actually studies here?”",
+    "speaker": "narrator",
+    "background": "3",
+    "next": "2"
+   },
+   "2": {
+    "text": "(Pretends not to hear, ears turning pink.) The library! I spent three whole nights there freshman year. The cafeteria upstairs makes the best malatang. And this…",
+    "speaker": "Luca",
+    "background": "3",
+    "next": "3"
+   },
+   "3": {
+    "text": "This is the Lorenz Lab. The professor recruited me in my second year. (Lifts the cover off a half-built machine.) Dad designed this with Uncle Alva when they were young.",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "4"
+   },
+   "4": {
+    "text": "A perpetual motion machine. Sounds impossible, huh? Funding ran out. The plans sat in Dad's drawer for over ten years. I found them at ten. Didn't understand a line. Thought they were the coolest thing I'd ever seen.",
+    "speaker": "Luca",
+    "background": "1",
+    "options": [
+     {
+      "text": "You want to finish it.",
+      "effects": {
+       "bond": 8
+      },
+      "next": "4_0_0"
+     },
+     {
+      "text": "Then why compete?",
+      "effects": {
+       "bond": 5
+      },
+      "next": "4_1_0"
+     }
+    ],
+    "next": "5"
+   },
+   "5": {
+    "text": "(After a silence.) The professor offered me a PhD place after graduation. I want both lives. Is that greedy?",
+    "speaker": "Luca",
+    "background": "1",
+    "options": [
+     {
+      "text": "Wanting both is fine. Go for them.",
+      "effects": {
+       "bond": 10
+      },
+      "next": "6"
+     },
+     {
+      "text": "Whatever you choose, we'll back you.",
+      "effects": {
+       "bond": 8
+      },
+      "next": "6"
+     }
+    ],
+    "next": "6"
+   },
+   "6": {
+    "text": "(On the way back, he stops outside the cafeteria.) Malatang's on me! Second floor! Best in town!",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "done"
+   },
+   "start": {
+    "text": "{name}! Day off! Want a tour of my university? There's something I'd like to show you.",
+    "speaker": "Luca",
+    "background": "2",
+    "next": "1"
+   },
+   "4_0_0": {
+    "text": "Yeah. More than anything.",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "5"
+   },
+   "4_1_0": {
+    "text": "Because in a match I never have to ask if what I'm doing is useful. I just want to win.",
+    "speaker": "Luca",
+    "background": "1",
+    "next": "5"
+   }
+  },
+  "reward": {
+   "decode": 1
+  }
+ },
+ {
+  "title": "Number One",
+  "nodes": {
+   "1": {
+    "text": "You're up too? Look. OPH Training System v3.0: Five-Player Co-op. The old version only let us train alone. This one lets all five of us play together.",
+    "speaker": "Luca",
+    "background": "4",
+    "next": "2"
+   },
+   "2": {
+    "text": "Three months of work. Nobody's seen it yet.",
+    "speaker": "Luca",
+    "background": "4",
+    "options": [
+     {
+      "text": "Can I be the first to try it?",
+      "effects": {
+       "bond": 5
+      },
+      "next": "2_0_0"
+     },
+     {
+      "text": "You spent three months writing this alone?",
+      "effects": {
+       "bond": 5
+      },
+      "next": "2_1_0"
+     },
+     {
+      "text": "Why show me first?",
+      "effects": {
+       "bond": 8
+      },
+      "next": "2_2_0"
+     },
+     {
+      "text": "Let's get it running together.",
+      "effects": {
+       "bond": 10,
+       "decode": 2
+      },
+      "next": "3"
+     },
+     {
+      "text": "Luca. Bedtime.",
+      "effects": {
+       "bond": 5,
+       "health": 5
+      },
+      "next": "2_4_0"
+     }
+    ],
+    "next": "3"
+   },
+   "3": {
+    "text": "(Puts Capacitor back.) This system's going into my thesis. First acknowledgement: OPH. Second: Capacitor.",
+    "speaker": "Luca",
+    "background": "4",
+    "next": "done"
+   },
+   "start": {
+    "text": "Three in the morning. Three monitors full of code. Luca sits with Capacitor in his arms.",
+    "speaker": "narrator",
+    "background": "4",
+    "next": "1"
+   },
+   "2_0_0": {
+    "text": "(Lights up.) Headphones on! I'll start it!",
+    "speaker": "Luca",
+    "background": "4",
+    "next": "2_0_1"
+   },
+   "2_0_1": {
+    "text": "Five little figures cross the finish line together.",
+    "speaker": "narrator",
+    "background": "4",
+    "next": "2_0_2"
+   },
+   "2_0_2": {
+    "text": "It worked! Our first complete run!",
+    "speaker": "Luca",
+    "background": "4",
+    "next": "3"
+   },
+   "2_1_0": {
+    "text": "A little after practice every day. Capacitor kept me company.",
+    "speaker": "Luca",
+    "background": "4",
+    "next": "3"
+   },
+   "2_2_0": {
+    "text": "Two years at number one on Prisoner. People call me a genius. First place gets boring when nobody catches up and there's nobody to run with.",
+    "speaker": "Luca",
+    "background": "4",
+    "next": "2_2_1"
+   },
+   "2_2_1": {
+    "text": "Since you joined, I've realized winning as five is more fun than coming first alone.",
+    "speaker": "Luca",
+    "background": "4",
+    "next": "3"
+   },
+   "2_4_0": {
+    "text": "That's what Qi said. Okay, okay.",
+    "speaker": "Luca",
+    "background": "4",
+    "next": "3"
+   }
+  },
+  "reward": {
+   "decode": 1
+  }
+ }
+]

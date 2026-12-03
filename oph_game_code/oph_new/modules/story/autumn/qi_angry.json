@@ -1,0 +1,341 @@
+{
+ "dinner": {
+  "speaker": "Qi",
+  "background": "17",
+  "text": "Dinner's ready. Everyone, come here.",
+  "next": "dinner1"
+ },
+ "dinner1": {
+  "speaker": "Lily",
+  "background": "17",
+  "text": "Sweet-and-sour ribs! And fish! It smells incredible!",
+  "next": "dinner2"
+ },
+ "dinner2": {
+  "speaker": "narrator",
+  "background": "17",
+  "text": "Luca is already at the table.",
+  "next": "dinner3"
+ },
+ "dinner3": {
+  "speaker": "Naib",
+  "background": "17",
+  "text": "(Without looking up.) Start without me. Let me finish this replay.",
+  "next": "dinner4"
+ },
+ "dinner4": {
+  "speaker": "Qi",
+  "background": "17",
+  "text": "Naib, you haven't had a proper meal in three days.",
+  "next": "dinner5"
+ },
+ "dinner5": {
+  "speaker": "Naib",
+  "background": "17",
+  "text": "After the match.",
+  "next": "dinner6"
+ },
+ "dinner6": {
+  "speaker": "Qi",
+  "background": "17",
+  "text": "(Her smile disappears.) I'll say it once more. Come. Eat. Dinner.",
+  "next": "dinner7"
+ },
+ "dinner7": {
+  "speaker": "Lily",
+  "background": "17",
+  "text": "(Whispering.) Oh no. She's actually angry.",
+  "next": "dinner8"
+ },
+ "dinner8": {
+  "speaker": "Luca",
+  "background": "17",
+  "text": "(Whispering.) Last time that happened, the power went out for a day. I'm convinced it was her aura.",
+  "next": "supper",
+  "options": [
+   {
+    "text": "Eat with us, Captain. It’ll get cold.",
+    "next": "bowls",
+    "effects": {
+     "affinity": {
+      "Qi": 8,
+      "Naib": 3
+     }
+    }
+   },
+   {
+    "text": "Close Naib’s laptop.",
+    "next": "brave",
+    "effects": {
+     "affinity": {
+      "Qi": 10,
+      "Naib": -3
+     }
+    }
+   },
+   {
+    "text": "The captain’s right. We need to focus.",
+    "next": "sit",
+    "effects": {
+     "affinity": {
+      "Qi": -8
+     }
+    }
+   }
+  ]
+ },
+ "bowls": {
+  "speaker": "narrator",
+  "background": "17",
+  "text": "Naib sits down without a word and eats three bowls.",
+  "next": "supper"
+ },
+ "brave": {
+  "speaker": "Naib",
+  "background": "17",
+  "text": "...Bold of you. (He sits down anyway.)",
+  "next": "supper"
+ },
+ "sit": {
+  "speaker": "Qi",
+  "background": "17",
+  "text": "That goes for you too, {name}. Come and eat. (Everyone takes their seat.)",
+  "next": "supper"
+ },
+ "supper": {
+  "speaker": "narrator",
+  "background": "17",
+  "text": "After dinner, you, Luca and Lily gather outside the meeting room.",
+  "next": "supper1"
+ },
+ "supper1": {
+  "speaker": "Luca",
+  "background": "17",
+  "text": "Usually, the captain's the captain...",
+  "next": "supper2"
+ },
+ "supper2": {
+  "speaker": "Lily",
+  "background": "17",
+  "text": "Except when Qi's angry. Then he looks like a kid being told off!",
+  "next": "supper3"
+ },
+ "supper3": {
+  "speaker": "player",
+  "background": "17",
+  "text": "I think she's pretty gentle, actually...",
+  "next": "supper4"
+ },
+ "supper4": {
+  "speaker": "narrator",
+  "background": "17",
+  "text": "Luca and Lily glance at each other. They're both remembering something.",
+  "next": "supper5"
+ },
+ "supper5": {
+  "speaker": "Luca",
+  "background": "17",
+  "text": "Remind me what role Qi plays?",
+  "next": "supper6"
+ },
+ "supper6": {
+  "speaker": "player",
+  "background": "17",
+  "text": "Disruption.",
+  "next": "supper7"
+ },
+ "supper7": {
+  "speaker": "Lily",
+  "background": "17",
+  "text": "(She gives you a sage look.) So young. She's like a big sister, yes. Hardly ever gets mad. But when she does...",
+  "next": "supper8"
+ },
+ "supper8": {
+  "speaker": "Luca",
+  "background": "17",
+  "text": "(Right on cue.) We barely dare to breathe!",
+  "next": "supper9"
+ },
+ "supper9": {
+  "speaker": "Qi",
+  "background": "17",
+  "text": "(The meeting-room door opens.) What are we talking about?",
+  "next": "supper10"
+ },
+ "supper10": {
+  "speaker": "Luca, Lily & {name}",
+  "background": "17",
+  "text": "How wonderful and kind you are, and what an amazing cook!",
+  "next": "supper11"
+ },
+ "supper11": {
+  "speaker": "narrator",
+  "background": "17",
+  "text": "Qi's phone lights up. Tang Si has written, “Back home next week.” You've never seen Qi smile quite like that.",
+  "next": "pain_check"
+ },
+ "truth": {
+  "speaker": "narrator",
+  "background": "09",
+  "text": "Late at night, it's just the two of you in the training room. Naib barely talks to you. Sometimes Lily streams without inviting you. You've felt this coming.",
+  "next": "truth1"
+ },
+ "truth1": {
+  "speaker": "Qi",
+  "background": "09",
+  "text": "(She steps closer, calm.) Something's off about your matches. I don't want to guess. {name}, can you tell me the truth? The captain stays quiet because he trusts you. We're teammates, aren't we?",
+  "next": "confess",
+  "options": [
+   {
+    "text": "Tell her everything and go to the club together.",
+    "next": "confess",
+    "effects": {
+     "affinity": {
+      "Qi": -8,
+      "Naib": -8,
+      "Luca": -8,
+      "Lily": -8
+     },
+     "flags": {
+      "confessed": true,
+      "autumn_bench": true,
+      "fixed_match": false,
+      "leaked_tactics": false
+     },
+     "refund": true
+    }
+   },
+   {
+    "text": "Nothing happened. I’m just off my game.",
+    "next": "deny",
+    "effects": {
+     "affinity": {
+      "Qi": -15
+     }
+    }
+   }
+  ]
+ },
+ "confess": {
+  "speaker": "Qi",
+  "background": "09",
+  "text": "...Thank you for telling me. You made a mistake. Let's put it right together.",
+  "next": "confess1"
+ },
+ "confess1": {
+  "speaker": "narrator",
+  "background": "09",
+  "text": "Naib and the coach are already in the doorway. They've known for a while.",
+  "next": "confess2"
+ },
+ "confess2": {
+  "speaker": "player",
+  "background": "09",
+  "text": "(Ashamed.) Captain... I'm sorry. I'm so sorry.",
+  "next": "confess3"
+ },
+ "confess3": {
+  "speaker": "Naib",
+  "background": "09",
+  "text": "Make it right. There won't be a next time. Do it again and I'll see you out of the league myself.",
+  "next": "pain_check"
+ },
+ "deny": {
+  "speaker": "Qi",
+  "background": "09",
+  "text": "...All right. (She leaves the light on as she goes.)",
+  "next": "pain_check"
+ },
+ "pain": {
+  "speaker": "contact",
+  "background": "18",
+  "text": "(While looking in your bag, I find a box of painkillers.) What are these? I knew something was wrong at practice. Were you ever going to tell us?",
+  "next": "rest",
+  "options": [
+   {
+    "text": "Tell the truth and rest.",
+    "next": "rest",
+    "effects": {
+     "stats": {
+      "health": 30
+     },
+     "affinity": {
+      "contact": 10
+     },
+     "flags": {
+      "autumn_bench": true
+     }
+    }
+   },
+   {
+    "text": "It can wait until after the match.",
+    "next": "injury",
+    "effects": {
+     "stats": {
+      "health": -15
+     },
+     "affinity": {
+      "contact": -10
+     },
+     "flags": {
+      "playing_injured": true
+     }
+    }
+   }
+  ]
+ },
+ "rest": {
+  "speaker": "player",
+  "background": "18",
+  "text": "Just painkillers. My hand's been sore. It was a precaution. Please don't be mad.",
+  "next": "rest1"
+ },
+ "rest1": {
+  "speaker": "contact",
+  "background": "18",
+  "text": "It's your body. Next time it hurts, tell me straight away. We're family.",
+  "next": "rest2"
+ },
+ "rest2": {
+  "speaker": "contact",
+  "background": "18",
+  "text": "There are others on the roster. You're not on your own. Damage that hand and you might never play onstage again.",
+  "next": "rest3"
+ },
+ "rest3": {
+  "speaker": "contact",
+  "background": "18",
+  "text": "Maybe I pushed too hard. But tell me when something's wrong. I don't want anyone retiring because of an injury.",
+  "next": "rest4"
+ },
+ "rest4": {
+  "speaker": "player",
+  "background": "18",
+  "text": "I understand. It won't happen again.",
+  "next": "done"
+ },
+ "injury": {
+  "speaker": "contact",
+  "background": "18",
+  "text": "Do you really have to do this?",
+  "next": "injury1"
+ },
+ "injury1": {
+  "speaker": "player",
+  "background": "18",
+  "text": "(Impatient.) What else can I do? After autumn it's straight into the Abyss. Where will you find a sub? (I catch myself.) Sorry. I didn't mean to fight.",
+  "next": "injury2"
+ },
+ "injury2": {
+  "speaker": "contact",
+  "background": "18",
+  "text": "...It's your decision. I won't push you.",
+  "next": "done"
+ },
+ "meal_end": {
+  "text": "The base falls quiet for the night.",
+  "background": "meeting",
+  "speaker": "narrator",
+  "next": "done"
+ }
+}

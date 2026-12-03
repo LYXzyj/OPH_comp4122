@@ -1,0 +1,156 @@
+{
+ "start": {
+  "speaker": "narrator",
+  "background": "13",
+  "text": "At noon, a DM arrives from someone claiming to be Martha, SRE's captain. You remember her handshake. Luca said she once spoke up for Naib. You agree to meet her.",
+  "next": "start1"
+ },
+ "start1": {
+  "speaker": "narrator",
+  "background": "13",
+  "text": "Instead of Martha, a middle-aged man in an immaculate suit waits at the table.",
+  "next": "start2"
+ },
+ "start2": {
+  "speaker": "SRE Manager",
+  "background": "13",
+  "text": "Hello, {name}. I manage SRE. I watched the summer matches. Martha says you have potential. Next year we'll pay twice what OPH does.",
+  "next": "start3"
+ },
+ "start3": {
+  "speaker": "SRE Manager",
+  "background": "13",
+  "text": "You know who the title favorites are. Why stick with a homeless team on the verge of folding? We can offer top facilities, a real salary, endorsements.",
+  "next": "start4"
+ },
+ "start4": {
+  "speaker": "SRE Manager",
+  "background": "13",
+  "text": "(He slides a folder across the table.) Show me you're serious. Photograph a few pages of OPH's autumn playbook. Simple enough, isn't it?",
+  "next": "report",
+  "options": [
+   {
+    "text": "I play for OPH. Don't call us homeless.",
+    "next": "refuse",
+    "effects": {
+     "affinity": {
+      "Naib": 10
+     },
+     "stats": {
+      "operation": 3,
+      "awareness": 3,
+      "reaction": 3,
+      "teamwork": 3,
+      "mentality": 3,
+      "health": 3
+     }
+    }
+   },
+   {
+    "text": "Fine. Wait for my message.",
+    "next": "leak",
+    "effects": {
+     "salary": 300,
+     "flags": {
+      "leaked_tactics": true,
+      "leak_fee": 300
+     }
+    }
+   },
+   {
+    "text": "Give me time to think.",
+    "next": "stall",
+    "effects": {
+     "affinity": {
+      "Qi": 8,
+      "Naib": 5
+     },
+     "stats": {
+      "operation": 4,
+      "awareness": 4,
+      "reaction": 4,
+      "teamwork": 4,
+      "mentality": 4,
+      "health": 4
+     }
+    }
+   },
+   {
+    "text": "I heard what you're planning to do with those tactics.",
+    "next": "heard",
+    "effects": {
+     "affinity": {
+      "Naib": 10
+     }
+    },
+    "requires": "sre_visit"
+   }
+  ]
+ },
+ "refuse": {
+  "speaker": "player",
+  "background": "13",
+  "text": "(I stand up with a cold smile.) OPH will come back. Besides, we've already beaten you in groups.",
+  "next": "refuse1"
+ },
+ "refuse1": {
+  "speaker": "narrator",
+  "background": "13",
+  "text": "Days later, Naib hears the story from Lily. He leaves a bag of chips on your desk without a word.",
+  "next": "report"
+ },
+ "leak": {
+  "speaker": "player",
+  "background": "13",
+  "text": "(After a long silence, I take the offer.) Fine. Wait for my message.",
+  "next": "done"
+ },
+ "stall": {
+  "speaker": "player",
+  "background": "13",
+  "text": "(An idea comes to me. I pretend to hesitate.) I... haven't decided yet.",
+  "next": "stall1"
+ },
+ "stall1": {
+  "speaker": "SRE Manager",
+  "background": "13",
+  "text": "Three days. Call this number. You're smart. I trust you'll make the right choice.",
+  "next": "report"
+ },
+ "heard": {
+  "speaker": "player",
+  "background": "13",
+  "text": "I heard what you meant to do with our playbook. The club deserves to know.",
+  "next": "report"
+ },
+ "report": {
+  "speaker": "narrator",
+  "background": "meeting",
+  "text": "Back at base, you tell the team everything.",
+  "next": "report1"
+ },
+ "report1": {
+  "speaker": "Qi",
+  "background": "meeting",
+  "text": "You did the right thing. The league bans stealing training material. Someone once had to retire after their team's prep was stolen. It's disgusting.",
+  "next": "report2"
+ },
+ "report2": {
+  "speaker": "Naib",
+  "background": "meeting",
+  "text": "I'll let the club deal with him. Focus on practice. He'll face the consequences.",
+  "next": "report3"
+ },
+ "report3": {
+  "speaker": "Luca",
+  "background": "meeting",
+  "text": "This is why I can't stand SRE. Ice cold, the lot of them. Except Martha. She's almost human!",
+  "next": "report4"
+ },
+ "report4": {
+  "speaker": "Lily",
+  "background": "meeting",
+  "text": "Luca! Their fans are going to eat you alive.",
+  "next": "done"
+ }
+}

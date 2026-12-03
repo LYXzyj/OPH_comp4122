@@ -1,0 +1,236 @@
+{
+	"Richard": [
+		[
+			"Richard|You're OPH's new rookie, right?",
+			"Richard|Our captains are talking. Want to take a walk?"
+		],
+		[
+			[
+				"Sure! Richard… do you really know that handsome art student from the university next door?",
+				"Richard|We grew up next door to each other. Why, do you know him?",
+				"Richard|He never says what he means. We have one of his paintings here, though.",
+				"Richard|It's rather good. Come on, I'll show you."
+			],
+			[
+				"I always thought rich people lived a world away from me…",
+				"Richard|What on earth are you talking about? Want a soda?",
+				"Richard|I'd rather you remembered my player ID",
+				"Richard|than my title.",
+				"Richard|After all, anybody can play a part.",
+				"Richard|The whole world's a stage, isn't it?"
+			]
+		]
+	],
+	"Partricia": [
+		[
+			"Partricia|Hello! You're with OPH, right?",
+			"Partricia|I like it when teams visit each other. We can respect each other as rivals and still be friends when we play abroad.",
+			"Partricia|No point making things tense, is there?"
+		],
+		[
+			[
+				"I always thought everyone at SRE was so aloof!",
+				"Partricia|Ha! That might be how we came across in the promo video.",
+				"Partricia|Come over to my place sometime."
+			],
+			[
+				"Sounds like you're hinting at something.",
+				"Partricia|No, no. You're reading too much into it.",
+				"Partricia|I just think we ought to get at least one team from our region through to Worlds.",
+				"Partricia|Even if it isn't SRE."
+			]
+		]
+	],
+	"Martha": [
+		[
+			"Martha|We've met before. Remember?",
+			"Martha|I'm glad you came. Make yourself at home.",
+			"Martha|There's a vending machine downstairs, but I've got soda here if you're thirsty."
+		],
+		[
+			[
+				"Thank you, Captain Martha! That's so thoughtful.",
+				"Martha|Of course. You're our guest.",
+				"Martha|My team is still training. You're welcome to watch."
+			],
+			[
+				"This base is gorgeous. I could visit a dozen times and still find something new.",
+				"Martha|We have quite a few sponsors. As for the biggest one…",
+				"Martha|The name's Sterling. You get the idea."
+			]
+		]
+	],
+	"Norton": [
+		[
+			"Norton|Oh, it's you.",
+			"Norton|Do me a favor?",
+			"Norton|See that guy who just left? Long hair, lizard on his shoulder?",
+			"Norton|Take him this book. He needs it for class this afternoon."
+		],
+		[
+			[
+				"Wait, are you secretly a university student too?",
+				"Norton|I'm not. He's a biology professor.",
+				"Norton|He left it at my place last night. I think he did it on purpose.",
+				"Norton|I'm not his grad student. I can't even read his book.",
+				"Norton|He insists on explaining it to me. Drives me nuts."
+			],
+			[
+				"Who's that? He seems to care about you.",
+				"Norton|Biology professor next door. BLK's Eli Clark took his elective.",
+				"Norton|Your Luca Balsa probably knows him too.",
+				"Norton|Odd guy. Got a thing for biology and my team. No idea why.",
+				"Norton|Maybe he wants to invest."
+			]
+		]
+	],
+	"Tracy": [
+		[
+			"Tracy|Welcome to BLK! I'm Tracy, the captain.",
+			"Tracy|You must be OPH's rookie. We're a campus team. Everyone here studies at this university!",
+			"Tracy|Come on, I'll show you around campus and our training base."
+		],
+		[
+			[
+				"You play esports on campus? That's so cool!",
+				"Tracy|It's pretty special, isn't it?"
+			],
+			[
+				"That sounds like a busy schedule!",
+				"Tracy|It is! We still make time to train, though. I'm looking forward to our scrim."
+			]
+		]
+	],
+	"Aesop": [
+		[
+			"Me|Look who's here! Morning, Aesop.",
+			"Aesop|Morning, {id}.",
+			"Me|That's quite a stack of books. Heading to class?",
+			"Aesop|Yes. I just left the base. What brings you here?"
+		],
+		[
+			[
+				"I came to find you. You're such a good support! Will you practice with me?",
+				"Aesop|Oh… Thanks for saying that. Let's play after class.",
+				"Me|Deal!"
+			],
+			[
+				"I'm here for a lecture! I've always dreamed of studying medicine.",
+				"Aesop|I'd tell you to spare yourself the misery of this major… Oh, come on. I'll walk you to the lecture hall."
+			]
+		]
+	],
+	"Eli": [
+		[
+			"Eli|Look who's here! Hello, I'm Eli Clark."
+		],
+		[
+			[
+				"Eli! I came to see your owl. How's Brooke Rose?",
+				"Eli|You came all this way and you're more interested in Brooke Rose than me?"
+			],
+			[
+				"Eli, I hear you can tell my romantic fortune. Can I try?",
+				"Eli|Who on earth started that rumor…?",
+				"Me|Your brother Gerhardt told me.",
+				"Eli|What is he telling people? Does he have too much time on his hands?",
+				"Brooke Rose|Hoot!"
+			]
+		]
+	],
+	"Ganji": [
+		[
+			"Ganji|Hey, partner! Long time no see.",
+			"Me|Ganji! Want to play ball?",
+			"Ganji|I was just heading out for baseball practice! Come along.",
+			"@field",
+			"Ganji|That was a great game. It's fun playing with you.",
+			"Me|Same here! Moving around after training feels good. I already feel healthier.",
+			"Ganji|Let's stop by the campus stray animal center. I brought some food for them.",
+			"Me|You really love animals. I hear you feed Brooke Rose too.",
+			"Ganji|Heh, of course! I'm in the university's stray animal welfare club."
+		],
+		[]
+	],
+	"arena_tour": [
+		[
+			"Guest|Here for a visit too? I know my way around. Want a tour?"
+		],
+		[
+			[
+				"Sure, thanks!",
+				"Guest|Come on, then!"
+			],
+			[
+				"No thanks, I'm just passing through.",
+				"@leave"
+			]
+		]
+	],
+	"arena_match": [
+		[
+			"Guest|This is where we'll play. Think you'll remember it for the heartbreak or the glory?"
+		],
+		[
+			[
+				"Either way, I want that championship.",
+				"Guest|That's the spirit. I'm rooting for you."
+			],
+			[
+				"Win or lose, the time I spend playing alongside my teammates matters too.",
+				"Guest|You really are a family at OPH."
+			]
+		]
+	],
+	"park": [
+		[
+			"Guest|What a coincidence! Here for the rides too?",
+			"Guest|Want to go together? We could use a break from practice."
+		],
+		[
+			[
+				"Sure! We've trained so much, I haven't been to an amusement park in ages.",
+				"Guest|Then let's make a day of it! I bet you'll bring souvenirs back for your team."
+			],
+			[
+				"Do you come here often?",
+				"Guest|Not often. It's close to school, though. Sometimes I stop by when I have to be on campus."
+			]
+		]
+	],
+	"academy": [
+		[
+			"Guest|Oh! Did you come with Luca?",
+			"Guest|Wondering how I know him?",
+			"Guest|We went to the same school."
+		],
+		[
+			[
+				"So I'm the only one who's hopeless at school.",
+				"Guest|Don't say that. Your talents just lie elsewhere!",
+				"Me|Thanks for trying to cheer me up. Ha ha."
+			],
+			[
+				"No wonder BLK seems closer to OPH than to SRE…",
+				"Guest|What's that?",
+				"Guest|Anyway, I've got something to take care of. Demori Academy is beautiful. Take your time looking around."
+			]
+		]
+	],
+	"park_wheel": [
+		[
+			"Guest|You picked a good day. There's hardly a line for the Ferris wheel.",
+			"Guest|Want to share a gondola? I could use a break from practice."
+		],
+		[
+			[
+				"Sure! It's been ages since I saw the park from up there.",
+				"Guest|Let's go before the line grows. We can look for souvenirs for your teammates afterwards."
+			],
+			[
+				"Do you ride it a lot?",
+				"Guest|Only once in a while. It's an easy detour on the way back from school."
+			]
+		]
+	]
+}

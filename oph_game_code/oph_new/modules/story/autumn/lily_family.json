@@ -1,0 +1,83 @@
+{
+ "start": {
+  "speaker": "Lily",
+  "background": "19",
+  "text": "(Hugging a rainbow cushion, her eyes red.) Mum and Dad are coming to the autumn final. It'll be their first time.",
+  "next": "start1"
+ },
+ "start1": {
+  "speaker": "Lily",
+  "background": "19",
+  "text": "Dad never supported this. He thought I was rebelling to spite him. Maybe I was, a little. He used to hit me. I left anyway.",
+  "next": "start2"
+ },
+ "start2": {
+  "speaker": "Lily",
+  "background": "19",
+  "text": "My brother supported me, but I still... What if my hands shake? What if they decide I really was wrong to leave home to play?",
+  "next": "comfort",
+  "options": [
+   {
+    "text": "Then show them how great you are at the life you chose.",
+    "next": "comfort",
+    "effects": {
+     "affinity": {
+      "Lily": 10
+     }
+    }
+   },
+   {
+    "text": "(Joking.) Want me to play a few extra rounds for you?",
+    "next": "angry",
+    "effects": {
+     "affinity": {
+      "Lily": -5
+     }
+    }
+   },
+   {
+    "text": "Call her brother, Simon.",
+    "next": "simon",
+    "effects": {
+     "affinity": {
+      "Lily": 15
+     },
+     "flags": {
+      "simon_support": true
+     }
+    },
+    "requires": "lily_30"
+   }
+  ]
+ },
+ "angry": {
+  "speaker": "Lily",
+  "background": "19",
+  "text": "I don’t need looking after! I can do this!",
+  "next": "comfort"
+ },
+ "simon": {
+  "speaker": "Simon",
+  "background": "19",
+  "text": "(Over the phone.) Lily, Mum and Dad booked seats in the front row.",
+  "next": "simon1"
+ },
+ "simon1": {
+  "speaker": "narrator",
+  "background": "19",
+  "text": "Lily laughs through her tears.",
+  "next": "comfort"
+ },
+ "comfort": {
+  "speaker": "player",
+  "background": "19",
+  "text": "You're the team's sunshine, Lily. Look how many people love you. Give your parents time to understand.",
+  "next": "comfort1"
+ },
+ "comfort1": {
+  "speaker": "player",
+  "background": "19",
+  "text": "You play Cheerleader, remember? Now it's our turn. You've got me, Luca, Qi and the captain. We won't leave you to lose alone.",
+  "next": "done"
+ }
+}

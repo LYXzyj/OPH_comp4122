@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bits6w4vu77of"]
+
+[ext_resource type="Texture2D" uid="uid://cg8hmenn7dm0a" path="res://assets/opening_arena.png" id="1_4qvrg"]
+[ext_resource type="AudioStream" uid="uid://ct27qqseqwcr8" path="res://OPH_audio/cheer.mp3" id="2_ulneq"]
+[ext_resource type="AudioStream" uid="uid://bcqryqi2kyhdn" path="res://OPH_audio/opening_bgm.ogg" id="3_gggm5"]
+
+[node name="opening_backup" type="Control" unique_id=485540759]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=424371171]
+layout_mode = 0
+offset_right = 1147.0
+offset_bottom = 667.0
+texture = ExtResource("1_4qvrg")
+
+[node name="cheer" type="AudioStreamPlayer" parent="." unique_id=242639199]
+stream = ExtResource("2_ulneq")
+
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=1145181447]
+stream = ExtResource("3_gggm5")

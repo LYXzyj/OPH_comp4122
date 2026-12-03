@@ -1,0 +1,219 @@
+{
+ "start": {
+  "speaker": "narrator",
+  "text": "With registration complete, the league reviews every player’s conduct. All you can do is wait.",
+  "background": "image1.jpeg",
+  "music": "opening",
+  "next": "audit"
+ },
+ "notice": {
+  "speaker": "system",
+  "text": "League notice: OPH player {name} has been reprimanded and fined for account boosting.",
+  "background": "image1.jpeg",
+  "music": "opening",
+  "next": "notice1"
+ },
+ "notice1": {
+  "speaker": "Naib",
+  "text": "I’ll say this once. Never again.",
+  "background": "image1.jpeg",
+  "music": "opening",
+  "next": "roof"
+ },
+ "roof": {
+  "speaker": "narrator",
+  "text": "Tomorrow you fly to Shanghai. Almost a year has passed since OPH invited you after last year's final. You have two seasons under your belt, yet the thought of facing the world still makes your stomach turn.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof1"
+ },
+ "roof1": {
+  "speaker": "narrator",
+  "text": "The team that nearly folded has become a name nobody can ignore again.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof2"
+ },
+ "roof2": {
+  "speaker": "Naib",
+  "text": "(Opens a family-size bag of chips.) ...Want some?",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof3"
+ },
+ "roof3": {
+  "speaker": "Lily",
+  "text": "The captain is sharing his chips?! It's going to rain red tomorrow!",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof4"
+ },
+ "roof4": {
+  "speaker": "Luca",
+  "text": "Shanghai's chance of rain tomorrow is zero percent.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof5"
+ },
+ "roof5": {
+  "speaker": "Qi",
+  "text": "(Takes a little felt doll from her bag.) Here, {name}. I made five. One each. Whatever happens tomorrow, this is the happiest year I've spent competing. I'm glad I met you.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof6"
+ },
+ "roof6": {
+  "speaker": "Naib",
+  "text": "Don't make it sound like goodbye. We'll be back.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof7"
+ },
+ "roof7": {
+  "speaker": "player",
+  "text": "Captain, you're so serious!",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof8"
+ },
+ "roof8": {
+  "speaker": "Lily",
+  "text": "Joining OPH was the best decision I ever made!",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof9"
+ },
+ "roof9": {
+  "speaker": "Luca",
+  "text": "After everything we've done together, the final battle is here! What can't this genius do? (Laughs a little too loudly.)",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof10"
+ },
+ "roof10": {
+  "speaker": "Naib",
+  "text": "You're nervous, Luca.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof11"
+ },
+ "roof11": {
+  "speaker": "Luca",
+  "text": "(Caught.) Captain. Naib!",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof12"
+ },
+ "roof12": {
+  "speaker": "Naib",
+  "text": "We're playing on the newest patch. Get some practice on the new characters. We might need them.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "roof13"
+ },
+ "roof13": {
+  "speaker": "Luca, Lily & {name}",
+  "text": "Yes, sir!",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "partner"
+ },
+ "Naib": {
+  "speaker": "Naib",
+  "text": "I thought I could look after everybody on my own. Thank you for showing me I don't have to.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "promise"
+ },
+ "Qi": {
+  "speaker": "Qi",
+  "text": "I came up through the academy too. You reminded me of myself, only much braver.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "promise"
+ },
+ "Luca": {
+  "speaker": "Luca",
+  "text": "I was going to calculate our odds. Forget it. Let's just win.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "promise"
+ },
+ "Lily": {
+  "speaker": "Lily",
+  "text": "If my hands shake tomorrow, call my name. Loud!",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "promise"
+ },
+ "promise": {
+  "speaker": "player",
+  "text": "(Smiles.) We're going to win the championship.",
+  "background": "image2.jpeg",
+  "music": "stream",
+  "next": "done"
+ },
+ "E3": {
+  "speaker": "system",
+  "text": "League ruling: OPH player {name} took part in match fixing. A lifetime ban takes effect immediately.",
+  "background": "image15.jpeg",
+  "music": "cello",
+  "next": "locker"
+ },
+ "locker": {
+  "speaker": "narrator",
+  "text": "Your jersey hangs beside Qi's felt charm. She once told you it had been blessed for good luck. OPH go to the Abyss one player short. The coach fills in. They lose badly. Around the league, your name becomes a punchline.",
+  "background": "image16.jpeg",
+  "music": "cello",
+  "next": "done"
+ },
+ "E4": {
+  "speaker": "system",
+  "text": "League ruling: {name} committed repeated boosting violations. OPH have terminated the contract. The league has issued a suspension.",
+  "background": "image17.jpeg",
+  "music": "cello",
+  "next": "forum"
+ },
+ "forum": {
+  "speaker": "narrator",
+  "text": "The posts scroll past. One last message stops you.",
+  "background": "image18.jpeg",
+  "music": "cello",
+  "next": "forum1"
+ },
+ "forum1": {
+  "speaker": "OPH.LILY",
+  "text": "We trusted you.",
+  "background": "image18.jpeg",
+  "music": "cello",
+  "next": "done"
+ },
+ "E5": {
+  "speaker": "Naib",
+  "text": "(Peels an apple beside your bed.) The doctor says your hand can't take intensive practice anymore.",
+  "background": "image19.jpeg",
+  "music": "cello",
+  "next": "E51"
+ },
+ "E51": {
+  "speaker": "Naib",
+  "text": "If you keep going, even lifting things could become difficult. ...I'm sorry I didn't notice sooner.",
+  "background": "image19.jpeg",
+  "music": "cello",
+  "next": "E52"
+ },
+ "E52": {
+  "speaker": "narrator",
+  "text": "On television, the commentators call OPH's name. You are no longer among the players. Some injuries stay with you.",
+  "background": "image19.jpeg",
+  "music": "cello",
+  "next": "done"
+ },
+ "leagueLeak": {
+  "speaker": "system",
+  "background": "image17.jpeg",
+  "music": "cello",
+  "text": "League ruling: {name} disclosed confidential OPH tactics. Contract terminated. League suspension effective immediately.",
+  "next": "forum"
+ }
+}

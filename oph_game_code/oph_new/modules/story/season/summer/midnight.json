@@ -1,0 +1,195 @@
+{
+ "wrist": {
+  "text": "Hey. Why is your wrist shaking? Don't tuck it behind your back. I saw it.",
+  "speaker": "contact",
+  "background": "09",
+  "next": "doctor",
+  "options": [
+   {
+    "text": "Go see the team doctor.",
+    "next": "doctor",
+    "effects": {
+     "stats": {
+      "health": 20
+     },
+     "flags": {
+      "team_doctor": true
+     }
+    }
+   },
+   {
+    "text": "It’s fine. Give it a couple of days.",
+    "next": "hide",
+    "effects": {
+     "affinity": {
+      "contact": -3
+     },
+     "stats": {
+      "operation": -2,
+      "awareness": -2,
+      "reaction": -2,
+      "teamwork": -2,
+      "mentality": -2,
+      "health": -2
+     },
+     "growth": -1,
+     "flags": {
+      "concealed_injury": true
+     }
+    }
+   }
+  ]
+ },
+ "doctor": {
+  "text": "Visit the hospital through Explore. The team doctor prescribes rest. You'll sit out the regular-season tiebreaker.",
+  "speaker": "narrator",
+  "background": "09",
+  "next": "33"
+ },
+ "hide": {
+  "text": "A pro player's hands are their livelihood. You keep the pain to yourself.",
+  "speaker": "narrator",
+  "background": "09",
+  "next": "33"
+ },
+ "33": {
+  "text": "Still awake? Is it the stream?",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "34"
+ },
+ "34": {
+  "text": "...Yeah. You always seem so unbothered. Lily told me what people sent you...",
+  "speaker": "player",
+  "background": "08",
+  "next": "35"
+ },
+ "35": {
+  "text": "He sits quietly for a moment. “It gets to me, too.”",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "36"
+ },
+ "36": {
+  "text": "But you always look like you've got everything under control.",
+  "speaker": "player",
+  "background": "08",
+  "next": "37"
+ },
+ "37": {
+  "text": "When we first formed OPH, I made a mistake onstage that nearly knocked us out in groups. Fans from all over the league were furious. I couldn't bring myself to open the forums.",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "38"
+ },
+ "38": {
+  "text": "What happened after that?",
+  "speaker": "player",
+  "background": "08",
+  "next": "39"
+ },
+ "39": {
+  "text": "I got used to it. Nobody starts out good at taking criticism. We can't control what people say online. We don't need to.",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "40"
+ },
+ "40": {
+  "text": "I think I get it. I'll try to give you less to worry about. Why are you still up, though? Waiting for me?",
+  "speaker": "player",
+  "background": "08",
+  "next": "40_1"
+ },
+ "41": {
+  "text": "You keep looking at him, hoping he'll say more.",
+  "speaker": "narrator",
+  "background": "08",
+  "next": "42"
+ },
+ "42": {
+  "text": "Someone once said that when I watch replays, I look like I'm arguing with the screen.",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "42_1"
+ },
+ "43": {
+  "text": "He doesn't seem inclined to say anything else.",
+  "speaker": "narrator",
+  "background": "08",
+  "next": "done",
+  "options": [
+   {
+    "text": "Sit with him and watch.",
+    "next": "watch",
+    "effects": {
+     "affinity": {
+      "Naib": 10
+     },
+     "primary": 5,
+     "stats": {
+      "health": -6
+     }
+    }
+   },
+   {
+    "text": "Tell him to get some sleep.",
+    "next": "urge",
+    "effects": {}
+   },
+   {
+    "text": "Leave him a cup of hot water and slip away.",
+    "next": "water",
+    "effects": {
+     "affinity": {
+      "Naib": 5
+     },
+     "stats": {
+      "health": 5
+     }
+    }
+   }
+  ]
+ },
+ "watch": {
+  "text": "You pull up a chair and stay until the replay ends.",
+  "speaker": "narrator",
+  "background": "08",
+  "next": "done"
+ },
+ "soft": {
+  "text": "...You nag. He turns off the lights and heads to bed.",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "done"
+ },
+ "cold": {
+  "text": "Worry about yourself.",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "done"
+ },
+ "water": {
+  "text": "You leave the cup within his reach and pull the door shut behind you.",
+  "speaker": "narrator",
+  "background": "08",
+  "next": "done"
+ },
+ "40_1": {
+  "text": "I'm watching BLK's replays.",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "41"
+ },
+ "42_1": {
+  "text": "Who said that?",
+  "speaker": "player",
+  "background": "08",
+  "next": "42_2"
+ },
+ "42_2": {
+  "text": "Someone who gave up.",
+  "speaker": "Naib",
+  "background": "08",
+  "next": "43"
+ }
+}

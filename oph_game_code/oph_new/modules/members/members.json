@@ -1,0 +1,33 @@
+{
+  "gift_gain": 5, "starter_quantity": 2, "story_threshold": 10,
+  "roster": {
+    "Naib": {
+      "name":"Naib Subedar", "id":"OPH. NAIB", "role":"Captain  /  Rescuer", "type":"ISFJ", "main":"Mercenary",
+      "personality":"Quiet and persistent. He keeps his word, watches out for his teammates and would rather do a favor than admit he cares.",
+      "bio":"Naib left high school to play professionally. He and Jack founded the first OPH roster. Money was tight, and by the time they lost their last match, the players could barely speak to one another. The team folded. Jack found an audience as a strategy streamer. Naib kept playing and built OPH again. Today he captains its second roster.",
+      "likes":"Family-size bags of chips, sports and his teammates.", "gift":"Family-size chips", "item":"gift_chips", "title":"The Last Handful",
+      "memory":"Naib tips a family-size bag of chips into four paper cups. He folds the top over the handful left inside.\n\n“Saving those for later?” you ask.\n\n“For you. You always come out of review last.” He slides the bag across the bench before you can thank him."
+    },
+    "Qi": {
+      "name":"Qi Shiyi", "id":"OPH. QI", "role":"Vice Captain  /  Kiter & Harasser", "type":"ENTJ", "main":"Antiquarian",
+      "personality":"Gentle, approachable and attentive to detail. She rarely raises her voice. When she does lose her temper, everyone knows to give her space.",
+      "bio":"Born Xiao Yao, the much-loved seventh daughter of her family, she grew up alongside Tang Si. She entered the youth squad under the name Qi Shiyi the year Tang Si left to study abroad. A year later OPH offered Shiyi a spot. Two years after that, Tang Si came home with her studies complete.",
+      "likes":"Felt dolls, cooking and practice.", "gift":"Felt doll", "item":"gift_felt_doll", "title":"An Uneven Stitch",
+      "memory":"A little felt bird sits beside the rice cooker. One wing is shorter than the other.\n\n“I followed the pattern twice,” Shiyi says. “Tang Si still knew which one was mine.”\n\nYou turn the bird so its short wing faces out. Shiyi smiles and leaves it that way."
+    },
+    "Luca": {
+      "name":"Luca Balsa", "id":"OPH. LUCA", "role":"Decoder", "type":"ENTP", "main":"Prisoner",
+      "personality":"Lively, guileless and tenacious. A good question can keep him at his desk long after practice ends.",
+      "bio":"Luca grew up around his father and his father's research partner, Professor Alva Lorenz. In his second year of university he earned a place in Lorenz's lab. Naib's invitation to OPH came at the same time. Already the top-ranked Prisoner by a wide margin and skilled across several games, Luca put his degree on hold to join the team. He still wants that doctorate.",
+      "likes":"Hamsters, research and writing game guides.", "gift":"Pocket lab notebook", "item":"gift_lab_book", "title":"Margin Notes",
+      "memory":"Luca shows you the draft of his decoding guide. A tiny hamster is pencilled beside every difficult timing window.\n\n“Does the hamster mean something?”\n\n“It means I had to try that bit more than once.” He hands you the pencil. “Here. Mark the first place I lost you.”"
+    },
+    "Lily": {
+      "name":"Lily Barriere", "id":"OPH. LILY", "role":"Support", "type":"ESTP", "main":"",
+      "personality":"Outgoing and upbeat. When she is anxious or feels cornered, her temper can flare.",
+      "bio":"Seventeen-year-old Lily is the daughter of a well-known tycoon. Her brother Simon, an accomplished animal trainer, supported her interest in games. Her parents loved her but opposed it, and her father's violent behavior drove her to leave home. She made a living streaming before OPH invited her to join. In time, her parents came around to her esports career.",
+      "likes":"", "gift":"Stream charm", "item":"gift_stream_charm", "title":"Before Going Live",
+      "memory":"Lily checks the microphone three times. On the preview screen her smile is perfectly steady. Her foot keeps tapping under the desk.\n\n“Can you stay for the countdown?” she asks. You pull up a chair.\n\nAt zero she waves to the camera. Under the desk, her foot goes still."
+    }
+  }
+}

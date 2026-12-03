@@ -1,0 +1,422 @@
+[
+ {
+  "title": "Captain's Talk",
+  "nodes": {
+   "1": {
+    "text": "(Without turning around) Get your things and go to bed. Wait. Why did you hesitate on that rescue today?",
+    "speaker": "Naib",
+    "background": "1",
+    "options": [
+     {
+      "text": "I was afraid a failed rescue would cost us the tempo.",
+      "effects": {
+       "bond": 5,
+       "all": 2
+      },
+      "next": "2"
+     },
+     {
+      "text": "I didn't think it was the right time to rescue.",
+      "effects": {
+       "bond": 3,
+       "rescue": 1
+      },
+      "next": "2"
+     },
+     {
+      "text": "Honestly? I don't know.",
+      "effects": {
+       "bond": 3
+      },
+      "next": "2"
+     }
+    ],
+    "next": "2"
+   },
+   "2": {
+    "text": "(Turns his chair.) The worst thing a rescuer can do is hesitate. Every second you hesitate is another second your teammate spends on that chair.",
+    "speaker": "Naib",
+    "background": "1",
+    "next": "3"
+   },
+   "3": {
+    "text": "When I started out, I wanted to be a hundred percent certain about every decision. There's no such thing in a match. You trust your teammates to catch you.",
+    "speaker": "Naib",
+    "background": "1",
+    "next": "4"
+   },
+   "4": {
+    "text": "(Moves a family-size bag of chips off the next chair.) Sit down. Let's watch it again.",
+    "speaker": "Naib",
+    "background": "1",
+    "options": [
+     {
+      "text": "Sit down and study the replay.",
+      "effects": {
+       "rescue": 1,
+       "health": -5,
+       "bond": 5
+      },
+      "next": "5"
+     },
+     {
+      "text": "Captain, why are you still practicing this late?",
+      "effects": {
+       "bond": 3
+      },
+      "next": "4_1_0"
+     }
+    ],
+    "next": "5"
+   },
+   "5": {
+    "text": "Go get some sleep. Don't make the same mistake tomorrow.",
+    "speaker": "Naib",
+    "background": "1",
+    "next": "6"
+   },
+   "6": {
+    "text": "(As you reach the door) Your follow-up after that rescue was pretty good, though.",
+    "speaker": "Naib",
+    "background": "1",
+    "next": "done"
+   },
+   "start": {
+    "text": "At three in the morning, you slip into the training room for the gear you left behind. Naib sits alone with a match replay paused.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "1"
+   },
+   "4_1_0": {
+    "text": "Habit. (Pauses.) Someone used to tease me about living in the training room.",
+    "speaker": "Naib",
+    "background": "1",
+    "next": "4_1_1"
+   },
+   "4_1_1": {
+    "text": "He leaves it there. You let the question go.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "5"
+   }
+  },
+  "reward": {
+   "bond": 5
+  }
+ },
+ {
+  "title": "Two Generations",
+  "nodes": {
+   "1": {
+    "text": "What brings you up here?",
+    "speaker": "Naib",
+    "background": "2",
+    "options": [
+     {
+      "text": "Couldn't sleep. Just getting some air.",
+      "effects": {},
+      "next": "2"
+     },
+     {
+      "text": "You weren't in the training room. I was worried.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "1_1_0"
+     }
+    ],
+    "next": "2"
+   },
+   "2": {
+    "text": "He hands you the photo. Five young players. In the middle, a tall boy has an arm slung around a younger Naib.",
+    "speaker": "narrator",
+    "background": "2",
+    "next": "3"
+   },
+   "3": {
+    "text": "Is this… OPH?",
+    "speaker": "player",
+    "background": "2",
+    "next": "4"
+   },
+   "4": {
+    "text": "The first roster. I left high school to compete. Identity V tournaments were just starting out. A few friends and I built a team. Our first Abyss run went well.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "5"
+   },
+   "5": {
+    "text": "My ID was WristbandStillOn. Don't laugh. (Points at the tall boy.) That's Jack. We founded OPH together, slept in internet cafés and lived on instant noodles for half a year.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "6"
+   },
+   "6": {
+    "text": "I thought as long as we had each other, OPH couldn't lose.",
+    "speaker": "Naib",
+    "background": "2",
+    "options": [
+     {
+      "text": "What happened?",
+      "effects": {},
+      "next": "6_0_0"
+     }
+    ],
+    "next": "7"
+   },
+   "7": {
+    "text": "What will you say?",
+    "speaker": "narrator",
+    "background": "2",
+    "options": [
+     {
+      "text": "Is that why you put together the second roster?",
+      "effects": {
+       "bond": 5
+      },
+      "next": "7_0_0"
+     },
+     {
+      "text": "Captain, you're not alone now.",
+      "effects": {
+       "bond": 10,
+       "all": 5
+      },
+      "next": "7_1_0"
+     }
+    ],
+    "next": "8"
+   },
+   "8": {
+    "text": "I went looking for Qi, Luca and Lily. Qi came up through our academy. Luca was number one on Prisoner. I waited outside his lab for three days.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "9"
+   },
+   "9": {
+    "text": "Lily came to us. Wanted to go pro. She'd fallen out with her family.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "10"
+   },
+   "10": {
+    "text": "(Smiles.) What a bunch of oddballs. I told them how broke we were, how hard it'd be. Nobody left. This time I don't want to carry it alone.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "11"
+   },
+   "11": {
+    "text": "(Slips the photo into his pocket.) Keep this between us. Especially from Lily. She'd tell her whole stream.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "done"
+   },
+   "start": {
+    "text": "Naib leans against the rooftop railing, an old photograph in his hand.",
+    "speaker": "narrator",
+    "background": "2",
+    "next": "1"
+   },
+   "1_1_0": {
+    "text": "Busybody. (He makes room beside him.)",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "2"
+   },
+   "6_0_0": {
+    "text": "We lost a final that mattered. Everyone blamed someone else. So did I.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "6_0_1"
+   },
+   "6_0_1": {
+    "text": "Jack and I argued all night. He said I was stubborn and tried to carry everything. I said he didn't care if we won. Neither of us backed down.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "6_0_2"
+   },
+   "6_0_2": {
+    "text": "The next day the team split up. Jack quit competing. He's a well-known streamer now. He's doing well.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "7"
+   },
+   "7_0_0": {
+    "text": "Yeah. I wanted to prove OPH wasn't a mistake. I… we would keep fighting.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "8"
+   },
+   "7_1_0": {
+    "text": "(Pulls his cap lower.) I know.",
+    "speaker": "Naib",
+    "background": "2",
+    "next": "8"
+   }
+  },
+  "reward": {
+   "rescue": 1
+  }
+ },
+ {
+  "title": "A Date?",
+  "nodes": {
+   "1": {
+    "text": "Why not?",
+    "speaker": "player",
+    "background": "3",
+    "next": "2"
+   },
+   "2": {
+    "text": "Lily would come, then Luca, then Qi would say, “I'll come too.” At that point it's a team outing.",
+    "speaker": "Naib",
+    "background": "3",
+    "next": "3"
+   },
+   "3": {
+    "text": "Naib comes back with two meals, a huge box of fries and an ice cream cone.",
+    "speaker": "narrator",
+    "background": "4",
+    "next": "4"
+   },
+   "4": {
+    "text": "Captain… I thought you'd eat less.",
+    "speaker": "player",
+    "background": "4",
+    "next": "5"
+   },
+   "5": {
+    "text": "I thought this was eating less. (Sets the cone in front of you.)",
+    "speaker": "Naib",
+    "background": "4",
+    "next": "6"
+   },
+   "6": {
+    "text": "His burger barely moves. The fries disappear one by one.",
+    "speaker": "narrator",
+    "background": "4",
+    "options": [
+     {
+      "text": "Do you really like fries, Captain?",
+      "effects": {
+       "bond": 5
+      },
+      "next": "6_0_0"
+     },
+     {
+      "text": "Slide your fries over to him.",
+      "effects": {
+       "bond": 8
+      },
+      "next": "6_1_0"
+     },
+     {
+      "text": "Dip a fry in your ice cream.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "6_2_0"
+     }
+    ],
+    "next": "7"
+   },
+   "7": {
+    "text": "Why did you ask me out today?",
+    "speaker": "player",
+    "background": "4",
+    "next": "8"
+   },
+   "8": {
+    "text": "(Looks out the window.) To thank you. The base feels more alive since you got here. The training room's noisy. There's another person stealing food at dinner. I don't sit alone at my station as often.",
+    "speaker": "Naib",
+    "background": "4",
+    "next": "9"
+   },
+   "9": {
+    "text": "Streetlights come on along the way home. The fries Naib bought “for the others” are already half gone.",
+    "speaker": "narrator",
+    "background": "9",
+    "next": "10"
+   },
+   "10": {
+    "text": "{name}. When it's just us, you don't have to call me Captain. Just Naib.",
+    "speaker": "Naib",
+    "background": "9",
+    "options": [
+     {
+      "text": "Okay, Naib.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "done"
+     },
+     {
+      "text": "So, Naib, is the next cone still on you?",
+      "effects": {
+       "bond": 5
+      },
+      "next": "10_1_0"
+     }
+    ],
+    "next": "done"
+   },
+   "start": {
+    "text": "{name}. Free tonight? Dinner's on me. Don't tell anyone.",
+    "speaker": "Naib",
+    "background": "3",
+    "next": "1"
+   },
+   "6_0_0": {
+    "text": "They're okay. (Takes another.) Fine. I like anything made of potatoes.",
+    "speaker": "Naib",
+    "background": "4",
+    "next": "7"
+   },
+   "6_1_0": {
+    "text": "You're not eating those?",
+    "speaker": "Naib",
+    "background": "4",
+    "next": "6_1_1"
+   },
+   "6_1_1": {
+    "text": "You seem to like them.",
+    "speaker": "player",
+    "background": "4",
+    "next": "6_1_2"
+   },
+   "6_1_2": {
+    "text": "(After a moment, he takes them.) Next ice cream's on me, too.",
+    "speaker": "Naib",
+    "background": "4",
+    "next": "7"
+   },
+   "6_2_0": {
+    "text": "What are you doing?",
+    "speaker": "Naib",
+    "background": "4",
+    "next": "6_2_1"
+   },
+   "6_2_1": {
+    "text": "Try it. It's good.",
+    "speaker": "player",
+    "background": "4",
+    "next": "6_2_2"
+   },
+   "6_2_2": {
+    "text": "(He dips one. Then another.) Not bad.",
+    "speaker": "Naib",
+    "background": "4",
+    "next": "7"
+   },
+   "10_1_0": {
+    "text": "Pushing your luck.",
+    "speaker": "Naib",
+    "background": "9",
+    "next": "done"
+   }
+  },
+  "reward": {
+   "rescue": 5
+  }
+ }
+]

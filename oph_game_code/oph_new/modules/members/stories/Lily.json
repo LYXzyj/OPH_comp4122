@@ -1,0 +1,343 @@
+[
+ {
+  "title": "On Air",
+  "nodes": {
+   "1": {
+    "text": "“Lily looks adorable!” “Botched another rescue lol.” “What good is a support?” “What's that long-distance champion joke?”",
+    "speaker": "narrator",
+    "background": "1",
+    "options": [
+     {
+      "text": "Read her the sweet comments.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "2"
+     },
+     {
+      "text": "Delete “What good is a support?”",
+      "effects": {
+       "bond": 5
+      },
+      "next": "1_1_0"
+     },
+     {
+      "text": "Read “What's that long-distance champion joke?”",
+      "effects": {
+       "bond": 8
+      },
+      "next": "1_2_0"
+     }
+    ],
+    "next": "2"
+   },
+   "2": {
+    "text": "Here's a trick. Don't look at the camera. Read the chat like you're talking to friends. If you're nervous, count the colors on the screen. That's how I get through it.",
+    "speaker": "Lily",
+    "background": "1",
+    "options": [
+     {
+      "text": "You get nervous too?",
+      "effects": {
+       "bond": 8
+      },
+      "next": "2_0_0"
+     }
+    ],
+    "next": "3"
+   },
+   "3": {
+    "text": "Be my guest next stream! I've already told chat you're OPH's smoothest-talking rookie.",
+    "speaker": "Lily",
+    "background": "1",
+    "next": "4"
+   },
+   "4": {
+    "text": "When did I ever—",
+    "speaker": "player",
+    "background": "1",
+    "next": "5"
+   },
+   "5": {
+    "text": "It's settled!",
+    "speaker": "Lily",
+    "background": "1",
+    "next": "done"
+   },
+   "start": {
+    "text": "(Slumps in her gaming chair.) I'm wiped! Five hours on air! {name}, help me pick some funny comments to read next time?",
+    "speaker": "Lily",
+    "background": "1",
+    "next": "1"
+   },
+   "1_1_0": {
+    "text": "…Why'd you delete it? It's okay. I see that every day. (She smiles to herself.)",
+    "speaker": "Lily",
+    "background": "1",
+    "next": "2"
+   },
+   "1_2_0": {
+    "text": "LongDistanceChampion was my ID! I could run a hunter around for an entire match. (Hands on hips.) Hence the name!",
+    "speaker": "Lily",
+    "background": "1",
+    "next": "1_2_1"
+   },
+   "1_2_1": {
+    "text": "Something flickers across her face.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "2"
+   },
+   "2_0_0": {
+    "text": "Of course! My hands shake before every match. But here they don't. This is a place I chose for myself.",
+    "speaker": "Lily",
+    "background": "1",
+    "next": "3"
+   }
+  },
+  "reward": {
+   "bond": 5
+  }
+ },
+ {
+  "title": "Running Away",
+  "nodes": {
+   "1": {
+    "text": "You found me. Sit down? I don't want to be alone tonight. Want to know where LongDistanceChampion really came from? It wasn't a game. I ran away from home my last year of high school.",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "2"
+   },
+   "2": {
+    "text": "Dad's wealthy. Simon, my brother, is an amazing animal trainer. I felt like I was nothing. My parents wanted me to finish school, study business overseas and take over the company.",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "3"
+   },
+   "3": {
+    "text": "I wanted to play, stream and go pro. They said games were a waste of time. We fought. That night I packed my bag and ran. I ran until dawn.",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "4"
+   },
+   "4": {
+    "text": "(Smiles, eyes reddening.) That's why I called myself LongDistanceChampion.",
+    "speaker": "Lily",
+    "background": "2",
+    "options": [
+     {
+      "text": "Listen quietly.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "5"
+     },
+     {
+      "text": "You must have been terrified.",
+      "effects": {
+       "bond": 8
+      },
+      "next": "4_1_0"
+     }
+    ],
+    "next": "5"
+   },
+   "5": {
+    "text": "My first month streaming, twelve people watched. My brother came every day on an alt, sent gifts and wrote, “This streamer is amazing!” I only found out later it was him.",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "6"
+   },
+   "6": {
+    "text": "Then Naib asked me to join OPH. My parents eventually gave in. Sometimes I think they just ran out of ways to stop me. That's different from believing in me.",
+    "speaker": "Lily",
+    "background": "2",
+    "options": [
+     {
+      "text": "You made the right choice. You're OPH's support.",
+      "effects": {
+       "bond": 10,
+       "kite": 1
+      },
+      "next": "7"
+     },
+     {
+      "text": "Invite them to the next match.",
+      "effects": {
+       "bond": 8
+      },
+      "next": "6_1_0"
+     }
+    ],
+    "next": "7"
+   },
+   "7": {
+    "text": "(Gets up and brushes off her trousers.) There! That's classified OPH information. Don't tell Naib!",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "8"
+   },
+   "8": {
+    "text": "But Naib's right by the stairs.",
+    "speaker": "player",
+    "background": "2",
+    "next": "9"
+   },
+   "9": {
+    "text": "A cough from the landing. Footsteps hurry away.",
+    "speaker": "narrator",
+    "background": "2",
+    "next": "10"
+   },
+   "10": {
+    "text": "Naib!!",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "done"
+   },
+   "start": {
+    "text": "Lily hugs her knees on the steps, looking at a family photo on her phone.",
+    "speaker": "narrator",
+    "background": "2",
+    "next": "1"
+   },
+   "4_1_0": {
+    "text": "Terrified. But going back felt like losing.",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "5"
+   },
+   "6_1_0": {
+    "text": "I'm scared. But if you're there with me… maybe.",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "7"
+   }
+  },
+  "reward": {
+   "assist": 1
+  }
+ },
+ {
+  "title": "Colors",
+  "nodes": {
+   "1": {
+    "text": "Bright signs line the shopping street.",
+    "speaker": "narrator",
+    "background": "4",
+    "next": "2"
+   },
+   "2": {
+    "text": "This place has the best shoes! And that one has hats in twelve colors!",
+    "speaker": "Lily",
+    "background": "4",
+    "next": "3"
+   },
+   "3": {
+    "text": "She pulls you from shop to shop until your hands are full of bags.",
+    "speaker": "narrator",
+    "background": "4",
+    "next": "4"
+   },
+   "4": {
+    "text": "(Stops outside a little shop.) This was the first place I went the day I ran away. I was scared and ducked in out of the rain. The owner gave me a rainbow hair tie.",
+    "speaker": "Lily",
+    "background": "4",
+    "next": "5"
+   },
+   "5": {
+    "text": "I've loved bright colors ever since. When there are lots of colors, things don't look so scary. Today I'm buying you something. Pick the brightest thing you see!",
+    "speaker": "Lily",
+    "background": "4",
+    "options": [
+     {
+      "text": "A rainbow hair tie.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "5_0_0"
+     },
+     {
+      "text": "A neon yellow wristband.",
+      "effects": {
+       "bond": 5,
+       "health": 5
+      },
+      "next": "5_1_0"
+     },
+     {
+      "text": "The darkest coat on the rack.",
+      "effects": {
+       "bond": 3
+      },
+      "next": "5_2_0"
+     }
+    ],
+    "next": "6"
+   },
+   "6": {
+    "text": "On the way home, Lily stops.",
+    "speaker": "narrator",
+    "background": "4",
+    "next": "7"
+   },
+   "7": {
+    "text": "My hands haven't shaken in our recent scrims. I used to walk onstage feeling like I was the only person there. Every mistake felt like my fault. Now I know someone's behind me. If I slip, you'll catch me.",
+    "speaker": "Lily",
+    "background": "4",
+    "options": [
+     {
+      "text": "We'll always be there.",
+      "effects": {
+       "bond": 10,
+       "assist": 5
+      },
+      "next": "8"
+     },
+     {
+      "text": "Long-distance champion, you don't have to run alone anymore.",
+      "effects": {
+       "bond": 10,
+       "health": 5
+      },
+      "next": "8"
+     }
+    ],
+    "next": "8"
+   },
+   "8": {
+    "text": "(Stares, then nods hard.) Yeah! I ran a long, long way to get to OPH. Now I want to go the distance with all of you!",
+    "speaker": "Lily",
+    "background": "4",
+    "next": "done"
+   },
+   "start": {
+    "text": "{name}! Day off! Come shopping with me! No saying no. I've already cleared it with the captain!",
+    "speaker": "Lily",
+    "background": "3",
+    "next": "1"
+   },
+   "5_0_0": {
+    "text": "Just like mine!",
+    "speaker": "Lily",
+    "background": "4",
+    "next": "6"
+   },
+   "5_1_0": {
+    "text": "Wear it for matches! I'll be able to spot you straight away!",
+    "speaker": "Lily",
+    "background": "4",
+    "next": "6"
+   },
+   "5_2_0": {
+    "text": "No way! Too dark! (Puts it back and presses a hot-pink cap into your hands.) This one!",
+    "speaker": "Lily",
+    "background": "4",
+    "next": "6"
+   }
+  },
+  "reward": {
+   "assist": 1
+  }
+ }
+]

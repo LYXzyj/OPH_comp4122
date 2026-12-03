@@ -1,0 +1,363 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://oph_new/modules/story/layers/card.tscn" id="card"]
+[ext_resource type="Script" path="res://oph_new/modules/story/chapters.gd" id="code"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/assets/room.png" id="room"]
+[ext_resource type="Texture2D" path="res://oph_new/home_assets/academy.png" id="academy"]
+[ext_resource type="Texture2D" path="res://oph_new/naib.png" id="partner"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/glass.svg" id="glass"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/bezel.svg" id="bezel"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/arrow.svg" id="arrow"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/lock.svg" id="lock"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/book.svg" id="book"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/check.svg" id="check"]
+[ext_resource type="Texture2D" path="res://assets/opening_arena.png" id="arena"]
+[ext_resource type="PackedScene" path="res://oph_new/modules/story/route/ice.tscn" id="ice"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/route/path.svg" id="path"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/route/ice.svg" id="popup_ice"]
+[sub_resource type="SystemFont" id="font"]
+font_names = PackedStringArray("Bahnschrift","Arial")
+font_weight = 800
+font_italic = true
+[node name="Storyline" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("code")
+
+[node name="Room" type="TextureRect" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+texture = ExtResource("room")
+mouse_filter = 2
+expand_mode = 1
+
+[node name="BlueAtmosphere" type="ColorRect" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+mouse_filter = 2
+color = Color(0.01,0.09,0.24,0.49)
+
+[node name="Sidebar" type="ColorRect" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0.185
+anchor_bottom = 1
+mouse_filter = 2
+color = Color(0.08,0.37,0.60,0.83)
+
+[node name="Division" type="ColorRect" parent="."]
+anchor_left = 0.184
+anchor_top = 0
+anchor_right = 0.185
+anchor_bottom = 1
+mouse_filter = 2
+color = Color(0.13,0.6,0.85,0.8)
+
+[node name="Home" parent="." instance=ExtResource("card")]
+anchor_left = 0.011
+anchor_right = 0.171
+anchor_top = 0.012
+anchor_bottom = 0.075
+caption = "HOME"
+metadata_text = "RETURN"
+symbol = ExtResource("book")
+
+
+[node name="Brand" type="Label" parent="."]
+anchor_left = 0.022
+anchor_top = 0.081
+anchor_right = 0.182
+anchor_bottom = 0.161
+text = "OPH"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 35
+theme_override_colors/font_color = Color(0.93,0.98,1,1)
+vertical_alignment = 1
+
+[node name="BrandSub" type="Label" parent="."]
+anchor_left = 0.023
+anchor_top = 0.153
+anchor_right = 0.183
+anchor_bottom = 0.2
+text = "STORYLINE"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.93,0.98,1,1)
+vertical_alignment = 1
+
+[node name="Partner" type="TextureRect" parent="."]
+anchor_left = 0.023
+anchor_top = 0.209
+anchor_right = 0.163
+anchor_bottom = 0.369
+texture = ExtResource("partner")
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Contact" type="Label" parent="."]
+anchor_left = 0.019
+anchor_top = 0.369
+anchor_right = 0.184
+anchor_bottom = 0.419
+text = "TEAM CONTACT"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.93,0.98,1,1)
+vertical_alignment = 1
+
+[node name="Chapter0" parent="." instance=ExtResource("ice")]
+anchor_left = 0.008
+anchor_top = 0.433
+anchor_right = 0.17800000000000002
+anchor_bottom = 0.514
+caption = "Youth Academy"
+metadata_text = "CHAPTER 01"
+symbol = ExtResource("book")
+
+[node name="Chapter1" parent="." instance=ExtResource("ice")]
+anchor_left = 0.008
+anchor_top = 0.521
+anchor_right = 0.17800000000000002
+anchor_bottom = 0.602
+caption = "IVL Summer"
+metadata_text = "CHAPTER 02"
+symbol = ExtResource("book")
+
+[node name="Chapter2" parent="." instance=ExtResource("ice")]
+anchor_left = 0.008
+anchor_top = 0.609
+anchor_right = 0.17800000000000002
+anchor_bottom = 0.69
+caption = "Abyss Group Stage"
+metadata_text = "CHAPTER 03"
+symbol = ExtResource("book")
+
+[node name="Chapter3" parent="." instance=ExtResource("ice")]
+anchor_left = 0.008
+anchor_top = 0.6970000000000001
+anchor_right = 0.17800000000000002
+anchor_bottom = 0.778
+caption = "Abyss Global Finals"
+metadata_text = "CHAPTER 04"
+symbol = ExtResource("book")
+
+[node name="Chapter4" parent="." instance=ExtResource("ice")]
+anchor_left = 0.008
+anchor_top = 0.7849999999999999
+anchor_right = 0.17800000000000002
+anchor_bottom = 0.8659999999999999
+caption = "Autumn League"
+metadata_text = "CHAPTER 05"
+symbol = ExtResource("book")
+
+[node name="Chapter5" parent="." instance=ExtResource("ice")]
+anchor_left = 0.008
+anchor_top = 0.873
+anchor_right = 0.17800000000000002
+anchor_bottom = 0.954
+caption = "Asian Games"
+metadata_text = "CHAPTER 06"
+symbol = ExtResource("book")
+
+[node name="Chapter" type="Label" parent="."]
+anchor_left = 0.211
+anchor_top = 0.041
+anchor_right = 0.661
+anchor_bottom = 0.087
+text = "/  CHAPTER 01"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.20,0.89,1,1)
+vertical_alignment = 1
+
+[node name="Title" type="Label" parent="."]
+anchor_left = 0.208
+anchor_top = 0.091
+anchor_right = 0.988
+anchor_bottom = 0.178
+text = "YOUTH ACADEMY"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 34
+theme_override_colors/font_color = Color(0.93,0.98,1,1)
+vertical_alignment = 1
+
+[node name="Route" type="TextureRect" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+texture = ExtResource("path")
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Image0" type="TextureRect" parent="."]
+anchor_left = 0.22
+anchor_top = 0.382
+anchor_right = 0.355
+anchor_bottom = 0.494
+texture = ExtResource("academy")
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Stage0" parent="." instance=ExtResource("ice")]
+anchor_left = 0.216
+anchor_top = 0.49
+anchor_right = 0.359
+anchor_bottom = 0.576
+caption = "Arrival"
+metadata_text = "STAGE 1-1"
+symbol = ExtResource("book")
+
+[node name="Stage1" parent="." instance=ExtResource("ice")]
+anchor_left = 0.408
+anchor_top = 0.395
+anchor_right = 0.5579999999999999
+anchor_bottom = 0.481
+caption = "First Review"
+metadata_text = "STAGE 1-2"
+symbol = ExtResource("book")
+
+[node name="Stage2" parent="." instance=ExtResource("ice")]
+anchor_left = 0.61
+anchor_top = 0.478
+anchor_right = 0.76
+anchor_bottom = 0.564
+caption = "Team Session"
+metadata_text = "STAGE 1-3"
+symbol = ExtResource("book")
+
+[node name="Image3" type="TextureRect" parent="."]
+anchor_left = 0.818
+anchor_top = 0.252
+anchor_right = 0.961
+anchor_bottom = 0.364
+texture = ExtResource("arena")
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Stage3" parent="." instance=ExtResource("ice")]
+anchor_left = 0.814
+anchor_top = 0.36
+anchor_right = 0.965
+anchor_bottom = 0.44599999999999995
+caption = "Match Day"
+metadata_text = "STAGE 1-4"
+symbol = ExtResource("book")
+
+[node name="Pointer" type="TextureRect" parent="."]
+anchor_left = 0.27
+anchor_top = 0.34
+anchor_right = 0.29400000000000004
+anchor_bottom = 0.379
+texture = ExtResource("arrow")
+mouse_filter = 2
+expand_mode = 1
+visible = false
+
+[node name="Popup" type="Control" parent="."]
+anchor_left = 0.22
+anchor_top = 0.6
+anchor_right = 0.545
+anchor_bottom = 0.84
+visible = false
+
+[node name="Plate" type="TextureRect" parent="Popup"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+texture = ExtResource("popup_ice")
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Edge" type="TextureRect" parent="Popup"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+texture = ExtResource("bezel")
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Heading" type="Label" parent="Popup"]
+anchor_left = 0.075
+anchor_top = 0.075
+anchor_right = 0.9349999999999999
+anchor_bottom = 0.315
+text = "STAGE 1-1"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.02,0.14,0.25,1)
+vertical_alignment = 1
+
+[node name="Synopsis" type="Label" parent="Popup"]
+anchor_left = 0.075
+anchor_top = 0.31
+anchor_right = 0.9249999999999999
+anchor_bottom = 0.62
+text = ""
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.02,0.14,0.25,1)
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Enter" parent="Popup" instance=ExtResource("ice")]
+anchor_left = 0.067
+anchor_top = 0.64
+anchor_right = 0.7569999999999999
+anchor_bottom = 0.94
+caption = "Continue Story"
+metadata_text = "STORY"
+symbol = ExtResource("book")
+
+[node name="Legend" type="Label" parent="."]
+anchor_left = 0.215
+anchor_top = 0.904
+anchor_right = 0.645
+anchor_bottom = 0.964
+text = "CURRENT     /     COMPLETED     /     LOCKED"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.93,0.98,1,1)
+vertical_alignment = 1
+
+[node name="Track" type="ColorRect" parent="."]
+anchor_left = 0.62
+anchor_top = 0.933
+anchor_right = 0.787
+anchor_bottom = 0.9390000000000001
+color = Color(0.4,0.59,0.78,0.85)
+
+[node name="Fill" type="ColorRect" parent="."]
+anchor_left = 0.62
+anchor_top = 0.933
+anchor_right = 0.662
+anchor_bottom = 0.9390000000000001
+color = Color(0.1,0.91,1,1)
+
+[node name="Count" type="Label" parent="."]
+anchor_left = 0.81
+anchor_top = 0.903
+anchor_right = 0.9800000000000001
+anchor_bottom = 0.9630000000000001
+text = "0 / 4"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.93,0.98,1,1)
+vertical_alignment = 1

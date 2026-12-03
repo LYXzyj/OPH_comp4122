@@ -1,0 +1,237 @@
+{
+  "nodes": {
+	"start": {
+	  "speaker": "Luca",
+	  "next": "rules",
+	  "text": "We do things a little differently at OPH. We built a simulator that turns match plays into obstacle courses.",
+	  "background": "backstage"
+	},
+	"rules": {
+	  "speaker": "contact",
+	  "next": "drill",
+	  "text": "Collect six of the eight chips, then reach the exit. Move with A/D or the arrows. Hold Space or W to jump higher. The buttons on screen work too.",
+	  "background": "backstage"
+	},
+	"drill": {
+	  "speaker": "contact",
+	  "next": "result",
+	  "text": "Watch for spikes, gaps and drones. You can stomp drones from above. This is practice: take your time, and keep going if you get hit.",
+	  "background": "backstage",
+	  "options": [
+		{
+		  "text": "Start decoding tutorial",
+		  "next": "play",
+		  "effects": {}
+		}
+	  ]
+	},
+	"result": {
+	  "speaker": "narrator",
+	  "next": "rating",
+	  "text": "Match profile updated. A little improvement on every axis!",
+	  "background": "backstage"
+	},
+	"rating": {
+	  "speaker": "Naib",
+	  "next": "",
+	  "text": "...Not bad.",
+	  "background": "backstage",
+	  "options": [
+		{
+		  "text": "Just 'not bad'? Captain, you're cold!",
+		  "next": "praise",
+		  "effects": {
+			"affinity": {
+			  "Naib": 5
+			}
+		  }
+		},
+		{
+		  "text": "Thanks, Captain!",
+		  "next": "thanks",
+		  "effects": {
+			"affinity": {
+			  "Naib": 3
+			}
+		  }
+		},
+		{
+		  "text": "Say nothing. Run the drill again.",
+		  "next": "extra",
+		  "effects": {
+			"growth": 1,
+			"stats": {
+			  "operation": 10,
+			  "awareness": 10,
+			  "reaction": 10,
+			  "health": -5,
+			  "teamwork": -3
+			}
+		  }
+		}
+	  ]
+	},
+	"praise": {
+	  "speaker": "Naib",
+	  "next": "cool",
+	  "text": "Want more praise? Give me a better result.",
+	  "background": "backstage"
+	},
+	"cool": {
+	  "speaker": "Luca",
+	  "next": "late",
+	  "text": "That's our captain for you. Ice cold!",
+	  "background": "backstage"
+	},
+	"thanks": {
+	  "speaker": "Naib",
+	  "next": "late",
+	  "text": "I wasn't praising you. (He turns away and tugs his cap lower.)",
+	  "background": "backstage"
+	},
+	"extra": {
+	  "speaker": "narrator",
+	  "next": "late",
+	  "text": "You queue up another run. Your timings get sharper. By the time you look up, the rest of the team has gone.",
+	  "background": "backstage"
+	},
+	"late": {
+	  "speaker": "narrator",
+	  "next": "chips",
+	  "text": "Three in the morning. You finally call it a night. Back at the dorms, you can hear the others before you even open the door.",
+	  "background": "backstage"
+	},
+	"chips": {
+	  "speaker": "Lily",
+	  "next": "science",
+	  "text": "Luca! Those are Naib's family-size chips! He's going to be mad when he sees what you've done with them!",
+	  "background": "doorway"
+	},
+	"science": {
+	  "speaker": "Luca",
+	  "next": "warning",
+	  "text": "I'm measuring the electrical conductivity of the oil! It's for science! Just cover for me. He'll never know.",
+	  "background": "doorway"
+	},
+	"warning": {
+	  "speaker": "Qi",
+	  "next": "newbie",
+	  "text": "That's what you said last time. Remind me who ended up doing extra drills?",
+	  "background": "doorway"
+	},
+	"newbie": {
+	  "speaker": "Qi",
+	  "next": "hamster",
+	  "text": "(She spots you at the door.) Our rookie's here. Could you two try looking like the senior players for a moment?",
+	  "background": "doorway"
+	},
+	"hamster": {
+	  "speaker": "Luca",
+	  "next": "caught",
+	  "text": "(Both fall silent.) {name}! Perfect timing. I've nearly got it. If the captain asks, the hamster ate the chips.",
+	  "background": "doorway"
+	},
+	"caught": {
+	  "speaker": "Naib",
+	  "next": "hide",
+	  "text": "What chips?",
+	  "background": "doorway"
+	},
+	"hide": {
+	  "speaker": "Luca",
+	  "next": "roster",
+	  "text": "(Tucking the apparatus out of sight.) Nothing!",
+	  "background": "doorway"
+	},
+	"roster": {
+	  "speaker": "Naib",
+	  "next": "id",
+	  "text": "Since we're all here, let's get this straight. Good work today, {name}. From now on, you train with us and you play with us.",
+	  "background": "doorway"
+	},
+	"id": {
+	  "speaker": "Naib",
+	  "next": "scare",
+	  "text": "You'll be on the official roster as OPH. {id}. Whether you keep that spot depends on how you play.",
+	  "background": "doorway"
+	},
+	"scare": {
+	  "speaker": "Lily",
+	  "next": "facts",
+	  "text": "Naib! You're going to scare the rookie!",
+	  "background": "doorway"
+	},
+	"facts": {
+	  "speaker": "Naib",
+	  "next": "",
+	  "text": "I'm telling it like it is. You know where the team stands.",
+	  "background": "doorway",
+	  "options": [
+		{
+		  "text": "I'll earn your respect!",
+		  "next": "chat",
+		  "effects": {
+			"affinity": {
+			  "Naib": 5
+			},
+			"stats": {
+			  "teamwork": 5,
+			  "mentality": 3
+			}
+		  }
+		},
+		{
+		  "text": "Got it. You build trust by playing together.",
+		  "next": "echo",
+		  "effects": {
+			"affinity": {
+			  "Qi": 8,
+			  "Naib": 3
+			},
+			"clue": 1
+		  }
+		},
+		{
+		  "text": "Thanks, Lily. I know the captain's looking out for me.",
+		  "next": "chat",
+		  "effects": {
+			"affinity": {
+			  "Lily": 8,
+			  "Naib": 2
+			}
+		  }
+		}
+	  ]
+	},
+	"echo": {
+	  "speaker": "Qi",
+	  "next": "chat",
+	  "text": "(Quietly) Naib said those same words once.",
+	  "background": "doorway"
+	},
+	"chat": {
+	  "speaker": "system",
+	  "next": "remember",
+	  "text": "Free conversations unlocked. Select a teammate's portrait at Team Base to chat.",
+	  "background": "doorway"
+	},
+	"remember": {
+	  "speaker": "narrator",
+	  "next": "jack",
+	  "text": "After Naib leaves, you head to your own rooms. Long before you joined OPH, you were a fan. You remember watching the captain play alongside Jack. Neither seemed to need a call to know what the other would do.",
+	  "background": "doorway"
+	},
+	"jack": {
+	  "speaker": "narrator",
+	  "next": "torch",
+	  "text": "Then came the loss at the Abyss Grand Finals. The veterans left, one by one. Naib stayed and built the OPH you know today.",
+	  "background": "doorway"
+	},
+	"torch": {
+	  "speaker": "narrator",
+	  "next": "done",
+	  "text": "Whatever happened back then, what those players built lives on in this team. And keeping OPH alive isn't enough. This team is going to win a championship. It needs one.",
+	  "background": "doorway"
+	}
+  }
+}

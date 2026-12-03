@@ -1,0 +1,185 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "narrator",
+      "next": "blame",
+      "text": "Second scrim against BLK's reserve squad. Lily mistimes the rescue. Two losses in a row.",
+      "background": "backstage"
+    },
+    "blame": {
+      "speaker": "Lily",
+      "next": "cipher",
+      "text": "The ciphers took too long! ...No. That was on me. I... (Her hands are shaking.)",
+      "background": "backstage"
+    },
+    "cipher": {
+      "speaker": "Luca",
+      "next": "break",
+      "text": "Hey, how is that on my decoding? I finished two linked ciphers!",
+      "background": "backstage"
+    },
+    "break": {
+      "speaker": "Qi",
+      "next": "",
+      "text": "Let's not fight. Lily, do you need a break?",
+      "background": "backstage",
+      "options": [
+        {
+          "text": "Pat Lily's shoulder. It's a scrim. We'll find our rhythm together.",
+          "next": "night",
+          "effects": {
+            "affinity": {
+              "Lily": 10
+            },
+            "stats": {
+              "teamwork": 5,
+              "awareness": 1
+            }
+          }
+        },
+        {
+          "text": "Save it for review. Let's finish the match.",
+          "next": "night",
+          "effects": {
+            "affinity": {
+              "Qi": 5
+            },
+            "primary": 1
+          }
+        },
+        {
+          "text": "Lily, don't blame anyone. Your hands are shaking. Breathe.",
+          "next": "angry",
+          "effects": {
+            "affinity": {
+              "Lily": -5
+            }
+          }
+        }
+      ]
+    },
+    "angry": {
+      "speaker": "Lily",
+      "next": "night",
+      "text": "I AM calm!",
+      "background": "backstage"
+    },
+    "night": {
+      "speaker": "contact",
+      "next": "warning",
+      "text": "Still up? Your assessment's tomorrow. You've been burning the candle at both ends all week. Get some rest.",
+      "background": "doorway"
+    },
+    "warning": {
+      "speaker": "system",
+      "next": "",
+      "text": "Health check \u00b7 Current Health: {health}. Below 30, story progression pauses until you recover.",
+      "background": "doorway",
+      "options": [
+        {
+          "text": "I'm still worried. One more session.",
+          "next": "drills",
+          "effects": {
+            "growth": 2,
+            "stats": {
+              "health": -10
+            }
+          }
+        },
+        {
+          "text": "You're right. Good night!",
+          "next": "sleep",
+          "effects": {
+            "stats": {
+              "health": 15
+            }
+          }
+        },
+        {
+          "text": "{contact}, this still feels unreal. I'm nervous. (Special story)",
+          "next": "reassure",
+          "effects": {
+            "affinity": {
+              "contact": 8
+            },
+            "stats": {
+              "health": -5
+            }
+          }
+        }
+      ]
+    },
+    "drills": {
+      "speaker": "narrator",
+      "next": "done",
+      "text": "You slip back to the training room. When the last run ends, dawn is showing through the blinds.",
+      "background": "doorway"
+    },
+    "sleep": {
+      "speaker": "player",
+      "next": "done",
+      "text": "Okay, okay. I'm going to bed. Good night!",
+      "background": "doorway"
+    },
+    "reassure": {
+      "speaker": "contact",
+      "next": "ask",
+      "text": "Hey. You're already one of us. Tomorrow's a chance to show what you can do. Take a breath.",
+      "background": "doorway"
+    },
+    "ask": {
+      "speaker": "player",
+      "next": "past",
+      "text": "When things were really bad for OPH... how did you get through it?",
+      "background": "doorway"
+    },
+    "Naib": {
+      "speaker": "Naib",
+      "next": "done",
+      "text": "...Everyone left. For a while it was just me. Then Luca and the others answered the invitation. I trust them. I trust you, too. It's late. Get some sleep.",
+      "background": "doorway"
+    },
+    "Luca": {
+      "speaker": "Luca",
+      "next": "luca2",
+      "text": "The captain told me a little. You know how much he loves talking. When we joined, we could barely pay rent. Lily took sponsorship jobs to keep the lights on. The owners still owed us our wages!",
+      "background": "doorway"
+    },
+    "luca2": {
+      "speaker": "Luca",
+      "next": "done",
+      "text": "(He pulls a face.) We went through that together. Of course we stick together now. Look at me, still talking. Off to bed! Good luck tomorrow.",
+      "background": "doorway"
+    },
+    "Lily": {
+      "speaker": "Lily",
+      "next": "lily2",
+      "text": "When the captain invited me, he looked exhausted. But he meant every word. I said yes before I'd even thought it through. Had to walk to the arena, though!",
+      "background": "doorway"
+    },
+    "lily2": {
+      "speaker": "Lily",
+      "next": "done",
+      "text": "Then Shiyi came along. We started feeling like a family. Now you're here, too. We're really glad you came.",
+      "background": "doorway"
+    },
+    "Qi": {
+      "speaker": "Qi",
+      "next": "qi2",
+      "text": "You can ask the captain someday. Weren't you a fan of the original OPH? You might know more than me. I was in the academy when the invitation came. None of my friends got one. I worried they'd resent me.",
+      "background": "doorway"
+    },
+    "qi2": {
+      "speaker": "Qi",
+      "next": "qi3",
+      "text": "Once I joined, I found out the cook had been paying for our meals herself. A player was suspended at the last minute once. Coach played the entire group stage in their place.",
+      "background": "doorway"
+    },
+    "qi3": {
+      "speaker": "Qi",
+      "next": "done",
+      "text": "This time we'll show them. This roster can stand beside the first one. Get some rest. Good night.",
+      "background": "doorway"
+    }
+  }
+}

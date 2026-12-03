@@ -1,0 +1,576 @@
+{
+ "start": {
+  "speaker": "narrator",
+  "text": "Nobody speaks backstage. Last year's defeat nearly broke OPH. You remember Naib lifting his head when reporters asked whether he could go on without his teammates.",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "start1"
+ },
+ "start1": {
+  "speaker": "Naib",
+  "text": "We will keep on fighting.",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "start2"
+ },
+ "start2": {
+  "speaker": "narrator",
+  "text": "We. Even then, he was talking about a team. And here you all are.",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "start3"
+ },
+ "start3": {
+  "speaker": "Lily",
+  "text": "(Takes a breath.) My hands aren't shaking. We can do this!",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "start4"
+ },
+ "start4": {
+  "speaker": "Luca",
+  "text": "I didn't calculate the odds either. I trust you all!",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "start5"
+ },
+ "start5": {
+  "speaker": "Qi",
+  "text": "Then let's play. For the win.",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "start6"
+ },
+ "start6": {
+  "speaker": "Naib",
+  "text": "{name}. This time, all five of us go out together.",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "start7"
+ },
+ "start7": {
+  "speaker": "narrator",
+  "text": "Five players exchange a smile and walk out.",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "jack_check"
+ },
+ "jack": {
+  "speaker": "narrator",
+  "text": "A man in a cap raises an OPH sign in the stands.",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "jack1"
+ },
+ "jack1": {
+  "speaker": "Naib",
+  "text": "(Stops, then smiles.) ...All these years. Finally on time.",
+  "background": "image7.jpeg",
+  "music": "finals",
+  "next": "trial"
+ },
+ "trial": {
+  "speaker": "narrator",
+  "text": "Grand Final · Extreme · 40 seconds. You have three resets after your first attempt.",
+  "background": "image5.png",
+  "music": "finals",
+  "next": "play"
+ },
+ "win": {
+  "speaker": "narrator",
+  "text": "Champions of the Abyss. Against a strengthened SRE lineup, OPH barely reach overtime. You need all five players to escape. Of the strongest picks, only Qi's Antiquarian remains.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win1"
+ },
+ "win1": {
+  "speaker": "Naib",
+  "text": "(After consulting the coach.) Take the characters you know best.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win2"
+ },
+ "win2": {
+  "speaker": "Luca",
+  "text": "What? But the tier list...",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win3"
+ },
+ "win3": {
+  "speaker": "player",
+  "text": "Understood. I believe in you, Captain. And in the character who got me here.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win4"
+ },
+ "win4": {
+  "speaker": "narrator",
+  "text": "Mercenary. Prisoner. Cheerleader. Antiquarian. The characters your teammates have played since their very first days.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win5"
+ },
+ "win5": {
+  "speaker": "player",
+  "text": "Thank you for coming all this way with me.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win6"
+ },
+ "win6": {
+  "speaker": "narrator",
+  "text": "Mercenary breaks through to rescue Prisoner. Antiquarian shadows him, interrupting every chase. Cheerleader's pom-poms ring out as his health climbs.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win7"
+ },
+ "win7": {
+  "speaker": "narrator",
+  "text": "Mercenary pulls you free. In those last protected seconds your teammates clear the gate and you dive through the hatch. Five escapes. Gold rains down on players and fans alike.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win8"
+ },
+ "win8": {
+  "speaker": "Lily",
+  "text": "(Sobbing.) We won! We really won!",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win9"
+ },
+ "win9": {
+  "speaker": "Qi",
+  "text": "(Still catching her breath.) I was shaking the whole time. I thought I'd lose Luca.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win10"
+ },
+ "win10": {
+  "speaker": "Luca",
+  "text": "Heart rate nearly 150. I need to calm... Forget it. I'm happy!",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win11"
+ },
+ "win11": {
+  "speaker": "Qi",
+  "text": "(Pulls everyone close.) You worked so hard. All of you.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "win12"
+ },
+ "win12": {
+  "speaker": "Naib",
+  "text": "(Hands you the trophy.) {name}, you lift it. Welcome to OPH. I mean it.",
+  "background": "image8.jpeg",
+  "music": "opening",
+  "next": "epilogue"
+ },
+ "Naib": {
+  "speaker": "narrator",
+  "text": "Naib pins a photo marked “OPH, second generation” to the training-room wall. You're right in the middle.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib1"
+ },
+ "Naib1": {
+  "speaker": "Naib",
+  "text": "There's the world's number one operator.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib2"
+ },
+ "Naib2": {
+  "speaker": "player",
+  "text": "Captain, since when do you use fan nicknames? Nothing beats your “Million-Dollar Mercenary.”",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib3"
+ },
+ "Naib3": {
+  "speaker": "narrator",
+  "text": "Since the final, endorsement offers haven't stopped coming for the captain.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib4"
+ },
+ "Naib4": {
+  "speaker": "player",
+  "text": "(Grins at the photo.) I'm glad.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib5"
+ },
+ "Naib5": {
+  "speaker": "Naib",
+  "text": "About what?",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib6"
+ },
+ "Naib6": {
+  "speaker": "player",
+  "text": "Meeting you all. And, um... Captain?",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib7"
+ },
+ "Naib7": {
+  "speaker": "Naib",
+  "text": "Ask. I won't fine you.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib8"
+ },
+ "Naib8": {
+  "speaker": "player",
+  "text": "You know I've been a fan since the first roster. Could you sign my cap?",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib9"
+ },
+ "Naib9": {
+  "speaker": "Naib",
+  "text": "...We played all those matches together and you're asking now?",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib10"
+ },
+ "Naib10": {
+  "speaker": "player",
+  "text": "I used to be scared of you.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib11"
+ },
+ "Naib11": {
+  "speaker": "Naib",
+  "text": "(Signs.) And now?",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib12"
+ },
+ "Naib12": {
+  "speaker": "player",
+  "text": "Best captain in the world. I'd follow you anywhere.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib13"
+ },
+ "Naib13": {
+  "speaker": "narrator",
+  "text": "His phone rings. Jack wants to meet for dinner.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib14"
+ },
+ "Naib14": {
+  "speaker": "player",
+  "text": "Go on, world's best captain. I'll find Luca.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "Naib15"
+ },
+ "Naib15": {
+  "speaker": "Naib",
+  "text": "Stay safe.",
+  "background": "image9.jpeg",
+  "music": "violin",
+  "next": "done"
+ },
+ "Qi": {
+  "speaker": "Qi",
+  "text": "There's something I haven't told you. Qi Shiyi is a name I chose when I decided to compete. I didn't want my family choosing for me.",
+  "background": "image10.jpeg",
+  "music": "violin",
+  "next": "name"
+ },
+ "remember": {
+  "speaker": "Qi",
+  "text": "Remember my real name? ...Yes. Call me that.",
+  "background": "image10.jpeg",
+  "music": "violin",
+  "next": "name"
+ },
+ "name": {
+  "speaker": "Qi",
+  "text": "Xiao Yao. It means being free. I haven't always felt that way. Esports was the first decision I made for myself.",
+  "background": "image10.jpeg",
+  "music": "violin",
+  "next": "name1"
+ },
+ "name1": {
+  "speaker": "Qi",
+  "text": "(Smiles.) I don't regret it. Or meeting you. Only Naib and Tang Si know. Keep my little secret?",
+  "background": "image10.jpeg",
+  "music": "violin",
+  "next": "name2"
+ },
+ "name2": {
+  "speaker": "player",
+  "text": "Yes, Qi... I mean, Xiao Yao!",
+  "background": "image10.jpeg",
+  "music": "violin",
+  "next": "name3"
+ },
+ "name3": {
+  "speaker": "Qi",
+  "text": "(Laughs.) You'll believe anything. I'm cooking tonight. You can help.",
+  "background": "image10.jpeg",
+  "music": "violin",
+  "next": "name4"
+ },
+ "name4": {
+  "speaker": "player",
+  "text": "Yes, Commander Xiao!",
+  "background": "image10.jpeg",
+  "music": "violin",
+  "next": "done"
+ },
+ "airport": {
+  "speaker": "Luca",
+  "text": "(Waves at the airport, hamster carrier in hand.) Back after my doctorate! Look after Capacitor. Feed him, but not too much!",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "airport1"
+ },
+ "airport1": {
+  "speaker": "player",
+  "text": "Cruel words for an innocent hamster! He's not fat.",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "airport2"
+ },
+ "airport2": {
+  "speaker": "Luca",
+  "text": "I trust you most.",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "airport3"
+ },
+ "airport3": {
+  "speaker": "player",
+  "text": "Doctor Balsa, soon the most qualified player in the IVL. How does it feel?",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "airport4"
+ },
+ "airport4": {
+  "speaker": "Luca",
+  "text": "(Puffs up.) I'll be far too distinguished for you!",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "airport5"
+ },
+ "airport5": {
+  "speaker": "player",
+  "text": "Stop posing. You'll miss your flight.",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "airport6"
+ },
+ "airport6": {
+  "speaker": "Luca",
+  "text": "(Waves from the gate.) I'll miss you!",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "airport7"
+ },
+ "airport7": {
+  "speaker": "player",
+  "text": "Last time that meant you needed a test subject.",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "airport8"
+ },
+ "airport8": {
+  "speaker": "Luca",
+  "text": "Not this time! I swear! I'll bring presents!",
+  "background": "image11.jpeg",
+  "music": "violin",
+  "next": "done"
+ },
+ "letter": {
+  "speaker": "narrator",
+  "text": "Luca stays. On his desk you find his acceptance letter, carefully folded.",
+  "background": "image12.jpeg",
+  "music": "violin",
+  "next": "letter1"
+ },
+ "letter1": {
+  "speaker": "player",
+  "text": "You're really not going?",
+  "background": "image12.jpeg",
+  "music": "violin",
+  "next": "letter2"
+ },
+ "letter2": {
+  "speaker": "Luca",
+  "text": "(Looks away.) OPH comes first. I love competing.",
+  "background": "image12.jpeg",
+  "music": "violin",
+  "next": "letter3"
+ },
+ "letter3": {
+  "speaker": "player",
+  "text": "You could still...",
+  "background": "image12.jpeg",
+  "music": "violin",
+  "next": "letter4"
+ },
+ "letter4": {
+  "speaker": "Luca",
+  "text": "(Smiles.) My choice. I won't regret it. And you got Finals MVP! That's incredible!",
+  "background": "image12.jpeg",
+  "music": "violin",
+  "next": "letter5"
+ },
+ "letter5": {
+  "speaker": "narrator",
+  "text": "He's changing the subject again. This time, you let him.",
+  "background": "image12.jpeg",
+  "music": "violin",
+  "next": "done"
+ },
+ "remote": {
+  "speaker": "narrator",
+  "text": "Between doctoral seminars, Luca writes training software for OPH remotely.",
+  "background": "image13.jpeg",
+  "music": "violin",
+  "next": "remote1"
+ },
+ "remote1": {
+  "speaker": "Luca",
+  "text": "(Gestures wildly on video.) No mercy from Professor Lorenz! I'm a world champion and he still wants my thesis!",
+  "background": "image13.jpeg",
+  "music": "violin",
+  "next": "remote2"
+ },
+ "remote2": {
+  "speaker": "Naib",
+  "text": "You're his student. Who else should read it?",
+  "background": "image13.jpeg",
+  "music": "violin",
+  "next": "remote3"
+ },
+ "remote3": {
+  "speaker": "Luca",
+  "text": "I told Mum I wasn't tired. Captain! Lily! {name}! Qi! Save me!",
+  "background": "image13.jpeg",
+  "music": "violin",
+  "next": "remote4"
+ },
+ "remote4": {
+  "speaker": "player",
+  "text": "We sent a care package yesterday. It should arrive today.",
+  "background": "image13.jpeg",
+  "music": "violin",
+  "next": "remote5"
+ },
+ "remote5": {
+  "speaker": "Luca",
+  "text": "(Eyes watering.) Now those are teammates!",
+  "background": "image13.jpeg",
+  "music": "violin",
+  "next": "done"
+ },
+ "Lily": {
+  "speaker": "narrator",
+  "text": "For the first time Lily's parents appear on stream, awkwardly making a heart with their hands.",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily1"
+ },
+ "Lily1": {
+  "speaker": "Lily",
+  "text": "Meet my parents! I'm living at home again. (Spots your username.) {name}! How's the base? I left for break before we could eat together.",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily2"
+ },
+ "Lily2": {
+  "speaker": "player",
+  "text": "Everyone's fine. They send their regards to your parents.",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily3"
+ },
+ "Lily3": {
+  "speaker": "Lily",
+  "text": "Didn't you go home?",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily4"
+ },
+ "Lily4": {
+  "speaker": "player",
+  "text": "BLK and SRE invited us on a team trip. We just got back.",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily5"
+ },
+ "Lily5": {
+  "speaker": "Lily",
+  "text": "What?! Without me?",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily6"
+ },
+ "Lily6": {
+  "speaker": "player",
+  "text": "Qi invited you. You were seeing the ponies with Simon. Remember asking for souvenirs?",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily7"
+ },
+ "Lily7": {
+  "speaker": "Lily",
+  "text": "I wanted to go too!",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily8"
+ },
+ "Lily8": {
+  "speaker": "player",
+  "text": "(Laughs.) We took pictures. I got you something. Come back soon.",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "Lily9"
+ },
+ "Lily9": {
+  "speaker": "Lily",
+  "text": "(Beams.) You're the best, {name}!",
+  "background": "image14.jpeg",
+  "music": "violin",
+  "next": "done"
+ },
+ "loss": {
+  "speaker": "narrator",
+  "text": "One Step Short. SRE lift the cup. Confetti lands at your feet. After all that work, does it always end here?",
+  "background": "image8.jpeg",
+  "music": "cello",
+  "next": "loss1"
+ },
+ "loss1": {
+  "speaker": "Naib",
+  "text": "Next year. We'll try again next year.",
+  "background": "image8.jpeg",
+  "music": "cello",
+  "next": "loss2"
+ },
+ "loss2": {
+  "speaker": "narrator",
+  "text": "Practice in the Training Room or buy supplies at the shop before your next run.",
+  "background": "image8.jpeg",
+  "music": "cello",
+  "next": "newgame"
+ },
+ "newgame": {
+  "speaker": "system",
+  "background": "image8.jpeg",
+  "music": "cello",
+  "text": "Ending E2 · One Step Short. Select Season Opening in Chapter 2 to start a new run with your bonds intact.",
+  "next": "done"
+ }
+}

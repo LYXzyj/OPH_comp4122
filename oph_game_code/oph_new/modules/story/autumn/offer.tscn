@@ -1,0 +1,5 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://oph_new/modules/story/dialogue.tscn" id="1"]
+[node name="AutumnStory" instance=ExtResource("1")]
+training = true
+autumn_stage = "offer"

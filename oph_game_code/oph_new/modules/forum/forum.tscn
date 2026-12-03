@@ -1,0 +1,240 @@
+[gd_scene format=3]
+[ext_resource type="Texture2D" path="res://oph_new/modules/assets/room.png" id="room"]
+[ext_resource type="PackedScene" path="res://oph_new/modules/forum/post_row.tscn" id="row"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/forum/crest.svg" id="crest"]
+[ext_resource type="Script" path="res://oph_new/modules/forum/forum.gd" id="code"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/forum/daylight/normal.svg" id="normaltex"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/forum/daylight/hover.svg" id="hovertex"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/forum/daylight/selected.svg" id="selectedtex"]
+[ext_resource type="Shader" path="res://oph_new/modules/forum/daylight/soft_room.gdshader" id="soft"]
+[sub_resource type="ShaderMaterial" id="soft_room"]
+shader = ExtResource("soft")
+[sub_resource type="SystemFont" id="face"]
+font_names = PackedStringArray("Arial Narrow","Arial")
+font_italic = true
+font_weight = 700
+[sub_resource type="StyleBoxTexture" id="glass"]
+texture = ExtResource("normaltex")
+texture_margin_left = 18.0
+texture_margin_right = 18.0
+texture_margin_top = 18.0
+texture_margin_bottom = 18.0
+[sub_resource type="StyleBoxTexture" id="glow"]
+texture = ExtResource("hovertex")
+texture_margin_left = 18.0
+texture_margin_right = 18.0
+texture_margin_top = 18.0
+texture_margin_bottom = 18.0
+[sub_resource type="StyleBoxTexture" id="active"]
+texture = ExtResource("selectedtex")
+texture_margin_left = 18.0
+texture_margin_right = 18.0
+texture_margin_top = 18.0
+texture_margin_bottom = 18.0
+[sub_resource type="StyleBoxFlat" id="wash"]
+bg_color = Color(0.13,0.36,0.63,0.34)
+[node name="TeamForum" type="Control"]
+anchor_right = 1
+anchor_bottom = 1
+script = ExtResource("code")
+metadata/active_skin = SubResource("active")
+metadata/normal_skin = SubResource("glass")
+
+[node name="Room" type="TextureRect" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+expand_mode = 1
+stretch_mode = 6
+material = SubResource("soft_room")
+texture = ExtResource("room")
+mouse_filter = 2
+
+[node name="Atmosphere" type="ColorRect" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+color = Color(0.63,0.85,1,0.16)
+mouse_filter = 2
+
+[node name="Header" type="Panel" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0.085
+mouse_filter = 2
+theme_override_styles/panel = SubResource("wash")
+
+[node name="Content" type="Panel" parent="."]
+anchor_left = 0.18
+anchor_top = 0.115
+anchor_right = 0.982
+anchor_bottom = 0.96
+mouse_filter = 2
+theme_override_styles/panel = SubResource("wash")
+
+[node name="Back" type="Button" parent="."]
+anchor_left = 0.015
+anchor_top = 0.012
+anchor_right = 0.103
+anchor_bottom = 0.072
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = SubResource("face")
+theme_override_styles/normal = SubResource("glass")
+theme_override_styles/hover = SubResource("glow")
+theme_override_styles/focus = SubResource("glow")
+theme_override_styles/pressed = SubResource("glow")
+text = "‹ BACK"
+
+[node name="Crest" type="TextureRect" parent="."]
+anchor_left = 0.115
+anchor_top = 0.007
+anchor_right = 0.152
+anchor_bottom = 0.07700000000000001
+texture = ExtResource("crest")
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Brand" type="Label" parent="."]
+anchor_left = 0.16
+anchor_top = 0.004
+anchor_right = 0.52
+anchor_bottom = 0.082
+mouse_filter = 2
+clip_text = true
+text = "OPH   /   FORUM"
+theme_override_fonts/font = SubResource("face")
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.94,0.98,1,1)
+vertical_alignment = 1
+
+[node name="Heading" type="Label" parent="."]
+anchor_left = 0.202
+anchor_top = 0.122
+anchor_right = 0.6719999999999999
+anchor_bottom = 0.196
+mouse_filter = 2
+clip_text = true
+text = "TEAM FORUM"
+theme_override_fonts/font = SubResource("face")
+theme_override_font_sizes/font_size = 32
+theme_override_colors/font_color = Color(0.94,0.98,1,1)
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="."]
+anchor_left = 0.204
+anchor_top = 0.2
+anchor_right = 0.824
+anchor_bottom = 0.24000000000000002
+mouse_filter = 2
+clip_text = true
+text = "Updates, practice notes and everyday moments."
+theme_override_fonts/font = SubResource("face")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.94,0.98,1,1)
+vertical_alignment = 1
+
+[node name="Sort" type="Button" parent="."]
+anchor_left = 0.846
+anchor_top = 0.143
+anchor_right = 0.959
+anchor_bottom = 0.208
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = SubResource("face")
+theme_override_styles/normal = SubResource("glass")
+theme_override_styles/hover = SubResource("glow")
+theme_override_styles/focus = SubResource("glow")
+theme_override_styles/pressed = SubResource("glow")
+text = "Latest   v"
+
+[node name="Filter0" type="Button" parent="."]
+anchor_left = 0.018
+anchor_top = 0.15
+anchor_right = 0.16299999999999998
+anchor_bottom = 0.23299999999999998
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = SubResource("face")
+theme_override_styles/normal = SubResource("glass")
+theme_override_styles/hover = SubResource("glow")
+theme_override_styles/focus = SubResource("glow")
+theme_override_styles/pressed = SubResource("glow")
+text = "All Posts"
+
+[node name="Filter1" type="Button" parent="."]
+anchor_left = 0.018
+anchor_top = 0.257
+anchor_right = 0.16299999999999998
+anchor_bottom = 0.34
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = SubResource("face")
+theme_override_styles/normal = SubResource("glass")
+theme_override_styles/hover = SubResource("glow")
+theme_override_styles/focus = SubResource("glow")
+theme_override_styles/pressed = SubResource("glow")
+text = "Team News"
+
+[node name="Filter2" type="Button" parent="."]
+anchor_left = 0.018
+anchor_top = 0.364
+anchor_right = 0.16299999999999998
+anchor_bottom = 0.447
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = SubResource("face")
+theme_override_styles/normal = SubResource("glass")
+theme_override_styles/hover = SubResource("glow")
+theme_override_styles/focus = SubResource("glow")
+theme_override_styles/pressed = SubResource("glow")
+text = "Training"
+
+[node name="Filter3" type="Button" parent="."]
+anchor_left = 0.018
+anchor_top = 0.471
+anchor_right = 0.16299999999999998
+anchor_bottom = 0.5539999999999999
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = SubResource("face")
+theme_override_styles/normal = SubResource("glass")
+theme_override_styles/hover = SubResource("glow")
+theme_override_styles/focus = SubResource("glow")
+theme_override_styles/pressed = SubResource("glow")
+text = "Daily Life"
+
+[node name="Row0" parent="." instance=ExtResource("row")]
+anchor_left = 0.195
+anchor_right = 0.967
+anchor_top = 0.26
+anchor_bottom = 0.413
+
+[node name="Row1" parent="." instance=ExtResource("row")]
+anchor_left = 0.195
+anchor_right = 0.967
+anchor_top = 0.42800000000000005
+anchor_bottom = 0.581
+
+[node name="Row2" parent="." instance=ExtResource("row")]
+anchor_left = 0.195
+anchor_right = 0.967
+anchor_top = 0.5960000000000001
+anchor_bottom = 0.749
+
+[node name="Row3" parent="." instance=ExtResource("row")]
+anchor_left = 0.195
+anchor_right = 0.967
+anchor_top = 0.764
+anchor_bottom = 0.917
+
+[node name="Home" type="Button" parent="."]
+anchor_left = 0.018
+anchor_top = 0.86
+anchor_right = 0.16299999999999998
+anchor_bottom = 0.9349999999999999
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = SubResource("face")
+theme_override_styles/normal = SubResource("glass")
+theme_override_styles/hover = SubResource("glow")
+theme_override_styles/focus = SubResource("glow")
+theme_override_styles/pressed = SubResource("glow")
+text = "HOME"

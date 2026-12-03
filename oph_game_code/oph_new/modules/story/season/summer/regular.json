@@ -1,0 +1,287 @@
+{
+ "again": {
+  "text": "A DM lights up your phone. “Nice work last time. Five more games. I'll pay double.”",
+  "speaker": "narrator",
+  "background": "dorm",
+  "next": "60",
+  "options": [
+   {
+    "text": "Return the money and turn down future jobs.",
+    "next": "60",
+    "effects": {
+     "salary": -200,
+     "flags": {
+      "boost_count": 0
+     }
+    }
+   },
+   {
+    "text": "Take the second job.",
+    "next": "60",
+    "effects": {
+     "salary": 400,
+     "flags": {
+      "boost_count": 2
+     }
+    }
+   },
+   {
+    "text": "Leave the message unanswered.",
+    "next": "60",
+    "effects": {}
+   }
+  ]
+ },
+ "60": {
+  "text": "It's draw day. You gather around the meeting-room screen to watch the live broadcast.",
+  "speaker": "narrator",
+  "background": "meeting",
+  "next": "61"
+ },
+ "61": {
+  "text": "Not SRE. Not SRE. Please, not SRE...",
+  "speaker": "Luca",
+  "background": "meeting",
+  "next": "62"
+ },
+ "62": {
+  "text": "Lily presses her palms together. “How am I more nervous than the captain? He's the one drawing!”",
+  "speaker": "Lily",
+  "background": "meeting",
+  "next": "63"
+ },
+ "63": {
+  "text": "On screen, Naib unfolds the slip. There's no mistaking SRE's crest.",
+  "speaker": "narrator",
+  "background": "meeting",
+  "next": "64"
+ },
+ "64": {
+  "text": "...",
+  "speaker": "Luca",
+  "background": "meeting",
+  "next": "65"
+ },
+ "65": {
+  "text": "Fine. SRE it is. Time they learned what the great Luca can do with a little disruption.",
+  "speaker": "Luca",
+  "background": "meeting",
+  "next": "66"
+ },
+ "66": {
+  "text": "You're our decoder, genius. Isn't disruption Qi's job?",
+  "speaker": "Lily",
+  "background": "meeting",
+  "next": "67"
+ },
+ "67": {
+  "text": "SRE tomorrow. Their kiter is good at mind games. I've mapped their latest routes and the tricks they use at each turn. Want to go over them?",
+  "speaker": "Qi",
+  "background": "meeting",
+  "next": "67_1"
+ },
+ "72": {
+  "text": "Welcome to week one of the IVL summer regular season! First up, a team back from the ashes. Give it up for OPH!",
+  "speaker": "Host",
+  "background": "01",
+  "next": "73"
+ },
+ "73": {
+  "text": "The spotlights catch you as you walk out with the team. You line up shoulder to shoulder and wait for the introductions before taking your seat.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "74"
+ },
+ "74": {
+  "text": "And their opponents... SRE! Listen to that crowd! Who will take the win? Let's hand it over to YLT and SD for the call.",
+  "speaker": "Host",
+  "background": "01",
+  "next": "75"
+ },
+ "75": {
+  "text": "SRE make every pick and ban count. Their timing is precise, and each player knows their character inside out. Neither side can pull away.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "76"
+ },
+ "76": {
+  "text": "The last half of the best-of-three ends in a tie.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "77"
+ },
+ "77": {
+  "text": "Tiebreaker. Beat SRE's time and we win.",
+  "speaker": "Naib",
+  "background": "01",
+  "next": "78"
+ },
+ "78": {
+  "text": "One more push. We've got this!",
+  "speaker": "Luca",
+  "background": "01",
+  "next": "79"
+ },
+ "79": {
+  "text": "Lily holds out her hand. “Keep on fighting!”",
+  "speaker": "Lily",
+  "background": "01",
+  "next": "80"
+ },
+ "80": {
+  "text": "You stack your hands on hers. “Keep on fighting!”",
+  "speaker": "Luca · {name} · Qi Shiyi",
+  "background": "01",
+  "next": "81"
+ },
+ "81": {
+  "text": "Together, you walk back onstage for overtime.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "trial"
+ },
+ "trial": {
+  "text": "The tiebreaker is about to start.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "win",
+  "options": [
+   {
+    "text": "Play the tiebreaker.",
+    "next": "play",
+    "effects": {}
+   },
+   {
+    "text": "Skip the tiebreaker.",
+    "next": "win",
+    "effects": {}
+   }
+  ]
+ },
+ "bench": {
+  "text": "On the team doctor's orders, you cheer from the sidelines.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "win"
+ },
+ "win": {
+  "text": "We won!",
+  "speaker": "Lily",
+  "background": "01",
+  "next": "85"
+ },
+ "loss": {
+  "text": "It's the regular season. We'll make it up before finals.",
+  "speaker": "Naib",
+  "background": "01",
+  "next": "done"
+ },
+ "85": {
+  "text": "Two left, his teammate gets out, and Luca surrenders! OPH's time is... four minutes fifteen! One second faster than SRE! Who knew the surrender button could win a match?",
+  "speaker": "Host",
+  "background": "01",
+  "next": "86"
+ },
+ "86": {
+  "text": "You take off your headset. The roar hits you. Your first win over SRE. Half a year of drills and late-night reviews suddenly feels worth every minute.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "87"
+ },
+ "87": {
+  "text": "Did we just do that? Did we beat SRE?",
+  "speaker": "Luca",
+  "background": "01",
+  "next": "88"
+ },
+ "88": {
+  "text": "I can't believe it!",
+  "speaker": "Lily",
+  "background": "01",
+  "next": "89"
+ },
+ "89": {
+  "text": "Qi and Naib exchange a startled look, then smile.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "90"
+ },
+ "90": {
+  "text": "After the match, SRE's captain, Martha, comes over to shake hands.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "91"
+ },
+ "91": {
+  "text": "Nice kiting. You too, rookie. We'll have to keep an eye on OPH.",
+  "speaker": "Martha",
+  "background": "01",
+  "next": "92"
+ },
+ "92": {
+  "text": "You're strong. You earned this one. Keep it up and we'll see you in finals.",
+  "speaker": "Martha",
+  "background": "01",
+  "next": "done"
+ },
+ "67_1": {
+  "text": "Called it! I put several top teams' routes into the simulator. We can run them tonight!",
+  "speaker": "Luca",
+  "background": "meeting",
+  "next": "67_2"
+ },
+ "67_2": {
+  "text": "...Luca. What time did you go to bed?",
+  "speaker": "Qi",
+  "background": "meeting",
+  "next": "67_3"
+ },
+ "67_3": {
+  "text": "Science doesn't need sleep. Coming, {name}?",
+  "speaker": "Luca",
+  "background": "meeting",
+  "next": "72",
+  "options": [
+   {
+    "text": "Study the routes with Qi.",
+    "next": "72",
+    "effects": {
+     "affinity": {
+      "Qi": 8
+     },
+     "axes": {
+      "kite": 3
+     }
+    }
+   },
+   {
+    "text": "Try Luca’s new drill.",
+    "next": "72",
+    "effects": {
+     "affinity": {
+      "Luca": 8
+     },
+     "axes": {
+      "decode": 3
+     },
+     "stats": {
+      "health": -5
+     }
+    }
+   },
+   {
+    "text": "Both of you, get some sleep! We play tomorrow!",
+    "next": "72",
+    "effects": {
+     "affinity": {
+      "Qi": 3,
+      "Luca": 3
+     },
+     "stats": {
+      "health": 5
+     }
+    }
+   }
+  ]
+ }
+}

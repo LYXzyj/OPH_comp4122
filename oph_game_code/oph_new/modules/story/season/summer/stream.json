@@ -1,0 +1,200 @@
+{
+ "start": {
+  "text": "IVL lets players stream on their own channels. The club takes thirty percent; the player keeps seventy. Lily already had a following for her high-level play before she joined OPH.",
+  "speaker": "narrator",
+  "background": "07",
+  "next": "camera"
+ },
+ "4": {
+  "text": "I brought our new teammate today! Go on, {name}, say hi!",
+  "speaker": "Lily",
+  "background": "07",
+  "next": "9",
+  "options": [
+   {
+    "text": "Hi, I’m {name}. I’ll give it everything I’ve got!",
+    "next": "9",
+    "effects": {
+     "affinity": {
+      "Lily": 3
+     },
+     "stats": {
+      "reaction": 2
+     }
+    }
+   },
+   {
+    "text": "I’m here to win a championship.",
+    "next": "bold",
+    "effects": {
+     "stats": {
+      "mentality": 2,
+      "teamwork": 2
+     }
+    }
+   },
+   {
+    "text": "Freeze up in front of the camera.",
+    "next": "shy",
+    "effects": {
+     "affinity": {
+      "Lily": 5
+     },
+     "stats": {
+      "mentality": -2,
+      "teamwork": 2
+     }
+    }
+   }
+  ]
+ },
+ "bold": {
+  "text": "“Cocky!” someone types. “I like this one.”",
+  "speaker": "narrator",
+  "background": "07",
+  "next": "9"
+ },
+ "shy": {
+  "text": "Lily gives you a smile and takes over until you find your voice.",
+  "speaker": "narrator",
+  "background": "07",
+  "next": "9"
+ },
+ "9": {
+  "text": "Look at all the follows from your first stream! Our {name} is a star already. Wait, is that your inbox going off? That was fast!",
+  "speaker": "Lily",
+  "background": "09",
+  "next": "dm"
+ },
+ "dm": {
+  "text": "You open a DM. “You're the OPH rookie, right? Play a few ranked games on my account. Use cheats if you like. Name your price.”",
+  "speaker": "narrator",
+  "background": "09",
+  "next": "12",
+  "options": [
+   {
+    "text": "Turn the offer down.",
+    "next": "12",
+    "effects": {}
+   },
+   {
+    "text": "Take the job.",
+    "next": "15",
+    "effects": {
+     "salary": 1000,
+     "stats": {
+      "teamwork": -1
+     },
+     "flags": {
+      "boost_count": 1
+     }
+    }
+   },
+   {
+    "text": "Show Lily. “What do I do with this?”",
+    "next": "16",
+    "effects": {
+     "affinity": {
+      "Lily": 5
+     }
+    }
+   }
+  ]
+ },
+ "12": {
+  "text": "Who was that?",
+  "speaker": "Lily",
+  "background": "09",
+  "next": "deny"
+ },
+ "deny": {
+  "text": "Nobody. Someone wanted me to cheat on their account. I turned them down.",
+  "speaker": "player",
+  "background": "09",
+  "next": "13"
+ },
+ "13": {
+  "text": "Good call. Take a job like that and the forums will tear you apart. The league can ban you, too.",
+  "speaker": "Lily",
+  "background": "09",
+  "next": "18"
+ },
+ "15": {
+  "text": "Hey, you look pale. Rough night? Is something wrong?",
+  "speaker": "Lily",
+  "background": "09",
+  "next": "pocket"
+ },
+ "pocket": {
+  "text": "Nothing. Probably didn't sleep enough. I'm heading back to the dorm. You slip your phone into your pocket before she can see the screen.",
+  "speaker": "player",
+  "background": "09",
+  "next": "18"
+ },
+ "16": {
+  "text": "Ignore them. Pros can get suspended for boosting or cheating.",
+  "speaker": "Lily",
+  "background": "09",
+  "next": "18"
+ },
+ "18": {
+  "text": "Over the next few days, you practice with Lily on stream. Every missed play brings more hecklers into chat.",
+  "speaker": "narrator",
+  "background": "07",
+  "next": "19"
+ },
+ "19": {
+  "text": "“No wonder they call you the homeless team.” “Bench the rookie! Oh, wait. OPH can't afford a sub.” “Just fold already. You're only here to make SRE look good.”",
+  "speaker": "narrator",
+  "background": "07",
+  "next": "20"
+ },
+ "20": {
+  "text": "You're halfway to making a second account to answer back when Lily quietly bans them. She has clearly done this before.",
+  "speaker": "narrator",
+  "background": "07",
+  "next": "21"
+ },
+ "21": {
+  "text": "When Naib lost, people edited his photo into funeral portraits. Some even sent him dangerous stuff. Own the loss, sure. But don't let strangers into your head.",
+  "speaker": "Lily",
+  "background": "07",
+  "next": "22"
+ },
+ "22": {
+  "text": "Luca peeks over his monitor. “I sent their IPs to the cybercrime unit. You're welcome.”",
+  "speaker": "Luca",
+  "background": "07",
+  "next": "23"
+ },
+ "23": {
+  "text": "Trolls again? The more upset you get, the more fun they have. Win a trophy. That'll give them something to talk about. Come eat while supper's hot.",
+  "speaker": "Qi",
+  "background": "07",
+  "next": "24"
+ },
+ "24": {
+  "text": "You're still staring at the floor when Naib passes your chair.",
+  "speaker": "narrator",
+  "background": "07",
+  "next": "25"
+ },
+ "25": {
+  "text": "Let your play speak. You need a steady head to last here. It stings at first for everyone. Give it a few more insults. You'll get used to it.",
+  "speaker": "Naib",
+  "background": "07",
+  "next": "26"
+ },
+ "26": {
+  "text": "Captain, was that supposed to make me feel better?",
+  "speaker": "player",
+  "background": "07",
+  "next": "done"
+ },
+ "camera": {
+  "text": "You're about to queue for practice when Lily waves you over, camera in hand. Chat is flying. “The rookie's so cute!” “What's your name?” “Good luck this summer!”",
+  "background": "07",
+  "speaker": "narrator",
+  "next": "4"
+ }
+}

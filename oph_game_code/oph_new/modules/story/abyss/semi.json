@@ -1,0 +1,226 @@
+{
+ "Naib": {
+  "speaker": "Naib",
+  "text": "Crowd's loud. Tune it out. Listen to your teammates.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena"
+ },
+ "Qi": {
+  "speaker": "Qi",
+  "text": "Come on. We've still got a way to go.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena"
+ },
+ "Luca": {
+  "speaker": "Luca",
+  "text": "Heart rate 130. Perfectly normal! Mine, I mean. Yours?",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena"
+ },
+ "Lily": {
+  "speaker": "Lily",
+  "text": "My first Abyss! So bright! So many colors! I'm not nervous at all! Really!",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena"
+ },
+ "arena": {
+  "speaker": "Host",
+  "text": "Hold your breath and welcome our four semifinalists!",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena1"
+ },
+ "arena1": {
+  "speaker": "Naib",
+  "text": "Nervous?",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena2"
+ },
+ "arena2": {
+  "speaker": "player",
+  "text": "(Takes a deep breath.) A little. I'm okay.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena3"
+ },
+ "arena3": {
+  "speaker": "Luca",
+  "text": "(His hands tremble.) Me too! Let's see who we drew.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena4"
+ },
+ "arena4": {
+  "speaker": "Lily",
+  "text": "BLK! Them again!",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena5"
+ },
+ "arena5": {
+  "speaker": "Eli",
+  "text": "Must be fate. Good luck. We won't hold back.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena6"
+ },
+ "arena6": {
+  "speaker": "Naib",
+  "text": "Neither will we.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena7"
+ },
+ "arena7": {
+  "speaker": "Tracy",
+  "text": "Two teams fighting their way back. Give us a good game, Captain.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena8"
+ },
+ "arena8": {
+  "speaker": "Lily",
+  "text": "You too! Dinner after?",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena9"
+ },
+ "arena9": {
+  "speaker": "narrator",
+  "text": "Your nerves show in game one. Naib's calls just salvage a draw. You open your mouth to apologize.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena10"
+ },
+ "arena10": {
+  "speaker": "Qi",
+  "text": "Don't blame yourself. Four games left. Make the next one yours.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "arena11"
+ },
+ "arena11": {
+  "speaker": "narrator",
+  "text": "BLK have studied your every move. Still tied, you head into game five.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "bond_check"
+ },
+ "combo": {
+  "speaker": "narrator",
+  "text": "The character pool is thin. You and {contact} pick a pair who can transfer health. One escape wins it. Only you two remain, and the gates still have no power.",
+  "background": "image5.png",
+  "music": "whistle",
+  "next": "combo1"
+ },
+ "combo1": {
+  "speaker": "player",
+  "text": "One hit and I'm down, but I won't be eliminated right away. They'll find you before I bleed out!",
+  "background": "image5.png",
+  "music": "whistle",
+  "next": "combo2"
+ },
+ "combo2": {
+  "speaker": "contact",
+  "text": "(Thinks, then smiles.) It doesn't matter which of us escapes. Remember who we picked?",
+  "background": "image5.png",
+  "music": "whistle",
+  "next": "combo3"
+ },
+ "combo3": {
+  "speaker": "narrator",
+  "text": "A whistle sounds. {contact} transfers their health to you.",
+  "background": "image5.png",
+  "music": "whistle",
+  "next": "combo4"
+ },
+ "combo4": {
+  "speaker": "contact",
+  "text": "I'll be eliminated immediately. Then you can take the hatch.",
+  "background": "image5.png",
+  "music": "whistle",
+  "next": "combo5"
+ },
+ "combo5": {
+  "speaker": "narrator",
+  "text": "The hatch opens only for the last survivor. It's just a game, yet the gesture catches in your throat.",
+  "background": "image5.png",
+  "music": "whistle",
+  "next": "combo6"
+ },
+ "combo6": {
+  "speaker": "Host",
+  "text": "{contact} gives up their escape to put {name} back at full health! Strategy or friendship? Their personal escape rate counts toward MVP, too!",
+  "background": "image5.png",
+  "music": "whistle",
+  "next": "combo7"
+ },
+ "combo7": {
+  "speaker": "narrator",
+  "text": "Even if you take a hit, you can still reach the hatch.",
+  "background": "image5.png",
+  "music": "whistle",
+  "next": "trial"
+ },
+ "trial": {
+  "speaker": "narrator",
+  "text": "Semifinal · Extreme · 50 seconds. Reach the exit.",
+  "background": "image5.png",
+  "music": "abyss",
+  "next": "play"
+ },
+ "win": {
+  "speaker": "system",
+  "text": "TO THE FINAL",
+  "background": "image6.jpeg",
+  "music": "abyss",
+  "next": "win1"
+ },
+ "win1": {
+  "speaker": "Lily",
+  "text": "The final! We made the final!",
+  "background": "image6.jpeg",
+  "music": "abyss",
+  "next": "win2"
+ },
+ "win2": {
+  "speaker": "Naib",
+  "text": "(Looks across at the other waiting area.) ...SRE.",
+  "background": "image6.jpeg",
+  "music": "abyss",
+  "next": "done"
+ },
+ "loss": {
+  "speaker": "narrator",
+  "text": "One Step Short. SRE lift the cup. Confetti lands at your feet. After all that work, does it always end here?",
+  "background": "image8.jpeg",
+  "music": "cello",
+  "next": "loss1"
+ },
+ "loss1": {
+  "speaker": "Naib",
+  "text": "Next year. We'll try again next year.",
+  "background": "image8.jpeg",
+  "music": "cello",
+  "next": "loss2"
+ },
+ "loss2": {
+  "speaker": "narrator",
+  "text": "Practice in the Training Room or buy supplies at the shop before your next run.",
+  "background": "image8.jpeg",
+  "music": "cello",
+  "next": "newgame"
+ },
+ "newgame": {
+  "speaker": "system",
+  "background": "image8.jpeg",
+  "music": "cello",
+  "text": "Ending E2 · One Step Short. Select Season Opening in Chapter 2 to start a new run with your bonds intact.",
+  "next": "done"
+ }
+}

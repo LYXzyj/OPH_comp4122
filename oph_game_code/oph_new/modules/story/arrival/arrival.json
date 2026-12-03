@@ -1,0 +1,267 @@
+{
+	"greetings": {
+		"Naib": [
+			"...You're {name}? Two minutes late. Fine. I'll let it slide this once.",
+			"I'm Naib Subedar, OPH's captain. Let's give it our best. Come on, I'll show you around."
+		],
+		"Qi": [
+			"Hi, I'm Qi Shiyi. Just call me Shiyi. Our captain wanted to meet you himself. He stood by the gate for ten minutes, then ran back inside.",
+			"Don't tell him I told you. Come on, everyone's waiting."
+		],
+		"Luca": [
+			"Oh! The new recruit! You must be {name}. I'm Luca! Shiyi's cooking today. Lucky you!",
+			"Um... could I time your reactions later? It's for a study. No electricity involved. Probably."
+		],
+		"Lily": [
+			"You're {name}, our new recruit! I'm Lily! Finally, someone I get to show around. Come on, let's take a tour!"
+		]
+	},
+	"nodes": {
+		"tour0": {
+			"speaker": "contact",
+			"text": "Here's the training room, the dorms, the lounge and the cafeteria. The shop's over there. You'll spend most of your time in the training room.",
+			"background": "map",
+			"next": "tour1"
+		},
+		"tour1": {
+			"speaker": "contact",
+			"text": "We've had a rough year. Still, OPH has been around as long as teams like BLK and SRE. Let's give it everything we've got!",
+			"background": "map",
+			"next": "choice"
+		},
+		"choice": {
+			"speaker": "player",
+			"text": "How will you answer?",
+			"background": "map",
+			"next": "",
+			"options": [
+				{
+					"id": "champion",
+					"text": "That's fine. I came here to win a championship.",
+					"contact_bond": 5.0,
+					"naib_bond": 10.0,
+					"next": "naib_reply",
+					"only_reply_for": "Naib",
+					"otherwise": "unlock"
+				},
+				{
+					"id": "nervous",
+					"text": "I'm nervous... I hope you'll show me the ropes. I know I can do this!",
+					"contact_bond": 5.0,
+					"next": "unlock"
+				},
+				{
+					"id": "hungry",
+					"text": "Heh... where's the cafeteria again? I'm starving.",
+					"health": 5.0,
+					"lily_bond": 3.0,
+					"next": "lily_reply"
+				}
+			]
+		},
+		"naib_reply": {
+			"speaker": "Naib",
+			"text": "Big talk. ...Still, there's nothing wrong with ambition.",
+			"background": "map",
+			"next": "unlock"
+		},
+		"lily_reply": {
+			"speaker": "Lily",
+			"text": "I'm hungry too!",
+			"background": "map",
+			"next": "unlock"
+		},
+		"unlock": {
+			"speaker": "system",
+			"text": "Team Base unlocked. Visit it from Home to meet your teammates.",
+			"background": "map",
+			"next": "meet_Naib"
+		},
+		"meet_Naib": {
+			"speaker": "Naib",
+			"text": "Naib Subedar. Welcome to OPH, {name}. There's a desk with your name on it. Let me know if you need anything.",
+			"background": "backstage",
+			"next": "meet_Luca",
+			"skip_for": "Naib"
+		},
+		"meet_Luca": {
+			"speaker": "Luca",
+			"text": "Luca Balsa. Welcome aboard! If you see a stopwatch on your desk, that's mine. Long story.",
+			"background": "backstage",
+			"next": "meet_Qi",
+			"skip_for": "Luca"
+		},
+		"meet_Qi": {
+			"speaker": "Qi",
+			"text": "I'm Qi Shiyi. Shiyi's fine. Come sit with us, {name}. We saved you a seat.",
+			"background": "backstage",
+			"next": "meet_Lily",
+			"skip_for": "Qi"
+		},
+		"meet_Lily": {
+			"speaker": "Lily",
+			"text": "Lily Barriere! Another voice on team comms at last. Sit by me at lunch, okay?",
+			"background": "backstage",
+			"next": "coach",
+			"skip_for": "Lily"
+		},
+		"coach": {
+			"speaker": "Coach",
+			"text": "So you're the youth squad's golden rookie! Keep it up, kid. With you on board, this year's trophy is ours!",
+			"background": "backstage",
+			"next": "ring"
+		},
+		"ring": {
+			"speaker": "narrator",
+			"text": "Coach's phone rings. He picks up. As he listens, the smile slips from his face.",
+			"background": "backstage",
+			"next": "call"
+		},
+		"call": {
+			"speaker": "Coach",
+			"text": "Naib. Step outside with me a minute.",
+			"background": "backstage",
+			"next": "invite"
+		},
+		"invite": {
+			"speaker": "Luca",
+			"text": "Anyone want to hear what Coach and the captain are talking about?",
+			"background": "backstage",
+			"next": "",
+			"options": [
+				{
+					"text": "We probably shouldn't...",
+					"next": "tempt"
+				},
+				{
+					"text": "Come on. Let's go listen.",
+					"next": "secret"
+				}
+			]
+		},
+		"tempt": {
+			"speaker": "Lily",
+			"text": "Oh, come on. The captain always tells us in the end anyway.",
+			"background": "backstage",
+			"next": "second"
+		},
+		"second": {
+			"speaker": "Qi",
+			"text": "You get used to those two. Want me to show you the rest of the base?",
+			"background": "backstage",
+			"next": "",
+			"options": [
+				{
+					"text": "Sure. Let's finish the tour. (You'll miss an important conversation.)",
+					"next": "quiet"
+				},
+				{
+					"text": "Actually... I think I'll tag along with Luca.",
+					"next": "secret"
+				}
+			]
+		},
+		"quiet": {
+			"speaker": "Qi",
+			"text": "This way. Your locker's the one on the end. I'll find you before practice so we can walk in together.",
+			"background": "backstage",
+			"next": "quiet_end"
+		},
+		"quiet_end": {
+			"speaker": "narrator",
+			"text": "You tuck your bag into the empty locker. By the time the others catch up, it's time for your first practice.",
+			"background": "backstage",
+			"next": "done"
+		},
+		"secret": {
+			"speaker": "Coach",
+			"text": "Naib... keep this between us for now. I don't want it getting to the others. Summer League's almost here. It's our last shot. (He sighs.)",
+			"background": "doorway",
+			"next": "answer"
+		},
+		"answer": {
+			"speaker": "Naib",
+			"text": "No need. They're tougher than you think.",
+			"background": "doorway",
+			"next": "whisper"
+		},
+		"whisper": {
+			"speaker": "Luca",
+			"text": "(Whispering) Hey, Lily. Trouble with the owners again?",
+			"background": "doorway",
+			"next": "confused"
+		},
+		"confused": {
+			"speaker": "player",
+			"text": "Again?",
+			"background": "doorway",
+			"next": "owners"
+		},
+		"owners": {
+			"speaker": "Lily",
+			"text": "Oh, right. Nobody's told you. The old owners say it's the new owners' problem. The new owners say it's the old owners' problem. So...",
+			"background": "doorway",
+			"next": "water"
+		},
+		"water": {
+			"speaker": "Qi",
+			"text": "We're usually one bill away from broke. Before we joined, the captain used to haul the organizers' free bottled water back from the arena.",
+			"background": "doorway",
+			"next": "silence"
+		},
+		"silence": {
+			"speaker": "player",
+			"text": "...You've really been through it, haven't you?",
+			"background": "doorway",
+			"next": "door"
+		},
+		"door": {
+			"speaker": "narrator",
+			"text": "The door swings open. One look at Naib tells you he knew exactly who was out here.",
+			"background": "doorway",
+			"next": "offer"
+		},
+		"offer": {
+			"speaker": "Naib",
+			"text": "Heard all that, did you? Money's tight. Things could get rough for a while. If anyone wants to leave, I won't stand in your way.",
+			"background": "doorway",
+			"next": "glance"
+		},
+		"glance": {
+			"speaker": "narrator",
+			"text": "For a moment the four of you just look at each other.",
+			"background": "doorway",
+			"next": "rally"
+		},
+		"rally": {
+			"speaker": "Luca",
+			"text": "Leave? Sure, Captain. Let's leave for practice. Summer League's nearly here, and we've got a championship to win!",
+			"background": "doorway",
+			"next": "stream"
+		},
+		"stream": {
+			"speaker": "Lily",
+			"text": "I can fit in a few more streams. Piece of cake!",
+			"background": "doorway",
+			"next": "friend"
+		},
+		"friend": {
+			"speaker": "Qi",
+			"text": "I'll get in touch with my friend Tang Si. Maybe they can help.",
+			"background": "doorway",
+			"next": "together"
+		},
+		"together": {
+			"speaker": "player",
+			"text": "We're in this together, Captain. I only got here today. I'm not going anywhere!",
+			"background": "doorway",
+			"next": "bond"
+		},
+		"bond": {
+			"speaker": "system",
+			"text": "Bond +2 with Naib, Luca, Qi and Lily.",
+			"background": "doorway",
+			"next": "done"
+		}
+	}
+}

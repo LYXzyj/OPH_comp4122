@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://deiybm6jrorcb"]
+
+[sub_resource type="GDScript" id="GDScript_g5ryk"]
+script/source = "extends Control
+
+const LINES := [
+	\"Your journey with OPH begins here.\",
+	\"The Youth Academy story is being prepared.\"
+]
+var index := 0
+
+func _ready() -> void:
+	var progress := ConfigFile.new()
+	if progress.load(\"user://story_progress.cfg\") == OK:
+		index = clampi(int(progress.get_value(\"story\", \"node\", 0)), 0, LINES.size() - 1)
+	$Back.pressed.connect(_back)
+	$Next.pressed.connect(_next)
+	_show_line()
+
+func _show_line() -> void:
+	$Dialogue.text = LINES[index]
+	$Next.disabled = index >= LINES.size() - 1
+	$Status.text = \"Story text is a placeholder.\" if $Next.disabled else \"\"
+
+func _next() -> void:
+	AudioManager.play_click()
+	if index >= LINES.size() - 1:
+		return
+	var next_index := index + 1
+	var progress := ConfigFile.new()
+	progress.set_value(\"story\", \"node\", next_index)
+	if progress.save(\"user://story_progress.cfg\") != OK:
+		$Status.text = \"Progress could not be saved. Please try again.\"
+		return
+	index = next_index
+	_show_line()
+
+func _back() -> void:
+	AudioManager.play_click()
+	get_tree().change_scene_to_file(\"res://oph_new/home.tscn\")
+"
+
+[node name="Story" type="Control" unique_id=870172705]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_g5ryk")
+
+[node name="Background" type="ColorRect" parent="." unique_id=710015655]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.08, 0.19, 1)
+
+[node name="Heading" type="Label" parent="." unique_id=730263593]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.08
+anchor_top = 0.08
+anchor_right = 0.92
+anchor_bottom = 0.18
+theme_override_font_sizes/font_size = 30
+text = "OPH  /  YOUTH ACADEMY"
+
+[node name="Dialogue" type="Label" parent="." unique_id=1005749792]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.38
+anchor_right = 0.9
+anchor_bottom = 0.62
+theme_override_font_sizes/font_size = 23
+
+[node name="Status" type="Label" parent="." unique_id=1920007652]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.69
+anchor_right = 0.8
+anchor_bottom = 0.75
+theme_override_font_sizes/font_size = 16
+
+[node name="Back" type="Button" parent="." unique_id=1603415598]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.08
+anchor_top = 0.84
+anchor_right = 0.26
+anchor_bottom = 0.93
+text = "BACK TO HOME"
+
+[node name="Next" type="Button" parent="." unique_id=572198335]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.72
+anchor_top = 0.84
+anchor_right = 0.92
+anchor_bottom = 0.93
+text = "CONTINUE  ›"

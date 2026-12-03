@@ -1,0 +1,338 @@
+{
+ "start": {
+  "text": "Backstage in the OPH lounge, the team catches its breath after game one.",
+  "speaker": "narrator",
+  "background": "03",
+  "next": "106"
+ },
+ "106": {
+  "text": "BLK are so tall. That's a team of university students for you... Wait. What am I talking about?",
+  "speaker": "Lily",
+  "background": "03",
+  "next": "106_1"
+ },
+ "why": {
+  "text": "Because you've improved more than anyone on this team. Don't make me regret it.",
+  "speaker": "Naib",
+  "background": "03",
+  "next": "111"
+ },
+ "111": {
+  "text": "You've played plenty of group matches by now, but this is the final. Walking onstage, all you can think about is the faith Naib has put in you. What if you blow it?",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "112"
+ },
+ "112": {
+  "text": "Hey, breathe. Even if you have a bad game, he'll stand up for you. His teammates matter more to him than a trophy.",
+  "speaker": "Qi",
+  "background": "01",
+  "next": "113"
+ },
+ "113": {
+  "text": "You've got this! You're our star rookie, remember? And you've got us. Identity V is a team game!",
+  "speaker": "Lily",
+  "background": "01",
+  "next": "114"
+ },
+ "114": {
+  "text": "I...",
+  "speaker": "player",
+  "background": "01",
+  "next": "115"
+ },
+ "115": {
+  "text": "Look. Lily tilts her phone toward you. “Your fans, even fans of other teams, are praising your plays. Chin up, MVP.”",
+  "speaker": "Lily",
+  "background": "01",
+  "next": "116"
+ },
+ "116": {
+  "text": "Your team believes in you. Somewhere in that crowd, the OPH fans do too. You can do this.",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "trial"
+ },
+ "trial": {
+  "text": "Summer Final · Deciding Game",
+  "speaker": "narrator",
+  "background": "01",
+  "next": "play",
+  "options": [
+   {
+    "text": "Play the deciding game.",
+    "next": "play",
+    "effects": {}
+   }
+  ]
+ },
+ "win": {
+  "text": "SUMMER CHAMPION",
+  "speaker": "narrator",
+  "background": "28",
+  "next": "122"
+ },
+ "122": {
+  "text": "The exit gate powers up. OPH needed two escapes. Your kite and Lily's assist buy enough time for three. You're the last one out, and the IVL Summer Rookie of the Season is you.",
+  "speaker": "narrator",
+  "background": "28",
+  "next": "123"
+ },
+ "123": {
+  "text": "Eyes brimming, Lily pushes the trophy into your arms. “Quick! Everyone in the photo!”",
+  "speaker": "Lily",
+  "background": "28",
+  "next": "123_1"
+ },
+ "124": {
+  "text": "Before he can step out of the picture, you catch his arm.",
+  "speaker": "narrator",
+  "background": "28",
+  "next": "125"
+ },
+ "125": {
+  "text": "Come on, Captain. If ever there was a time to smile! Here, hold the trophy with me.",
+  "speaker": "player",
+  "background": "28",
+  "next": "126"
+ },
+ "126": {
+  "text": "All four turn to the camera. “We're OPH!”",
+  "speaker": "narrator",
+  "background": "28",
+  "next": "127"
+ },
+ "127": {
+  "text": "After today, everyone knows OPH's name.",
+  "speaker": "narrator",
+  "background": "28",
+  "next": "130"
+ },
+ "130": {
+  "text": "During the break, you finally sleep until you wake up on your own. You find Naib in the meeting room.",
+  "speaker": "narrator",
+  "background": "meeting",
+  "next": "131"
+ },
+ "131": {
+  "text": "He's already working on tactics.",
+  "speaker": "narrator",
+  "background": "meeting",
+  "next": "132"
+ },
+ "132": {
+  "text": "Captain, we just won summer. Can't you take one day off?",
+  "speaker": "player",
+  "background": "meeting",
+  "next": "133"
+ },
+ "133": {
+  "text": "Autumn and Call of the Abyss are still ahead. Can't let up now.",
+  "speaker": "Naib",
+  "background": "meeting",
+  "next": "134"
+ },
+ "134": {
+  "text": "Luca and Lily burst in, looking remarkably awake.",
+  "speaker": "narrator",
+  "background": "meeting",
+  "next": "135"
+ },
+ "135": {
+  "text": "Give that frown a day off! Lily and I are meeting up with BLK. Coming?",
+  "speaker": "Luca",
+  "background": "meeting",
+  "next": "136"
+ },
+ "136": {
+  "text": "Didn't we just wipe the floor with them yesterday? Since when are you all this close?",
+  "speaker": "player",
+  "background": "meeting",
+  "next": "137"
+ },
+ "137": {
+  "text": "We're opponents onstage, not off it. Plenty of us are friends across teams. We all came up in the same region.",
+  "speaker": "Luca",
+  "background": "meeting",
+  "next": "138"
+ },
+ "138": {
+  "text": "Qi's gone to pick up Tang Si, and I told BLK's Eli we'd meet at the café. Come on, let's go have fun! You too, Captain!",
+  "speaker": "Lily",
+  "background": "meeting",
+  "next": "139"
+ },
+ "139": {
+  "text": "Naib shakes his head. “All right. I heard you.”",
+  "speaker": "Naib",
+  "background": "meeting",
+  "next": "done"
+ },
+ "loss": {
+  "text": "Gold confetti falls over the final, but none of it is yours. BLK celebrate onstage. Lily picks up one gold slip. For once, she looks lost.",
+  "speaker": "narrator",
+  "background": "10",
+  "next": "145"
+ },
+ "145": {
+  "text": "That moment makes it online. People say you should have left the stage. That Lily shouldn't have picked it up. That you shouldn't have looked so sad on camera.",
+  "speaker": "narrator",
+  "background": "10",
+  "next": "146"
+ },
+ "146": {
+  "text": "Back at base, everyone slowly pulls themselves together. You can't find the captain, so you head up to the roof.",
+  "speaker": "narrator",
+  "background": "10",
+  "next": "147"
+ },
+ "147": {
+  "text": "There he is.",
+  "speaker": "narrator",
+  "background": "10",
+  "next": "148"
+ },
+ "148": {
+  "text": "The last time we lost an Abyss final, OPH fell apart. He and I argued to the bitter end. Neither of us backed down.",
+  "speaker": "Naib",
+  "background": "10",
+  "next": "149"
+ },
+ "149": {
+  "text": "He's mentioned that person again.",
+  "speaker": "narrator",
+  "background": "10",
+  "next": "149_1"
+ },
+ "154": {
+  "text": "Qi steps out of the stairwell. “Exactly. There's still autumn. Are you two coming down for supper? We played all day and took second. I think we've earned a treat.”",
+  "speaker": "Qi",
+  "background": "10",
+  "next": "155"
+ },
+ "155": {
+  "text": "Luca and Lily peek around the door too.",
+  "speaker": "narrator",
+  "background": "10",
+  "next": "156"
+ },
+ "156": {
+  "text": "Captain! {name}! Qi's friend brought a whole mountain of snacks!",
+  "speaker": "Lily",
+  "background": "10",
+  "next": "157"
+ },
+ "157": {
+  "text": "Lily, you'd never know you were upset an hour ago.",
+  "speaker": "player",
+  "background": "10",
+  "next": "158"
+ },
+ "158": {
+  "text": "Hey, I was sad for a bit. Let the internet talk. We'll get them next time! Back to practice! Bring on the drills!",
+  "speaker": "Lily",
+  "background": "10",
+  "next": "159"
+ },
+ "159": {
+  "text": "In the breeze, Naib puts his cap back on. A small smile slips through. He turns toward the warm light in the stairwell.",
+  "speaker": "narrator",
+  "background": "10",
+  "next": "160"
+ },
+ "160": {
+  "text": "Lily's right. We keep going. Come on. Let's eat.",
+  "speaker": "Naib",
+  "background": "10",
+  "next": "done"
+ },
+ "106_1": {
+  "text": "Height has nothing to do with win rate. I'm a university student too! I even know their captain, Tracy...",
+  "speaker": "Luca",
+  "background": "03",
+  "next": "106_2"
+ },
+ "106_2": {
+  "text": "All right, take a breath. We've still got a game to play. Just like practice.",
+  "speaker": "Qi",
+  "background": "03",
+  "next": "106_3"
+ },
+ "106_3": {
+  "text": "{name}, you're going in for {contact} in the decider.",
+  "speaker": "Naib",
+  "background": "03",
+  "next": "111",
+  "options": [
+   {
+    "text": "I’m ready!",
+    "next": "111",
+    "effects": {
+     "stats": {
+      "operation": 3,
+      "awareness": 3,
+      "reaction": 3,
+      "teamwork": 3,
+      "mentality": 3,
+      "health": 3
+     },
+     "growth": 1,
+     "xp": 10
+    }
+   },
+   {
+    "text": "...Why me?",
+    "next": "why",
+    "effects": {
+     "affinity": {
+      "Naib": 5
+     }
+    }
+   }
+  ]
+ },
+ "123_1": {
+  "text": "I need to record my heart rate! I never thought I'd get to stand in the gold confetti!",
+  "speaker": "Luca",
+  "background": "28",
+  "next": "123_2"
+ },
+ "123_2": {
+  "text": "Qi shakes her head, laughing. “All right, you lot. One, two, three... Go OPH!”",
+  "speaker": "Qi",
+  "background": "28",
+  "next": "123_3"
+ },
+ "123_3": {
+  "text": "Naib looks at you for a moment. “...Well played. Keep it up.”",
+  "speaker": "Naib",
+  "background": "28",
+  "next": "124"
+ },
+ "149_1": {
+  "text": "...It won't happen this time.",
+  "speaker": "Naib",
+  "background": "10",
+  "next": "154",
+  "options": [
+   {
+    "text": "Of course it won’t. You called OPH our second home, Captain. Who walks out on their family over a trophy?",
+    "next": "154",
+    "effects": {
+     "affinity": {
+      "Naib": 10
+     }
+    }
+   },
+   {
+    "text": "We still have autumn.",
+    "next": "154",
+    "effects": {
+     "affinity": {
+      "Qi": 5
+     }
+    }
+   }
+  ]
+ }
+}

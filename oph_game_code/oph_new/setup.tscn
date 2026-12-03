@@ -1,0 +1,1002 @@
+[gd_scene format=3 uid="uid://b4dy82m77tkqb"]
+
+[ext_resource type="Script" uid="uid://buw5rjjf0j3fj" path="res://oph_new/setup.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://is8j5pnt4xwa" path="res://oph_new/profile_background.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://yyvh4tjt2m6j" path="res://oph_new/check_ref.png" id="check_ref"]
+[ext_resource type="Texture2D" uid="uid://ctisvqrska6lg" path="res://oph_new/ui_refine/confirm_reference.png" id="confirm_ref"]
+[ext_resource type="Shader" uid="uid://cmb6pe7tky0fy" path="res://oph_new/card_glow.gdshader" id="glowshader"]
+[ext_resource type="Texture2D" uid="uid://d013fpo1gru5h" path="res://oph_new/lily.png" id="lily"]
+[ext_resource type="Texture2D" uid="uid://dnm0le80uqst5" path="res://oph_new/luca.png" id="luca"]
+[ext_resource type="Texture2D" uid="uid://cii8f1wgisstr" path="res://oph_new/member_background.png" id="memberbg"]
+[ext_resource type="Texture2D" uid="uid://devnpmq327tyq" path="res://oph_new/naib.png" id="naib"]
+[ext_resource type="Texture2D" uid="uid://cr5y8hon84iyd" path="res://oph_new/qi.png" id="qi"]
+[ext_resource type="Texture2D" uid="uid://bp2pq30j54ot5" path="res://oph_new/selected_ref.png" id="selected_ref"]
+
+[sub_resource type="StyleBoxFlat" id="input"]
+content_margin_left = 12.0
+bg_color = Color(0.055, 0.16, 0.3, 0.98)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.09, 0.57, 0.83, 1)
+
+[sub_resource type="StyleBoxFlat" id="hover"]
+bg_color = Color(0.02, 0.53, 0.84, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5, 0.94, 1, 1)
+shadow_color = Color(0, 0.7, 1, 0.8)
+shadow_size = 8
+
+[sub_resource type="StyleBoxFlat" id="normal"]
+bg_color = Color(0.015, 0.27, 0.52, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.08, 0.66, 0.95, 1)
+corner_radius_top_left = 4
+corner_radius_bottom_right = 4
+
+[sub_resource type="SystemFont" id="techfont"]
+font_names = PackedStringArray("Arial Narrow", "Arial", "Microsoft YaHei")
+font_italic = true
+font_weight = 700
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxFlat" id="glass_card"]
+bg_color = Color(0.07, 0.37, 0.65, 0.22)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.08, 0.48, 0.8, 0.85)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="ShaderMaterial" id="glowmaterial"]
+shader = ExtResource("glowshader")
+shader_parameter/strength = 1.6
+
+[sub_resource type="StyleBoxFlat" id="infobox"]
+bg_color = Color(0.015, 0.25, 0.48, 0.88)
+border_width_top = 2
+border_color = Color(0.25, 0.8, 1, 1)
+
+[sub_resource type="StyleBoxEmpty" id="empty"]
+
+[node name="PlayerSetup" type="Control" unique_id=1150968542]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1403432723]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="Profile" type="Control" parent="." unique_id=1012450585]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -14.0
+offset_top = -4.0
+offset_right = -14.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Header" type="Label" parent="Profile" unique_id=1306115965]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.075
+anchor_top = 0.065
+anchor_right = 0.775
+anchor_bottom = 0.115
+offset_left = -0.40000153
+offset_top = -4.119999
+offset_right = -0.4000244
+offset_bottom = -4.119995
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "OPH  /  PLAYER PROFILE"
+
+[node name="Title" type="Label" parent="Profile" unique_id=1286946313]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.095
+anchor_top = 0.21
+anchor_right = 0.545
+anchor_bottom = 0.28
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 28
+text = "NEW PLAYER PROFILE"
+
+[node name="Subtitle" type="Label" parent="Profile" unique_id=1061969820]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.095
+anchor_top = 0.28
+anchor_right = 0.545
+anchor_bottom = 0.32
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Enter your player details"
+
+[node name="NameLabel" type="Label" parent="Profile" unique_id=1996303025]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.095
+anchor_top = 0.36
+anchor_right = 0.315
+anchor_bottom = 0.4
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "NAME"
+
+[node name="IdLabel" type="Label" parent="Profile" unique_id=998309772]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.37
+anchor_top = 0.36
+anchor_right = 0.59
+anchor_bottom = 0.4
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "PLAYER ID"
+
+[node name="AgeLabel" type="Label" parent="Profile" unique_id=65870574]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.095
+anchor_top = 0.54
+anchor_right = 0.315
+anchor_bottom = 0.58
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "AGE"
+
+[node name="RoleLabel" type="Label" parent="Profile" unique_id=1209020936]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.37
+anchor_top = 0.54
+anchor_right = 0.6
+anchor_bottom = 0.58
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "PREFERRED ROLE"
+
+[node name="NameInput" type="LineEdit" parent="Profile" unique_id=1815337506]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.095
+anchor_top = 0.405
+anchor_right = 0.335
+anchor_bottom = 0.475
+theme_override_styles/normal = SubResource("input")
+placeholder_text = "Enter your name"
+
+[node name="IdInput" type="LineEdit" parent="Profile" unique_id=1140718797]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.37
+anchor_top = 0.405
+anchor_right = 0.61
+anchor_bottom = 0.475
+theme_override_styles/normal = SubResource("input")
+placeholder_text = "Enter your game ID"
+
+[node name="AgeInput" type="LineEdit" parent="Profile" unique_id=530850358]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.095
+anchor_top = 0.585
+anchor_right = 0.335
+anchor_bottom = 0.655
+text = "18"
+placeholder_text = "15–25"
+virtual_keyboard_type = 2
+
+[node name="RoleInput" type="OptionButton" parent="Profile" unique_id=369190353]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.37
+anchor_top = 0.585
+anchor_right = 0.61
+anchor_bottom = 0.655
+theme_override_styles/normal = SubResource("input")
+theme_override_styles/hover = SubResource("hover")
+selected = 0
+item_count = 1
+popup/item_0/text = "Choose your role"
+popup/item_0/id = 0
+
+[node name="StatusTitle" type="Label" parent="Profile" unique_id=186221277]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.72
+anchor_top = 0.22
+anchor_right = 0.96
+anchor_bottom = 0.27
+offset_left = 47.559937
+offset_top = -20.559998
+offset_right = 47.559937
+offset_bottom = -20.559998
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "PROFILE GUIDE"
+
+[node name="Stats" type="Label" parent="Profile" unique_id=637921898]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.72
+anchor_top = 0.29
+anchor_right = 0.955
+anchor_bottom = 0.81
+offset_left = -14.440063
+offset_top = -32.92
+offset_right = 21.839966
+offset_bottom = 69.119995
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 16
+text = "Name ： 
+Your own name, like Luca Balsa.
+
+Player ID:
+Your online and competitive name, like OPH.LUCA.
+
+Age:
+Choose 15–25. This affects your starting attributes.
+
+Preferred role :
+This affects your starting profile and determines your main training ability."
+autowrap_mode = 3
+autowrap_trim_flags = 128
+
+[node name="Hint" type="Label" parent="Profile" unique_id=1869705277]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.095
+anchor_top = 0.7
+anchor_right = 0.595
+anchor_bottom = 0.75
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 15
+
+[node name="Next" type="Button" parent="Profile" unique_id=305797904]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.43
+anchor_top = 0.76
+anchor_right = 0.61
+anchor_bottom = 0.835
+offset_left = -0.36001587
+offset_top = -20.47998
+offset_right = -0.3600464
+offset_bottom = -20.47998
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("normal")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+text = "NEXT   ›"
+
+[node name="Members" type="Control" parent="." unique_id=324417030]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MemberBackground" type="TextureRect" parent="Members" unique_id=1930160519]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("memberbg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Title" type="Label" parent="Members" unique_id=645110926]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.16
+anchor_top = 0.07
+anchor_right = 0.83100003
+anchor_bottom = 0.14500001
+offset_left = -19.319992
+offset_top = 34.64
+offset_right = -2.3120117
+offset_bottom = 26.039993
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_fonts/font = SubResource("techfont")
+theme_override_font_sizes/font_size = 35
+text = "CHOOSE YOUR TEAM CONTACT"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Members" unique_id=1859334107]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.16
+anchor_top = 0.145
+anchor_right = 0.84
+anchor_bottom = 0.19
+offset_left = -14.319992
+offset_top = 33.04
+offset_right = -14.320007
+offset_bottom = 33.04001
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "Choose a member to begin your OPH story"
+horizontal_alignment = 1
+
+[node name="CardLuca" type="Control" parent="Members" unique_id=1735042749]
+layout_mode = 1
+anchor_left = 0.045
+anchor_top = 0.29
+anchor_right = 0.25
+anchor_bottom = 0.81
+
+[node name="Glass" type="Panel" parent="Members/CardLuca" unique_id=302289277]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("glass_card")
+
+[node name="Portrait" type="TextureRect" parent="Members/CardLuca" unique_id=552371410]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("luca")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NameBand" type="ColorRect" parent="Members/CardLuca" unique_id=1860080998]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.84
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.01, 0.06, 0.16, 0.88)
+
+[node name="Name" type="Label" parent="Members/CardLuca" unique_id=1507168779]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.855
+anchor_right = 1.0
+anchor_bottom = 0.995
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_fonts/font = SubResource("techfont")
+theme_override_font_sizes/font_size = 27
+text = "Luca"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Glow" type="ColorRect" parent="Members/CardLuca" unique_id=814627598]
+visible = false
+material = SubResource("glowmaterial")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Info" type="Panel" parent="Members/CardLuca" unique_id=1158258935]
+visible = false
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.47
+anchor_right = 1.0
+anchor_bottom = 0.84
+offset_left = 1.159996
+offset_top = -44.291214
+offset_right = 1.1600037
+offset_bottom = 0.033599854
+mouse_filter = 2
+theme_override_styles/panel = SubResource("infobox")
+
+[node name="Description" type="Label" parent="Members/CardLuca/Info" unique_id=1016973080]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.06
+anchor_right = 0.94
+anchor_bottom = 0.94
+offset_left = -8.169601
+offset_top = -5.377989
+offset_right = 13.009598
+offset_bottom = 33.907837
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_constants/line_spacing = 1
+theme_override_font_sizes/font_size = 17
+text = "Luca Balsa / OPH.LUCA
+Role: Decoder
+A gifted university student
+who is proficient in all kinds
+of games"
+autowrap_trim_flags = 128
+
+[node name="Recommended" type="Label" parent="Members/CardLuca" unique_id=832036005]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.04
+anchor_right = 0.46
+anchor_bottom = 0.14
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "RECOMMENDED"
+
+[node name="SelectedBadge" type="TextureRect" parent="Members/CardLuca" unique_id=448347448]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.04
+anchor_top = 0.035
+anchor_right = 0.43
+anchor_bottom = 0.105
+mouse_filter = 2
+texture = ExtResource("selected_ref")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Check" type="TextureRect" parent="Members/CardLuca" unique_id=805421900]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84
+anchor_top = 0.035
+anchor_right = 0.96
+anchor_bottom = 0.11
+mouse_filter = 2
+texture = ExtResource("check_ref")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hit" type="Button" parent="Members/CardLuca" unique_id=1149659257]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.1600037
+offset_top = 0.08001709
+offset_right = 3.1600037
+offset_bottom = 0.08001709
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+flat = true
+
+[node name="CardQi" type="Control" parent="Members" unique_id=1403894534]
+layout_mode = 1
+anchor_left = 0.275
+anchor_top = 0.29
+anchor_right = 0.48
+anchor_bottom = 0.81
+
+[node name="Glass" type="Panel" parent="Members/CardQi" unique_id=652362596]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("glass_card")
+
+[node name="Portrait" type="TextureRect" parent="Members/CardQi" unique_id=352468692]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("qi")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NameBand" type="ColorRect" parent="Members/CardQi" unique_id=1536685985]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.84
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.01, 0.06, 0.16, 0.88)
+
+[node name="Name" type="Label" parent="Members/CardQi" unique_id=1679636335]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.855
+anchor_right = 1.0
+anchor_bottom = 0.995
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_fonts/font = SubResource("techfont")
+theme_override_font_sizes/font_size = 27
+text = "Qi"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Glow" type="ColorRect" parent="Members/CardQi" unique_id=607842079]
+visible = false
+material = SubResource("glowmaterial")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Info" type="Panel" parent="Members/CardQi" unique_id=1374056878]
+visible = false
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.47
+anchor_right = 1.0
+anchor_bottom = 0.84
+mouse_filter = 2
+theme_override_styles/panel = SubResource("infobox")
+
+[node name="Description" type="Label" parent="Members/CardQi/Info" unique_id=345333780]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.06
+anchor_right = 0.94
+anchor_bottom = 0.94
+offset_left = -8.9696045
+offset_top = -4.7716975
+offset_right = 24.209656
+offset_bottom = 5.5141296
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 17
+text = "Qi Shiyi / OPH. QI
+Role: Kiter
+OPH Youth Training Team
+member, calm and reliable. 
+Enjoy cooking and training"
+autowrap_trim_flags = 128
+
+[node name="Recommended" type="Label" parent="Members/CardQi" unique_id=346176768]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.04
+anchor_right = 0.46
+anchor_bottom = 0.14
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "RECOMMENDED"
+
+[node name="SelectedBadge" type="TextureRect" parent="Members/CardQi" unique_id=2116305947]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.04
+anchor_top = 0.035
+anchor_right = 0.43
+anchor_bottom = 0.105
+mouse_filter = 2
+texture = ExtResource("selected_ref")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Check" type="TextureRect" parent="Members/CardQi" unique_id=1750368644]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84
+anchor_top = 0.035
+anchor_right = 0.96
+anchor_bottom = 0.11
+mouse_filter = 2
+texture = ExtResource("check_ref")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hit" type="Button" parent="Members/CardQi" unique_id=1809142080]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.19998169
+offset_top = -0.9199829
+offset_right = 0.19998169
+offset_bottom = -0.9199829
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+flat = true
+
+[node name="CardNaib" type="Control" parent="Members" unique_id=1148985003]
+layout_mode = 1
+anchor_left = 0.505
+anchor_top = 0.29
+anchor_right = 0.71
+anchor_bottom = 0.81
+
+[node name="Glass" type="Panel" parent="Members/CardNaib" unique_id=153575988]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("glass_card")
+
+[node name="Portrait" type="TextureRect" parent="Members/CardNaib" unique_id=554869243]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("naib")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NameBand" type="ColorRect" parent="Members/CardNaib" unique_id=101246297]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.84
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.01, 0.06, 0.16, 0.88)
+
+[node name="Name" type="Label" parent="Members/CardNaib" unique_id=1884015051]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.855
+anchor_right = 1.0
+anchor_bottom = 0.995
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_fonts/font = SubResource("techfont")
+theme_override_font_sizes/font_size = 27
+text = "Naib"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Glow" type="ColorRect" parent="Members/CardNaib" unique_id=295758735]
+visible = false
+material = SubResource("glowmaterial")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Info" type="Panel" parent="Members/CardNaib" unique_id=2059166753]
+visible = false
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.47
+anchor_right = 1.0
+anchor_bottom = 0.84
+mouse_filter = 2
+theme_override_styles/panel = SubResource("infobox")
+
+[node name="Description" type="Label" parent="Members/CardNaib/Info" unique_id=1796136682]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.06
+anchor_right = 0.94
+anchor_bottom = 0.94
+offset_left = -5.9296265
+offset_top = -5.771698
+offset_right = -4.7503967
+offset_bottom = 4.5141296
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 17
+text = "Naib Subedar / OPH.NAIB
+Role: Captain/Rescuer
+Quiet, introverted star
+captain who cares about
+his teammates and chips"
+autowrap_trim_flags = 128
+
+[node name="Recommended" type="Label" parent="Members/CardNaib" unique_id=492208367]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.04
+anchor_right = 0.46
+anchor_bottom = 0.14
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "RECOMMENDED"
+
+[node name="SelectedBadge" type="TextureRect" parent="Members/CardNaib" unique_id=839834583]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.04
+anchor_top = 0.035
+anchor_right = 0.43
+anchor_bottom = 0.105
+mouse_filter = 2
+texture = ExtResource("selected_ref")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Check" type="TextureRect" parent="Members/CardNaib" unique_id=1020540551]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84
+anchor_top = 0.035
+anchor_right = 0.96
+anchor_bottom = 0.11
+mouse_filter = 2
+texture = ExtResource("check_ref")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hit" type="Button" parent="Members/CardNaib" unique_id=325504025]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.2399902
+offset_top = 3.0800018
+offset_right = 2.2399902
+offset_bottom = 3.080017
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+flat = true
+
+[node name="CardLily" type="Control" parent="Members" unique_id=2143533964]
+layout_mode = 1
+anchor_left = 0.735
+anchor_top = 0.29
+anchor_right = 0.94
+anchor_bottom = 0.81
+
+[node name="Glass" type="Panel" parent="Members/CardLily" unique_id=1403490103]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("glass_card")
+
+[node name="Portrait" type="TextureRect" parent="Members/CardLily" unique_id=1743190500]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("lily")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NameBand" type="ColorRect" parent="Members/CardLily" unique_id=1843084307]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.84
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.01, 0.06, 0.16, 0.88)
+
+[node name="Name" type="Label" parent="Members/CardLily" unique_id=1832778649]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.855
+anchor_right = 1.0
+anchor_bottom = 0.995
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_fonts/font = SubResource("techfont")
+theme_override_font_sizes/font_size = 27
+text = "Lily"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Glow" type="ColorRect" parent="Members/CardLily" unique_id=1821158785]
+visible = false
+material = SubResource("glowmaterial")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Info" type="Panel" parent="Members/CardLily" unique_id=1221858532]
+visible = false
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.47
+anchor_right = 1.0
+anchor_bottom = 0.84
+mouse_filter = 2
+theme_override_styles/panel = SubResource("infobox")
+
+[node name="Description" type="Label" parent="Members/CardLily/Info" unique_id=1781307371]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.06
+anchor_right = 0.94
+anchor_bottom = 0.94
+offset_left = -6.8896484
+offset_top = -7.771698
+offset_right = 7.2895813
+offset_bottom = 2.5141296
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 17
+text = "Lily Barriere / OPH. Lily
+Role: Support
+A popular streamer on the 
+platform, chases trends, 
+enjoys colorful things"
+autowrap_trim_flags = 128
+
+[node name="Recommended" type="Label" parent="Members/CardLily" unique_id=112983487]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.04
+anchor_right = 0.46
+anchor_bottom = 0.14
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "RECOMMENDED"
+
+[node name="SelectedBadge" type="TextureRect" parent="Members/CardLily" unique_id=1381047592]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.04
+anchor_top = 0.035
+anchor_right = 0.43
+anchor_bottom = 0.105
+mouse_filter = 2
+texture = ExtResource("selected_ref")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Check" type="TextureRect" parent="Members/CardLily" unique_id=1620824635]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84
+anchor_top = 0.035
+anchor_right = 0.96
+anchor_bottom = 0.11
+mouse_filter = 2
+texture = ExtResource("check_ref")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hit" type="Button" parent="Members/CardLily" unique_id=894784403]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.2799683
+offset_top = 0.08000183
+offset_right = 1.2799683
+offset_bottom = 0.08001709
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+flat = true
+
+[node name="Status" type="Label" parent="Members" unique_id=1028557606]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.19
+anchor_top = 0.9
+anchor_right = 0.74
+anchor_bottom = 0.95
+theme_override_colors/font_color = Color(0.83, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 16
+
+[node name="Back" type="Button" parent="Members" unique_id=1679810260]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.045
+anchor_top = 0.89
+anchor_right = 0.165
+anchor_bottom = 0.955
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("normal")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+text = "‹  BACK"
+
+[node name="ConfirmArt" type="TextureRect" parent="Members" unique_id=169851174]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.78
+anchor_top = 0.875
+anchor_right = 0.96
+anchor_bottom = 0.97
+offset_left = -26.559937
+offset_top = -13.0
+mouse_filter = 2
+texture = ExtResource("confirm_ref")
+expand_mode = 1
+
+[node name="Confirm" type="Button" parent="Members" unique_id=796116956]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.78
+anchor_top = 0.89
+anchor_right = 0.96
+anchor_bottom = 0.955
+offset_left = -20.559937
+offset_top = -20.71997
+tooltip_text = "CONFIRM"
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")

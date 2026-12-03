@@ -1,0 +1,107 @@
+{
+ "start": {
+  "speaker": "narrator",
+  "text": "Your hotel is a short walk from the Shanghai venue. Players in jerseys from across the world crowd the lobby.",
+  "background": "image3.png",
+  "music": "abyss",
+  "next": "start1"
+ },
+ "start1": {
+  "speaker": "Naib",
+  "text": "Those are some of the strongest international teams. Still a step behind SRE and Glory.",
+  "background": "image3.png",
+  "music": "abyss",
+  "next": "start2"
+ },
+ "start2": {
+  "speaker": "player",
+  "text": "Captain, they can hear you.",
+  "background": "image3.png",
+  "music": "abyss",
+  "next": "start3"
+ },
+ "start3": {
+  "speaker": "Naib",
+  "text": "...Sorry.",
+  "background": "image3.png",
+  "music": "abyss",
+  "next": "start4"
+ },
+ "start4": {
+  "speaker": "narrator",
+  "text": "Since autumn, OPH can even afford to rent the hotel meeting room. The coach lays down one rule: no more practicing halfway through the night.",
+  "background": "image3.png",
+  "music": "abyss",
+  "next": "draw"
+ },
+ "draw": {
+  "speaker": "narrator",
+  "text": "Your first draw is an overseas team.",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw1"
+ },
+ "draw1": {
+  "speaker": "Luca",
+  "text": "Could've been worse. I didn't fancy SRE in round one. They've been ruthless in scrims.",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw2"
+ },
+ "draw2": {
+  "speaker": "Lily",
+  "text": "Imagine knocking them out in round one, though. That would make my day.",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw3"
+ },
+ "draw3": {
+  "speaker": "Coach",
+  "text": "(Walks in, grim-faced.) Someone close to Qi is in trouble. I think you know her.",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw4"
+ },
+ "draw4": {
+  "speaker": "player",
+  "text": "Tang Si? What happened?",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw5"
+ },
+ "draw5": {
+  "speaker": "Coach",
+  "text": "Qi has to go back right away. I'll... think of something.",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw6"
+ },
+ "draw6": {
+  "speaker": "narrator",
+  "text": "On match day the coach walks out in his suit. You look at Luca. Luca looks back. Even the host stammers.",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw7"
+ },
+ "draw7": {
+  "speaker": "Host",
+  "text": "Is OPH's head coach... warming up? They're short a player. Is he really subbing in?",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw8"
+ },
+ "draw8": {
+  "speaker": "Coach",
+  "text": "What are you staring at? I used to play for SRE, you know.",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "draw9"
+ },
+ "draw9": {
+  "speaker": "narrator",
+  "text": "You, Luca and Lily stare even harder. When Qi returns late that night, three starry-eyed rookies surround OPH's newest hero. Only Naib is missing. He's already reviewing the match.",
+  "background": "image4.jpeg",
+  "music": "regular",
+  "next": "done"
+ }
+}

@@ -1,0 +1,383 @@
+[
+ {
+  "title": "In the Kitchen",
+  "nodes": {
+   "1": {
+    "text": "{name}? Hungry? It won't be long. The cafeteria cook has the day off. Everyone'll be hungry after practice. Could you chop some scallions?",
+    "speaker": "Qi",
+    "background": "1",
+    "options": [
+     {
+      "text": "Wash your hands and help.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "2"
+     },
+     {
+      "text": "I can't cook…",
+      "effects": {
+       "bond": 3
+      },
+      "next": "1_1_0"
+     }
+    ],
+    "next": "2"
+   },
+   "2": {
+    "text": "You chop while she tosses food in the wok.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "3"
+   },
+   "3": {
+    "text": "Know what my first ID was? EatMyStaff.",
+    "speaker": "Qi",
+    "background": "1",
+    "next": "4"
+   },
+   "4": {
+    "text": "…What?",
+    "speaker": "player",
+    "background": "1",
+    "next": "5"
+   },
+   "5": {
+    "text": "I was sixteen when I joined the academy. If someone threw a scrim I'd yell that into voice chat. Naib said I was a hedgehog.",
+    "speaker": "Qi",
+    "background": "1",
+    "options": [
+     {
+      "text": "I'd never have guessed.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "5_0_0"
+     },
+     {
+      "text": "What changed?",
+      "effects": {
+       "bond": 8
+      },
+      "next": "5_1_0"
+     }
+    ],
+    "next": "6"
+   },
+   "6": {
+    "text": "(Turns off the heat.) Those academy years were rough. Other people got to play while I ran drills over and over. Meeting you was like meeting my younger self. Though you're braver than I was.",
+    "speaker": "Qi",
+    "background": "1",
+    "next": "7"
+   },
+   "7": {
+    "text": "The smell brings Luca and Lily running.",
+    "speaker": "narrator",
+    "background": "2",
+    "next": "8"
+   },
+   "8": {
+    "text": "Qi cooked!",
+    "speaker": "Lily",
+    "background": "2",
+    "next": "9"
+   },
+   "9": {
+    "text": "Our scrim win rate goes up fifteen percent on days Qi cooks!",
+    "speaker": "Luca",
+    "background": "2",
+    "next": "10"
+   },
+   "10": {
+    "text": "Luca, what exactly have you been keeping track of?",
+    "speaker": "Qi",
+    "background": "2",
+    "next": "done"
+   },
+   "start": {
+    "text": "A pot steams. Qi holds a spatula in one hand and scrolls through a recipe with the other.",
+    "speaker": "narrator",
+    "background": "1",
+    "next": "1"
+   },
+   "1_1_0": {
+    "text": "(Smiles.) No cooking experience required for scallions.",
+    "speaker": "Qi",
+    "background": "1",
+    "next": "2"
+   },
+   "5_0_0": {
+    "text": "(Taps the spatula.) Don't get me angry. The hedgehog's still in here.",
+    "speaker": "Qi",
+    "background": "1",
+    "next": "6"
+   },
+   "5_1_0": {
+    "text": "Being fierce didn't protect anybody. Making sure everyone has a hot meal, sleeps well and feels safe walking onstage does.",
+    "speaker": "Qi",
+    "background": "1",
+    "next": "6"
+   }
+  },
+  "reward": {
+   "bond": 5,
+   "health": 10
+  }
+ },
+ {
+  "title": "The Seventh Daughter",
+  "nodes": {
+   "1": {
+    "text": "Still awake? Sit with me for a bit.",
+    "speaker": "Qi",
+    "background": "3",
+    "options": [
+     {
+      "text": "Sit quietly beside her.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "2"
+     },
+     {
+      "text": "Messages from home?",
+      "effects": {
+       "bond": 5
+      },
+      "next": "2"
+     }
+    ],
+    "next": "2"
+   },
+   "2": {
+    "text": "(Turns her phone face down.) There are seven children in my family. I'm the youngest. They were so good to me that I never got to do anything for myself.",
+    "speaker": "Qi",
+    "background": "3",
+    "next": "3"
+   },
+   "3": {
+    "text": "My school, my friends, my career… all arranged. Esports was the first thing I chose. That's why I used another name. I wanted to be OPH's Qi Shiyi, not somebody's seventh daughter.",
+    "speaker": "Qi",
+    "background": "3",
+    "next": "4"
+   },
+   "4": {
+    "text": "(Looks at you.) My real name is Xiao Yao. It sounds like the word for being free and at ease. Funny, since I grew up with so little freedom.",
+    "speaker": "Qi",
+    "background": "3",
+    "options": [
+     {
+      "text": "It's a lovely name.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "5"
+     },
+     {
+      "text": "You seem pretty free now.",
+      "effects": {
+       "bond": 10
+      },
+      "next": "4_1_0"
+     },
+     {
+      "text": "Thank you for telling me.",
+      "effects": {
+       "bond": 8
+      },
+      "next": "5"
+     }
+    ],
+    "next": "5"
+   },
+   "5": {
+    "text": "On the team, only Naib knows. And there's Tang Si. We've been friends since we were children. She was the only one who supported me playing professionally.",
+    "speaker": "Qi",
+    "background": "3",
+    "next": "6"
+   },
+   "6": {
+    "text": "She left to study abroad the year I joined OPH. “When I come back, I want to see you on the Abyss stage.” She says she'll be back this year.",
+    "speaker": "Qi",
+    "background": "3",
+    "options": [
+     {
+      "text": "Then let's get you onto that stage.",
+      "effects": {
+       "bond": 8,
+       "kite": 5
+      },
+      "next": "7"
+     },
+     {
+      "text": "She'll be back.",
+      "effects": {
+       "bond": 5,
+       "health": 5
+      },
+      "next": "7"
+     }
+    ],
+    "next": "7"
+   },
+   "7": {
+    "text": "(Stands up and stretches.) That feels better. You can call me Xiao Yao in private. At the base, stick with Shiyi. Lily would have a hundred questions.",
+    "speaker": "Qi",
+    "background": "3",
+    "next": "done"
+   },
+   "start": {
+    "text": "Curled up on the sofa, Qi watches notifications pour into a group chat labeled Home.",
+    "speaker": "narrator",
+    "background": "3",
+    "next": "1"
+   },
+   "4_1_0": {
+    "text": "(Startled, she laughs.) Oh, you.",
+    "speaker": "Qi",
+    "background": "3",
+    "next": "5"
+   }
+  },
+  "reward": {
+   "kite": 5
+  }
+ },
+ {
+  "title": "Felt Doll",
+  "nodes": {
+   "1": {
+    "text": "Your stitches wobble. Qi smiles.",
+    "speaker": "narrator",
+    "background": "4",
+    "next": "2"
+   },
+   "2": {
+    "text": "Slow down. Like training. One stitch at a time.",
+    "speaker": "Qi",
+    "background": "4",
+    "next": "3"
+   },
+   "3": {
+    "text": "A video call lights up her phone. A short-haired woman waves from an airport.",
+    "speaker": "narrator",
+    "background": "4",
+    "next": "4"
+   },
+   "4": {
+    "text": "Xiao Yao! I've landed!",
+    "speaker": "Tang Si",
+    "background": "4",
+    "next": "5"
+   },
+   "5": {
+    "text": "(Jumps up.) You said next month!",
+    "speaker": "Qi",
+    "background": "4",
+    "next": "6"
+   },
+   "6": {
+    "text": "I lied! Surprise! Come pick me up!",
+    "speaker": "Tang Si",
+    "background": "4",
+    "next": "7"
+   },
+   "7": {
+    "text": "Qi looks from her phone to you, flustered.",
+    "speaker": "narrator",
+    "background": "4",
+    "options": [
+     {
+      "text": "Go! I'll look after the dolls.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "8"
+     }
+    ],
+    "next": "8"
+   },
+   "8": {
+    "text": "That evening, Qi returns with a tiny felt doll that looks exactly like you.",
+    "speaker": "narrator",
+    "background": "8",
+    "next": "9"
+   },
+   "9": {
+    "text": "I finished it a while ago. Couldn't find the right moment to give it to you. I've made one for everyone I care about. Yours is the fifth.",
+    "speaker": "Qi",
+    "background": "8",
+    "next": "10"
+   },
+   "10": {
+    "text": "Tang Si says she'll be at every OPH match. Two years ago she wanted to see me on the Abyss stage. Now I want her to see all five of us there.",
+    "speaker": "Qi",
+    "background": "8",
+    "options": [
+     {
+      "text": "She will.",
+      "effects": {
+       "bond": 5
+      },
+      "next": "11"
+     },
+     {
+      "text": "I made you one, too.",
+      "effects": {
+       "bond": 8
+      },
+      "next": "10_1_0"
+     }
+    ],
+    "next": "11"
+   },
+   "11": {
+    "text": "That night a doll appears on your desk. One on Lily's, one each on Luca's and Naib's. Five little figures in a row.",
+    "speaker": "narrator",
+    "background": "8",
+    "next": "done"
+   },
+   "start": {
+    "text": "Perfect timing. Want to make a doll? It's needle felting. Keep poking the wool and it gradually takes shape. It helps when something's bothering me.",
+    "speaker": "Qi",
+    "background": "4",
+    "options": [
+     {
+      "text": "Make Luca a hamster.",
+      "effects": {
+       "bond": 5,
+       "Luca": 3
+      },
+      "next": "1"
+     },
+     {
+      "text": "Make Naib a bag of chips.",
+      "effects": {
+       "bond": 5,
+       "Naib": 3
+      },
+      "next": "1"
+     },
+     {
+      "text": "Make Lily a colorful hat.",
+      "effects": {
+       "bond": 5,
+       "Lily": 3
+      },
+      "next": "1"
+     }
+    ],
+    "next": "1"
+   },
+   "10_1_0": {
+    "text": "(Looks at the lopsided bundle of wool.) I'll treasure it.",
+    "speaker": "Qi",
+    "background": "8",
+    "next": "11"
+   }
+  },
+  "reward": {
+   "kite": 5
+  }
+ }
+]

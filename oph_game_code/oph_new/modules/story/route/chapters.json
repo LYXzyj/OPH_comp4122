@@ -1,0 +1,102 @@
+[
+ {
+  "title": "Youth Academy",
+  "stages": [
+   {
+	"title": "Arrival",
+	"summary": "Meet your team contact at the OPH base."
+   },
+   {
+	"title": "Day 1: Training",
+	"summary": "My first official practice at OPH. Everyone's so good. So this is what it means to play pro!"
+   },
+   {
+	"title": "Day 7: Teamwork",
+	"summary": "Two losses against BLK's reserves put the team under pressure. Your assessment is tomorrow."
+   },
+   {
+	"title": "Trainee Assessment",
+	"summary": "Can I pass the rookie assessment? I want to stay here with everyone. I want... first place!"
+   }
+  ]
+ },
+ {
+  "title": "IVL Summer",
+  "stages": [
+   {
+	"title": "Season Opening",
+	"summary": "Summer League opens. Across the league, teams settle into an intense stretch of preparation."
+   },
+   {
+	"title": "Livestream",
+	"summary": "Join Lily on stream. A sudden flood of attention brings more than new fans."
+   },
+   {
+	"title": "Midnight Practice",
+	"summary": "After the stream, you stay late to practice. Your captain finds you still awake."
+   },
+   {
+	"title": "Regular Season",
+	"summary": "The summer draw is in. OPH will face SRE in its very first group match."
+   },
+   {
+	"title": "Summer Final vs BLK",
+	"summary": "Three weeks of group matches have led to this. BLK await in the summer final."
+   }
+  ]
+ },
+ {
+  "title": "IVL Autumn",
+  "stages": [
+   {
+	"title": "An SRE Offer",
+	"summary": "After your rookie and summer performances, an SRE manager wants a private meeting."
+   },
+   {
+	"title": "Luca’s Choice",
+	"summary": "Luca has two dreams and a deadline. Visit the lab where it all started."
+   },
+   {
+	"title": "Temptation",
+	"summary": "Someone wants you to throw a match. What would it cost OPH?"
+   },
+   {
+	"title": "Qi Gets Angry",
+	"summary": "Qi is usually the team’s big sister. Tonight, nobody wants to test her patience."
+   },
+   {
+	"title": "Lily’s Family",
+	"summary": "Lily has never said much about leaving home to stream. Now her parents are coming to finals."
+   },
+   {
+	"title": "Autumn Final vs SRE",
+	"summary": "One title stands between OPH and the Abyss. SRE are waiting onstage."
+   }
+  ]
+ },
+ {
+  "title": "Call of the Abyss",
+  "stages": [
+   {
+	"title": "The Night Before",
+	"summary": "The roster awaits the league review before flying to Shanghai."
+   },
+   {
+	"title": "Group Stage",
+	"summary": "The head coach is warming up."
+   },
+   {
+	"title": "Semifinal",
+	"summary": "OPH, SRE, BLK and Glory are the last four standing."
+   },
+   {
+	"title": "Grand Final vs SRE",
+	"summary": "One year later, five teammates walk into the final together."
+   }
+  ]
+ },
+ {
+  "title": "Extra · Asian Games",
+  "stages": []
+ }
+]

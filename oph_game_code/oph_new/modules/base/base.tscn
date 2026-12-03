@@ -1,0 +1,429 @@
+[gd_scene format=3 uid="uid://ddouyxostyx5b"]
+
+[ext_resource type="Script" path="res://oph_new/modules/base/base.gd" id="code"]
+[ext_resource type="Texture2D" uid="uid://d013fpo1gru5h" path="res://oph_new/lily.png" id="Lily"]
+[ext_resource type="Texture2D" uid="uid://dnm0le80uqst5" path="res://oph_new/luca.png" id="Luca"]
+[ext_resource type="Texture2D" uid="uid://d0kpvqcqjs17r" path="res://oph_new/modules/assets/base_ref.png" id="map"]
+[ext_resource type="Shader" path="res://oph_new/modules/base/pin.gdshader" id="mask"]
+[ext_resource type="Texture2D" uid="uid://devnpmq327tyq" path="res://oph_new/naib.png" id="Naib"]
+[ext_resource type="Texture2D" uid="uid://cr5y8hon84iyd" path="res://oph_new/qi.png" id="Qi"]
+
+[ext_resource type="Shader" path="res://oph_new/modules/base/map_restore.gdshader" id="restore"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/forum/crest.svg" id="crest"]
+
+[ext_resource type="Texture2D" path="res://oph_new/modules/base/hover_ring.svg" id="ring"]
+[sub_resource type="ShaderMaterial" id="restored"]
+shader = ExtResource("restore")
+
+[sub_resource type="StyleBoxFlat" id="glass"]
+bg_color = Color(0.40, 0.79, 0.97, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.72, 0.95, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0.6, 1, 0.35)
+shadow_size = 5
+
+[sub_resource type="StyleBoxEmpty" id="empty"]
+
+[sub_resource type="StyleBoxFlat" id="hover"]
+bg_color = Color(0.08, 0.72, 1, 0.19)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.45, 0.91, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0.6, 1, 0.35)
+shadow_size = 5
+
+[sub_resource type="ShaderMaterial" id="maskNaib"]
+shader = ExtResource("mask")
+shader_parameter/crop = Vector4(0.31, 0, 0.53, 0.474)
+
+[sub_resource type="ShaderMaterial" id="maskLuca"]
+shader = ExtResource("mask")
+shader_parameter/crop = Vector4(0.27, 0.015, 0.45, 0.448)
+
+[sub_resource type="ShaderMaterial" id="maskQi"]
+shader = ExtResource("mask")
+shader_parameter/crop = Vector4(0.17, 0.01, 0.45, 0.448)
+
+[sub_resource type="ShaderMaterial" id="maskLily"]
+shader = ExtResource("mask")
+shader_parameter/crop = Vector4(0.25, 0, 0.44, 0.445)
+
+[sub_resource type="StyleBoxFlat" id="ice"]
+bg_color = Color(0.43,0.84,1,0.98)
+border_width_left = 5
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.77,1,1,1)
+corner_radius_top_left = 10
+corner_radius_bottom_right = 10
+shadow_color = Color(0,0.74,1,0.85)
+shadow_size = 12
+
+[node name="TeamBase" type="Control" unique_id=182525187]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("code")
+
+[node name="Board" type="Control" parent="." unique_id=1832203500]
+anchors_preset = 0
+offset_right = 2048.0
+offset_bottom = 1152.0
+mouse_filter = 2
+
+[node name="Map" type="TextureRect" parent="Board" unique_id=1789930989]
+layout_mode = 0
+offset_right = 2048.0
+offset_bottom = 1152.0
+mouse_filter = 2
+material = SubResource("restored")
+texture = ExtResource("map")
+expand_mode = 1
+
+[node name="ContactPlate" type="Panel" parent="Board" unique_id=215635844]
+layout_mode = 0
+offset_left = 1737.0
+offset_right = 2048.0
+offset_bottom = 90.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("glass")
+
+[node name="Contact" type="Label" parent="Board" unique_id=1304311643]
+theme_override_colors/font_color = Color(0.015,0.12,0.25,1)
+layout_mode = 0
+offset_left = 1765.0
+offset_top = 9.0
+offset_right = 2028.0
+offset_bottom = 77.0
+theme_override_font_sizes/font_size = 24
+text = "TEAM CONTACT"
+vertical_alignment = 1
+
+[node name="RoomBar" type="Panel" parent="Board" unique_id=624701837]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 1014.0
+offset_right = 2021.0
+offset_bottom = 1136.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("glass")
+
+[node name="Destination" type="Label" parent="Board" unique_id=1465806949]
+theme_override_colors/font_color = Color(0.015,0.12,0.25,1)
+layout_mode = 0
+offset_left = 68.0
+offset_top = 1026.0
+offset_right = 638.0
+offset_bottom = 1121.0
+theme_override_font_sizes/font_size = 37
+text = "TEAM BASE"
+vertical_alignment = 1
+
+[node name="Residents" type="Label" parent="Board" unique_id=1489516212]
+theme_override_colors/font_color = Color(0.015,0.12,0.25,1)
+layout_mode = 0
+offset_left = 714.0
+offset_top = 1030.0
+offset_right = 1764.0
+offset_bottom = 1120.0
+theme_override_font_sizes/font_size = 30
+text = "Choose a destination."
+vertical_alignment = 1
+
+[node name="Kitchen" type="Button" parent="Board" unique_id=908792814]
+layout_mode = 0
+offset_left = 596.0
+offset_top = 146.0
+offset_right = 819.0
+offset_bottom = 204.0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+theme_override_styles/focus = SubResource("hover")
+
+[node name="Dorm" type="Button" parent="Board" unique_id=875671360]
+layout_mode = 0
+offset_left = 1230.0
+offset_top = 146.0
+offset_right = 1471.0
+offset_bottom = 204.0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+theme_override_styles/focus = SubResource("hover")
+
+[node name="Shop" type="Button" parent="Board" unique_id=98919662]
+layout_mode = 0
+offset_left = 206.0
+offset_top = 409.0
+offset_right = 394.0
+offset_bottom = 467.0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+theme_override_styles/focus = SubResource("hover")
+
+[node name="Lounge" type="Button" parent="Board" unique_id=504309303]
+layout_mode = 0
+offset_left = 589.0
+offset_top = 438.0
+offset_right = 793.0
+offset_bottom = 493.0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+theme_override_styles/focus = SubResource("hover")
+
+[node name="Hall" type="Button" parent="Board" unique_id=1376117155]
+layout_mode = 0
+offset_left = 1094.0
+offset_top = 544.0
+offset_right = 1299.0
+offset_bottom = 602.0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+theme_override_styles/focus = SubResource("hover")
+
+[node name="Training" type="Button" parent="Board" unique_id=863043113]
+layout_mode = 0
+offset_left = 1511.0
+offset_top = 475.0
+offset_right = 1788.0
+offset_bottom = 537.0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+theme_override_styles/focus = SubResource("hover")
+
+[node name="Back" type="Button" parent="Board" unique_id=1175300881]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 13.0
+offset_right = 212.0
+offset_bottom = 85.0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("hover")
+theme_override_styles/hover = SubResource("hover")
+theme_override_styles/focus = SubResource("hover")
+
+[node name="Naib" type="Control" parent="Board" unique_id=1338502171]
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 140.0
+mouse_filter = 2
+
+[node name="GroundGlow" type="TextureRect" parent="Board/Naib"]
+offset_left = 17
+offset_right = 111
+offset_top = 88
+offset_bottom = 115
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("ring")
+
+[node name="Tip" type="Polygon2D" parent="Board/Naib" unique_id=23953120]
+color = Color(0.25, 0.88, 1, 1)
+polygon = PackedVector2Array(48, 80, 80, 80, 64, 108)
+
+[node name="Face" type="TextureRect" parent="Board/Naib" unique_id=1962494542]
+material = SubResource("maskNaib")
+layout_mode = 0
+offset_left = 16.0
+offset_right = 112.0
+offset_bottom = 96.0
+mouse_filter = 2
+texture = ExtResource("Naib")
+expand_mode = 1
+
+[node name="Name" type="Label" parent="Board/Naib" unique_id=1186542082]
+layout_mode = 0
+offset_top = 105.0
+offset_right = 128.0
+offset_bottom = 135.0
+theme_override_colors/font_outline_color = Color(0.02, 0.08, 0.19, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 22
+text = "Naib"
+horizontal_alignment = 1
+
+[node name="Luca" type="Control" parent="Board" unique_id=1792906856]
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 140.0
+mouse_filter = 2
+
+[node name="GroundGlow" type="TextureRect" parent="Board/Luca"]
+offset_left = 17
+offset_right = 111
+offset_top = 88
+offset_bottom = 115
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("ring")
+
+[node name="Tip" type="Polygon2D" parent="Board/Luca" unique_id=587988595]
+color = Color(0.25, 0.88, 1, 1)
+polygon = PackedVector2Array(48, 80, 80, 80, 64, 108)
+
+[node name="Face" type="TextureRect" parent="Board/Luca" unique_id=603400416]
+material = SubResource("maskLuca")
+layout_mode = 0
+offset_left = 16.0
+offset_right = 112.0
+offset_bottom = 96.0
+mouse_filter = 2
+texture = ExtResource("Luca")
+expand_mode = 1
+
+[node name="Name" type="Label" parent="Board/Luca" unique_id=1247316068]
+layout_mode = 0
+offset_top = 105.0
+offset_right = 128.0
+offset_bottom = 135.0
+theme_override_colors/font_outline_color = Color(0.02, 0.08, 0.19, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 22
+text = "Luca"
+horizontal_alignment = 1
+
+[node name="Qi" type="Control" parent="Board" unique_id=1089194799]
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 140.0
+mouse_filter = 2
+
+[node name="GroundGlow" type="TextureRect" parent="Board/Qi"]
+offset_left = 17
+offset_right = 111
+offset_top = 88
+offset_bottom = 115
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("ring")
+
+[node name="Tip" type="Polygon2D" parent="Board/Qi" unique_id=1411327332]
+color = Color(0.25, 0.88, 1, 1)
+polygon = PackedVector2Array(48, 80, 80, 80, 64, 108)
+
+[node name="Face" type="TextureRect" parent="Board/Qi" unique_id=2079048227]
+material = SubResource("maskQi")
+layout_mode = 0
+offset_left = 16.0
+offset_right = 112.0
+offset_bottom = 96.0
+mouse_filter = 2
+texture = ExtResource("Qi")
+expand_mode = 1
+
+[node name="Name" type="Label" parent="Board/Qi" unique_id=1423427195]
+layout_mode = 0
+offset_top = 105.0
+offset_right = 128.0
+offset_bottom = 135.0
+theme_override_colors/font_outline_color = Color(0.02, 0.08, 0.19, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 22
+text = "Qi"
+horizontal_alignment = 1
+
+[node name="Lily" type="Control" parent="Board" unique_id=1220237551]
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 140.0
+mouse_filter = 2
+
+[node name="GroundGlow" type="TextureRect" parent="Board/Lily"]
+offset_left = 17
+offset_right = 111
+offset_top = 88
+offset_bottom = 115
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("ring")
+
+[node name="Tip" type="Polygon2D" parent="Board/Lily" unique_id=1711012875]
+color = Color(0.25, 0.88, 1, 1)
+polygon = PackedVector2Array(48, 80, 80, 80, 64, 108)
+
+[node name="Face" type="TextureRect" parent="Board/Lily" unique_id=1455102452]
+material = SubResource("maskLily")
+layout_mode = 0
+offset_left = 16.0
+offset_right = 112.0
+offset_bottom = 96.0
+mouse_filter = 2
+texture = ExtResource("Lily")
+expand_mode = 1
+
+[node name="Name" type="Label" parent="Board/Lily" unique_id=595733024]
+layout_mode = 0
+offset_top = 105.0
+offset_right = 128.0
+offset_bottom = 135.0
+theme_override_colors/font_outline_color = Color(0.02, 0.08, 0.19, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 22
+text = "Lily"
+horizontal_alignment = 1
+
+[node name="Hint" type="Panel" parent="Board" unique_id=24403319]
+visible = false
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 154.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("ice")
+
+[node name="Room" type="Label" parent="Board/Hint" unique_id=760528976]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 7.0
+offset_right = 620.0
+offset_bottom = 47.0
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(0.015,0.12,0.25,1)
+vertical_alignment = 1
+
+[node name="Body" type="Label" parent="Board/Hint" unique_id=883823216]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 50.0
+offset_right = 620.0
+offset_bottom = 149.0
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 3
+text = ""
+theme_override_colors/font_color = Color(0.015,0.12,0.25,1)
+vertical_alignment = 1
+
+[node name="TeamCrest" type="TextureRect" parent="Board"]
+offset_left = 250
+offset_top = 10
+offset_right = 308
+offset_bottom = 80
+mouse_filter = 2
+expand_mode = 1
+texture = ExtResource("crest")

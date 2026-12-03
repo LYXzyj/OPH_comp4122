@@ -1,0 +1,11 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://oph_new/modules/story/dialogue.tscn" id="story"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/training/scrim.png" id="day"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/training/dorm7.png" id="night"]
+[node name="Training" instance=ExtResource("story")]
+training = true
+day7 = true
+[node name="Backstage" parent="." index="2"]
+texture = ExtResource("day")
+[node name="Doorway" parent="." index="3"]
+texture = ExtResource("night")

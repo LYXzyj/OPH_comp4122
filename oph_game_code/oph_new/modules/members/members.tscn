@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://oph_new/modules/members/members.gd" id="1"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/members/lounge.png" id="2"]
+
+[node name="MemberDetails" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Lounge" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+expand_mode = 1
+stretch_mode = 6
+mouse_filter = 2
+texture = ExtResource("2")
+
+[node name="Layout" type="Control" parent="."]
+mouse_filter = 2
+
+[node name="Portrait" type="Control" parent="Layout"]
+offset_left = -22.0
+offset_top = 56.0
+mouse_filter = 2
+
+[node name="Navigation" type="Control" parent="Layout"]
+offset_left = 0.0
+offset_top = 0.0
+mouse_filter = 2
+
+[node name="Identity" type="Control" parent="Layout"]
+offset_left = 35.0
+offset_top = 581.0
+mouse_filter = 2
+
+[node name="Roster" type="Control" parent="Layout"]
+offset_left = 28.0
+offset_top = 651.0
+mouse_filter = 2
+
+[node name="Profile" type="Control" parent="Layout"]
+offset_left = 510.0
+offset_top = 79.0
+mouse_filter = 2
+
+[node name="Bond" type="Control" parent="Layout"]
+offset_left = 510.0
+offset_top = 314.0
+mouse_filter = 2
+
+[node name="Interactions" type="Control" parent="Layout"]
+offset_left = 510.0
+offset_top = 452.0
+mouse_filter = 2

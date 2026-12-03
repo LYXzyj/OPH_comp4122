@@ -1,0 +1,667 @@
+[
+ {
+  "title": "Has anyone actually seen Naib smile?",
+  "author": "WaitingForOPH",
+  "body": "Three years of matches. Win: a nod. Lose: a nod. Does the captain ever smile?",
+  "floors": [
+   "ChipDealer:When the sponsor sent a case of family-size chips, his mouth moved 0.1 pixels.",
+   "StatSheet:No clue, but his teeth stay nice and warm during rescues.",
+   "Anonymous:When he lowers his cap, he's smiling."
+  ],
+  "choices": [
+   [
+	"Really? I thought our plays were too dumb to smile at.",
+    "NAIB:I do smile. And your plays aren't dumb. You still need practice."
+   ],
+   [
+	"I bet Luca leaked that little secret.",
+    "LUCA:Hey! How is it always my fault?"
+   ],
+   [
+	"Maybe it takes him a second. That kind of composure is rare!",
+    "LILY:Slander! Who called our captain slow?"
+   ]
+  ],
+  "category": "TRAINING"
+ },
+ {
+  "title": "Why is Qi Shiyi called Eleven?",
+  "author": "KiteLab",
+  "body": "Even her academy file says Qi Shiyi. Was she the eleventh child? That's a big family!",
+  "floors": [
+   "OldOPHFan:If our vice-captain won't say, nobody can make her.",
+   "TeaSpiller:Once she got angry and the base lost power for a day…",
+   "KiteLab:Okay, I'll stop asking."
+  ],
+  "choices": [
+   [
+	"Qi is really gentle!",
+    "LUCA:I swear she is. Except when we misbehave."
+   ],
+   [
+	"Are we even allowed to talk about this? Will we survive?",
+    "LILY:Be brave. Pick a good spot to respawn!"
+   ],
+   [
+	"But why IS she called Shiyi?",
+    "NAIB:She has a name."
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "title": "Does Luca calculate every move?",
+  "author": "NewDecoder",
+  "body": "The casters say he times ciphers to the second. His cooldown calls are scary. Is that humanly possible?",
+  "floors": [
+   "PrisonerTour:Two years atop the Prisoner leaderboard. You tell me.",
+   "EngineeringMajor:He's at a top university. The Lorenz Lab recruited him.",
+   "NewDecoder:Could he be the smartest player in the league?"
+  ],
+  "choices": [
+   [
+	"Even his surrender timing is perfect. Human calculator, @OPH.LUCA.",
+    "LUCA:A genius has plenty of tricks!"
+   ],
+   [
+	"I think his hamster has a higher IQ than me.",
+    "LILY:Same. Whose hamster can READ?"
+   ],
+   [
+	"When trolls went after Lily, Luca tracked them down and went to the police.",
+    "QI:Our university student really is impressive.~LUCA:Of course! Qi, are we having fish tonight?"
+   ]
+  ],
+  "category": "TRAINING"
+ },
+ {
+  "title": "Support spotlight: OPH's girl can RUN",
+  "author": "SupportIsntUtility",
+  "body": "Lily is seventeen, a streamer and one of the league's youngest starters. Last season she kited a hunter all match. Chat kept shouting “long-distance champion!”",
+  "floors": [
+   "RainbowLED:Her stream lights are more colorful than her hair.",
+   "Passerby:Her hands shake on rescues. How did she go pro?",
+   "SupportIsntUtility:Watch the new season first."
+  ],
+  "choices": [
+   [
+	"Floor 3, are you ranked first? Go play in the league yourself.",
+    "LUCA:Big talk for someone who goes down first. Can you even kite twenty seconds?"
+   ],
+   [
+	"Her chat gets so nasty. I feel for Lily.",
+    "NAIB:Report it to the platform. The mods can handle it."
+   ],
+   [
+	"Lily's our sunshine! She makes me run every morning, too.",
+    "LILY:I'm looking after your health! Did you pass your physical or not?"
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "title": "OPH rookie {name} tops the assessment",
+  "author": "TransferWire",
+  "body": "It's official. Academy trainee {name} has joined the starting roster. OPH can finally field all five.",
+  "floors": [
+   "WaitingForOPH:Did Naib train them himself? A new apprentice?",
+   "TransferWire:He waited backstage through the entire assessment. Tough words, soft heart.",
+   "Anonymous:Good luck, rookie. Don't let the captain scare you off."
+  ],
+  "choices": [
+   [
+	"Hi everyone. They've all been looking after me.",
+    "QI:You earned it. What do you like to eat? We'll celebrate tonight."
+   ],
+   [
+	"I'll keep working hard!",
+    "LUCA:Trying to catch me? Kidding. Welcome, golden rookie!"
+   ],
+   [
+	"He waited that long? That means a lot.",
+    "NAIB:…I didn't. Don't believe everything you read."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "OPH win summer! Who was that rookie?",
+  "author": "IVLRingside",
+  "body": "The series against BLK went the distance. Naib sent in the rookie and they… won? Is there beginner protection?",
+  "floors": [
+   "BLKFaithful:Fair play. That rotation almost converted me.",
+   "ChipDealer:Naib looked at the rookie at the ceremony. Just once. Think about it.",
+   "RainbowLED:I got the screenshot of Lily handing them the cup. Team favorite already?"
+  ],
+  "choices": [
+   [
+	"My teammates carried me. Qi called, Luca decoded, Lily supported and Naib rescued.",
+    "QI:You played your part. You've got talent."
+   ],
+   [
+	"I'll work for OPH forever unless they kick me out!",
+    "NAIB:…You're free to leave. OPH isn't holding you hostage."
+   ],
+   [
+	"Thanks! Next stop, a world championship!",
+    "BLK.Tracy:Nice rookie. Where'd you find this one?~LUCA:They signed up themselves! No rumors, Tracy!"
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "Summer final review: OPH lose to BLK",
+  "author": "LoveAndPeace",
+  "body": "Their tempo held until the last cipher. For a rookie's first final, that was a decent showing.",
+  "floors": [
+   "OldOPHFan:Last time they lost a final the roster split. Please stay together.",
+   "WaitingForOPH:Why wait for autumn? This broke team should fold now.",
+   "ReviewInPeace:That wasn't a rookie mistake. Go home and practice."
+  ],
+  "choices": [
+   [
+	"It was my mistake. My nerves got to me. Please give OPH another chance.",
+    "NAIB:It's okay. Back to practice."
+   ],
+   [
+	"I'll leave if I have to. Stop wishing the team would fold.",
+    "LUCA:Don't let rival fans posing as supporters get to you."
+   ],
+   [
+	"My fault. We'll come back in autumn.",
+    "QI:Everyone has a first final. You did well. Want to grab dinner?"
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "Short-haired OPH supporter at arrivals?",
+  "author": "AirportSpotter",
+  "body": "She had a suitcase in one hand and a handmade sign in the other. “Xiao Yao” was written on the back. Who's that?",
+  "floors": [
+   "KiteLab:Xiao Yao… pretty name.",
+   "TeaSpiller:Nobody on OPH is called that. Isn't Qi their only Chinese player?",
+   "Anonymous:Some people know. Shh. This thread might disappear."
+  ],
+  "choices": [
+   [
+	"Was that Tang Si? Then Xiao Yao must be…",
+    "Moderator:This post has been hidden by an OPH moderator."
+   ],
+   [
+	"Another fan from overseas! Captain, are we famous abroad?",
+    "NAIB:Not that famous."
+   ],
+   [
+	"Waiting for the truth.",
+    "NAIB:Back to practice. Less scrolling."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "Autumn champions! Lily ran straight to her family",
+  "author": "FrontRow",
+  "body": "I sat behind them. Her parents filmed everything and her brother never stopped cheering. When they won she ran straight into their arms. I thought they didn't get along?",
+  "floors": [
+   "RainbowLED:Fastest run of the long-distance champion's life.",
+   "SupportIsntUtility:Her hands didn't shake once. Beautiful play.",
+   "SimonsAlt:She's always been good. Proud of you."
+  ],
+  "choices": [
+   [
+	"Floor 4 is Simon's alt, isn't it? Mystery solved!",
+    "System:Floor 4 withdrew a message."
+   ],
+   [
+	"I nearly cried onstage.",
+    "LUCA:Me too. I miss Mum and the professor!"
+   ],
+   [
+	"Lily went home after the match. Stop spreading rumors about her family.",
+    "LILY:Exactly! OPH or my brother Simon, we're family!"
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "Autumn champions OPH! Double crown on the way to Abyss?",
+  "author": "IVLRingside",
+  "body": "SRE lost to OPH! Lily waved so hard at two people in the front row. Her parents?",
+  "floors": [
+   "SREFan:They're strong. Seeing them rebuild is genuinely moving.",
+   "WaitingForOPH:Abyss! Abyss! Abyss!",
+   "LilysPomPom:Yes! Both of them came to watch our sunshine!"
+  ],
+  "choices": [
+   [
+	"SRE are strong opponents. We respect them.",
+    "NAIB:They are. They're good."
+   ],
+   [
+	"Abyss, here we come! The legendary triple crown!",
+    "LUCA:Abyss! Abyss! Abyss!"
+   ],
+   [
+	"Lily went home after the match. Don't make up stories about them.",
+    "LILY:Yes! OPH, Mum, Dad and Simon. We're family!"
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "Lost to SRE, but Lily's parents won me over",
+  "author": "FrontRow",
+  "body": "Lily cried backstage. Her mum hugged her and said, “You looked amazing out there.” They lost the match but won that moment.",
+  "floors": [
+   "ReviewInPeace:They still have a shot at Abyss.",
+   "RainbowLED:Invite her parents on stream next year!"
+  ],
+  "choices": [
+   [
+	"We won't let Lily lose again.",
+    "QI:None of us will."
+   ],
+   [
+	"Her parents understand her now. That's something good, right?",
+    "LUCA:Something GREAT. We should go out for dinner!"
+   ],
+   [
+	"She cried? No wonder the captain sent me out for rainbow lollipops!",
+    "LILY:I didn't cry! Don't start rumors!"
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "League notice: OPH's {name} fined for boosting",
+  "author": "LeagueWire",
+  "body": "The league reprimanded and fined {name} for boosting. OPH say they handled it internally and their Abyss participation is unaffected.",
+  "floors": [
+   "OldOPHFan:Rookie… don't do it again.",
+   "Anonymous:It's about trust, not the fine. Once is already too many times.",
+   "WaitingForOPH:Play well at Abyss. If you don't… how's your family doing?"
+  ],
+  "choices": [
+   [
+	"I'm sorry. It won't happen again.",
+    "NAIB:See that it doesn't. Next time I'll show you the door myself."
+   ],
+   [
+	"I did it. I'll own that. Leave my parents out of this.",
+    "QI:{name}, come to the meeting room. Let's talk."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "OPH win the semifinal! SRE await in the final",
+  "author": "AbyssRingside",
+  "body": "OPH's first Abyss final. After the match Naib stood looking at the other waiting area for a long time. What was he thinking?",
+  "floors": [
+   "SREFan:They finally crawled into the winners' bracket? We've beaten them before.",
+   "OldOPHFan:I've waited years for this. Naib deserves a title."
+  ],
+  "choices": [
+   [
+	"We'll win it for our captain, right? @OPH.LILY @OPH.QI @OPH.LUCA",
+    "NAIB:For OPH. You deserve a title too."
+   ],
+   [
+	"Floor 2, hiding behind that screen? Is our light too bright for you?",
+    "QI:{name}, we still have a match. Save the scrolling for later. I'll handle them."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "title": "Was that Jack in a cap at the Abyss final?",
+  "author": "TechSection",
+  "body": "The camera caught a man with an OPH sign. Looked just like Jack. Didn't he stop watching esports after that fight with Naib?",
+  "floors": [
+   "FirstRosterFan:They founded OPH together and fell out when the team split.",
+   "ChipDealer:The camera cut to Naib and he SMILED. Who said they'd fallen out?",
+   "TechSection:Well then. If you know, you know."
+  ],
+  "choices": [
+   [
+	"Between us, the captain still keeps a photo of the first roster.",
+    "LUCA:My hamster once dragged an old teammate's nameplate out of his locker! He misses those days. He's got us now, too."
+   ],
+   [
+	"Jack even scrimmed with us before Abyss. I'm still recovering from that beating.",
+    "LILY:Naib invited him and he said yes straight away. I think they both miss playing side by side."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+
+ {
+  "flag": "memory_Naib",
+  "title": "Night shift at OPH: did anyone get a photo?",
+  "author": "PassingTheBase",
+  "body": "I ran past at four this morning. A whole row of lights was still on. The guy at the far desk looked like Naib from behind. When does our captain sleep?",
+  "floors": [
+   "WaitingForOPH:Does he live in the training room?",
+   "OldOPHFan:Someone used to tell him that all the time. Those two were close.",
+   "PassingTheBase:Someone else went in later. A teammate?"
+  ],
+  "choices": [
+   [
+	"It was me! No mystery date. Leave our captain out of the shipping wars!",
+    "NAIB:It won't happen again. I promise.~QI:It had better not."
+   ],
+   [
+	"He takes everything on himself. Qi's already told him off several times.",
+    "NAIB:It won't happen again. I promise.~QI:It had better not."
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "flag": "episode_two_Naib",
+  "title": "Any first-generation OPH fans still here?",
+  "author": "WristbandFan",
+  "body": "Hands up if you remember WristbandStillOn. OPH played offline matches in internet cafés back then. The two captains posed arm in arm. We called them the Twin Stars. They lost the final and split up. I still have that photo.",
+  "floors": [
+   "FirstRosterFan:Hand up. I was there that year. Guess that makes me ancient.",
+   "Anonymous:Isn't the other guy a technical streamer now? I saw him scrimming with OPH yesterday.",
+   "WristbandFan:Naib must have invited him. I thought they'd lost touch."
+  ],
+  "choices": [
+   [
+	"Spare a thought for us. Captain's friend absolutely destroyed us.",
+    "LILY:He had me questioning how I ever went pro.~LUCA:He thinks today's pros aren't as good. He didn't say it outright, but I could tell."
+   ],
+   [
+	"I envy that friendship, but our generation has team spirit too!",
+    "QI:Especially when dinner's ready.~NAIB:Every plate comes back clean."
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "flag": "memory_Qi",
+  "title": "Has anyone tasted the vice-captain's cooking?",
+  "author": "CafeteriaNephew",
+  "body": "My aunt works in OPH's cafeteria. Qi cooked on her day off. Next day they won every scrim. Is this Chinese magic?",
+  "floors": [
+   "StatSheet:Luca says eating Qi's cooking is like getting a divine buff.",
+   "KiteLab:Sweet-and-sour ribs are her kiting secret? Can I come over for dinner?",
+   "TeaSpiller:Her old ID was TasteMyStaff. Now it's TasteMyCooking. Kidding. It's OPH.QI."
+  ],
+  "choices": [
+   [
+	"Best cooking in the world. Ganji's been campaigning for another team dinner since BLK visited.",
+    "QI:Invite them over. You can help me prep."
+   ],
+   [
+	"Captain only eats properly when Qi cooks. Everyone answers to somebody, huh?",
+    "NAIB:I'm not scared of her."
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "flag": "memory_Luca",
+  "title": "What's the hamster in Luca's stream called?",
+  "author": "ShockHazard",
+  "body": "There's always a hamster on a wheel in the corner of his stream. One sunflower seed drops every hundred laps?! Of course a genius would automate snack time.",
+  "floors": [
+   "EngineeringMajor:Capacitor. Luca said it himself. Such an engineer's name.",
+   "PrisonerTour:I heard it hides from Naib. Is Captain really that intimidating?",
+   "ShockHazard:Forget virtual rockets. Apparently you can give Luca premium hamster food in person."
+  ],
+  "choices": [
+   [
+	"Scared? I saw Capacitor asleep on Captain's shoulder.",
+    "LILY:It was adorable! Captain didn't dare move. Maybe Capacitor runs OPH."
+   ],
+   [
+	"Luca took the feeder apart for me. I didn't understand any of the science. Is this what separates us mortals from geniuses?",
+    "LUCA:It's easy! Come to my room. I'll explain it again!~{player_id}:Have mercy, Luca!"
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "flag": "episode_two_Luca",
+  "title": "Was that Luca outside Lorenz's lab?",
+  "author": "LabDownstairs",
+  "body": "Saw Luca showing someone around campus with a backpack on. They went upstairs for malatang. He ordered three bowls. Apparently they were waiting for the professor.",
+  "floors": [
+   "EngineeringMajor:He actually studies here? I thought that was marketing. The star student is our junior!",
+   "PrisonerTour:Geniuses eat malatang too? Bet his tastes extra good.",
+   "LabDownstairs:He wants a doctorate. Good luck juggling the lab and esports. A PhD with Lorenz supervising is brutal."
+  ],
+  "choices": [
+   [
+	"Really? Professor Lorenz seemed fond of him. Also, that long white hair…",
+    "LorenzLab:Thank you, Luca's friend. Please look after him for us."
+   ],
+   [
+	"I can confirm he's a genius. Teachers do love a good student.",
+    "LUCA:Keep going and I'll blush. Come visit again!"
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "flag": "memory_Lily",
+  "title": "Who's the next guest on Lily's stream?",
+  "author": "RainbowLED",
+  "body": "Lily promised to invite “OPH's most talkative rookie.” The rookie seems to be hearing this for the first time.",
+  "floors": [
+   "SupportMain:Lily: It's settled!",
+   "OPHBathwater:Does the rookie have an account I can follow?"
+  ],
+  "choices": [
+   [
+	"Follow me right here. I've pulled up a chair.",
+    "LILY:Found you! @Luca @Qi @Naib~LUCA:Found you! @Qi @Naib~QI:Found you! @Naib~NAIB:…Found you."
+   ],
+   [
+	"Just casually passing through.",
+    "LILY:Found you! @Luca @Qi @Naib~LUCA:Found you! @Qi @Naib~QI:Found you! @Naib~NAIB:…Found you."
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "flag": "episode_two_Lily",
+  "title": "From the archives: Lily's first month streaming",
+  "author": "StreamArchivist",
+  "body": "Found a recording with twelve viewers. Every stream, the same account, PonyPom, sent gifts and wrote, “This streamer is amazing.”",
+  "floors": [
+   "RainbowLED:Is that account still around?",
+   "PonyPom:Still here.",
+   "StreamArchivist:…Wait. The person above me?!",
+   "HundredStackFan:Old fan here too. Lily was shy then. That pom-pom fan always encouraged her."
+  ],
+  "choices": [
+   [
+	"Lily's come so far!",
+    "LILY:I really am grateful to my fans. Especially PonyPom!"
+   ],
+   [
+	"Those early regulars make such a difference for a new streamer.",
+    "LILY:I really am grateful to my fans. Especially PonyPom!"
+   ]
+  ],
+  "category": "DAILY LIFE"
+ },
+ {
+  "flag": "sre_visit",
+  "title": "Is SRE a prince and his three demon bodyguards?",
+  "author": "LordSterlingHimself",
+  "body": "Richard Sterling. SRE rescuer. Sent by their biggest sponsor. Skill AND looks. What's not to love?",
+  "floors": [
+   "CalmReview:Wait until both players go down on his rescue. Win and he's a prince. Lose and he's the sponsor's pretty hire.",
+   "Anonymous:Money talks. Heard he's close to a star art student too. Career and romance? Someone reads too many billionaire novels."
+  ],
+  "choices": [
+   [
+	"That art student is the Walden heir. Two young lords! Keep it between us.",
+    "Moderator:This thread has been removed for violating personal privacy."
+   ],
+   [
+	"Sharp tongue, though. At our three-team meetup he and that artist sent Luca running home to his hamster for comfort.",
+    "LUCA:Art students and science students should never share a room! What were those two up to?!"
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "flag": "arena_visit",
+  "title": "There's an old OPH inscription on the Abyss wall",
+  "author": "ArenaPilgrim",
+  "body": "In a corner of the champions' wall I found tiny lettering: OPH (Qualified). One player on the roster was WristbandStillOn.",
+  "floors": [
+   "FirstRosterFan:First-generation OPH. Naib was such a shy kid back then.",
+   "WaitingForOPH:This time we'll put our name in the middle!"
+  ],
+  "choices": [
+   [
+	"Center stage this time! A giant photo of Captain right in the middle!",
+    "NAIB:A team photo will do."
+   ],
+   [
+	"What was shy Naib like? Just as quiet?",
+    "LUCA:He used to blush so easily. Fans called him the stone-faced cutie!"
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "flag": "E1",
+  "title": "OPH ARE ABYSS CHAMPIONS!!!",
+  "author": "AbyssRingside",
+  "body": "Naib handed the trophy to the rookie to lift. The whole arena was chanting OPH. After all those years!",
+  "floors": [
+   "FirstRosterFan:I've waited years for this. All the old fans are crying.",
+   "RainbowLED:Lily's mascara ran everywhere. She's adorable. Somebody give her a hug!",
+   "ChipDealer:Snacks are on me tonight. Sending Captain an entire case!"
+  ],
+  "choices": [
+   [
+	"Thanks for sticking with us! We'll keep going. Let's make it five titles!",
+    "LUCA:That's the spirit! Kid, you've got a dazzling future ahead of you!"
+   ],
+   [
+	"I'm so excited! I could talk to our fans all night!",
+    "LILY:I couldn't wait. Already doing giveaways on stream! Something for every OPH fan!"
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "flag": "E2_abyss",
+  "title": "Second place is something to be proud of. See you next year.",
+  "author": "CalmReview",
+  "body": "Congratulations to SRE. OPH went from rebuilding a roster to the Abyss final in a year. That's quite a run.",
+  "floors": [
+   "WaitingForOPH:Naib said “next year” backstage. He's not that young anymore. How many next years does our captain have?",
+   "OldOPHFan:Next year, we go again.",
+   "DynastyFan:Pipe down, OPH fans. That team of strays will always finish second."
+  ],
+  "choices": [
+   [
+	"Floor four, stop dragging SRE's name into this. They earned the win. No need to put us down.",
+    "LUCA:Is that really you, {name}? You used to go straight for the throat.~QI:It's called growing up. Now close that IP lookup, Luca. I'm right behind you."
+   ],
+   [
+	"Believe in us. Next year we'll bring Captain a championship.",
+    "NAIB:I believe you. One step at a time."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "flag": "E2_ivl",
+  "title": "An Abyss without OPH this year",
+  "author": "WaitingForOPH",
+  "body": "Just short in summer. Just short in autumn. Watching the broadcast hurts. How many close calls before OPH finally stands in that golden confetti?",
+  "floors": [
+   "RainbowLED:Lily says next year they'll be on that screen.",
+   "OldOPHFan:Believe that, and you'll believe I'm the First Emperor of China.",
+   "Siren:All hail the emperor. That's OPH for you. Their captain's nothing special either."
+  ],
+  "choices": [
+   [
+	"Leave Captain out of it. I made the mistake. This one's on me.",
+    "NAIB:Don't blame yourself. You're the players I count on when it matters. OPH is all five of us.~NAIB:I've never regretted meeting you."
+   ],
+   [
+	"Captain could have gone anywhere with his skills. He chose OPH.",
+    "NAIB:Don't blame yourself. You're the players I count on when it matters. OPH is all five of us.~NAIB:I've never regretted meeting you."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "flag": "E3",
+  "title": "OPH player {name} receives lifetime ban",
+  "author": "LeagueWire",
+  "body": "League ruling: an investigation found that {name} participated in match-fixing. The player is permanently banned. OPH will attend the Abyss with four players.",
+  "floors": [
+   "OldOPHFan:Why…? You promised to see this through together.",
+   "CalmReview:So that's what those two regular-season mistakes were.",
+   "Anonymous:All I can think of is the felt doll Qi made."
+  ],
+  "choices": [
+   [
+	"I'm sorry. I'm so sorry, everyone.",
+    "Moderator:You have been muted by the forum administrator."
+   ],
+   [
+	"I'll do what I want. I'm the one in charge.",
+    "Moderator:You have been muted by the forum administrator."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "flag": "E4",
+  "title": "OPH release their rookie. It's all over the forum.",
+  "author": "LeagueWire",
+  "body": "League notice: OPH have released {name} over a violation involving confidential tactics or repeated boosting. The league has suspended the player.",
+  "floors": [
+   "SREFan:So that's why the autumn final went so smoothly for SRE…",
+   "WaitingForOPH:The rookie played so well, too.",
+   "LILY:We believed in you."
+  ],
+  "choices": [
+   [
+	"I'm sorry. I'm so sorry, everyone.",
+    "Moderator:You have been muted by the forum administrator."
+   ],
+   [
+	"I'll do what I want. I'm the one in charge.",
+    "Moderator:You have been muted by the forum administrator."
+   ]
+  ],
+  "category": "TEAM NEWS"
+ },
+ {
+  "flag": "E5",
+  "title": "OPH rookie to miss the Abyss through injury",
+  "author": "TransferDesk",
+  "body": "OPH statement: a hand injury prevents {name} from continuing intensive training. They will miss this year's Abyss. We wish them a full recovery.",
+  "floors": [
+   "SupportMain:I heard it hurt for ages and they kept taking painkillers. Rest up, {name}. We'll be here!",
+   "OldOPHFan:It's your body. Talk to Captain. Naib must be blaming himself.",
+   "WaitingForOPH:Take the time you need. We'll wait."
+  ],
+  "choices": [
+   [
+	"I worried everyone, delayed practice and caused Captain so much trouble. It's my fault…",
+    ""
+   ],
+   [
+	"Don't worry. The doctor says it's nothing serious. You'll see me again soon!",
+    ""
+   ]
+  ],
+  "category": "TEAM NEWS"
+ }
+]

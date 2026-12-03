@@ -1,0 +1,302 @@
+{
+ "start": {
+  "speaker": "Lily",
+  "background": "01",
+  "text": "My parents are in the front row... Nope. I'm not looking.",
+  "next": "start1"
+ },
+ "start1": {
+  "speaker": "player",
+  "background": "01",
+  "text": "(Steadying my cup.) It's okay, Lily. Easy, easy... my drink!",
+  "next": "start2"
+ },
+ "start2": {
+  "speaker": "Luca",
+  "background": "01",
+  "text": "I did the math. The first row is 7.3 meters from the stage. They can't see your hands shaking.",
+  "next": "start3"
+ },
+ "start3": {
+  "speaker": "Qi",
+  "background": "01",
+  "text": "(Glaring at him.) Luca.",
+  "next": "start4"
+ },
+ "start4": {
+  "speaker": "Luca",
+  "background": "01",
+  "text": "(Hands up.) I mean, of course you won't shake.",
+  "next": "start5"
+ },
+ "start5": {
+  "speaker": "Naib",
+  "background": "01",
+  "text": "Let's go. We're up.",
+  "next": "start6"
+ },
+ "start6": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "A familiar arena. Familiar opponents. Time for the pre-match remarks.",
+  "next": "start7"
+ },
+ "start7": {
+  "speaker": "Naib",
+  "background": "01",
+  "text": "We'll win.",
+  "next": "start8"
+ },
+ "start8": {
+  "speaker": "Host",
+  "background": "01",
+  "text": "The OPH captain is as cool as ever!",
+  "next": "start9"
+ },
+ "start9": {
+  "speaker": "Martha",
+  "background": "01",
+  "text": "We respect our opponents. We'll give it everything.",
+  "next": "start10"
+ },
+ "start10": {
+  "speaker": "Host",
+  "background": "01",
+  "text": "Two great teams, one incredible match ahead! Players, take the stage!",
+  "next": "seat_check"
+ },
+ "seat": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "You settle into your seat and check your equipment.",
+  "next": "seat1"
+ },
+ "seat1": {
+  "speaker": "Luca",
+  "background": "01",
+  "text": "I'm fired up already. Enough messing around!",
+  "next": "seat2"
+ },
+ "seat2": {
+  "speaker": "Lily",
+  "background": "01",
+  "text": "Testing! All good! (A deep breath.) Calling {name}, calling {name}!",
+  "next": "seat3"
+ },
+ "seat3": {
+  "speaker": "player",
+  "background": "01",
+  "text": "{name} here! Everyone, I'm ready. Let's do this!",
+  "next": "seat4"
+ },
+ "seat4": {
+  "speaker": "Qi",
+  "background": "01",
+  "text": "All ready? Relax. We can do this.",
+  "next": "leak_check"
+ },
+ "warning": {
+  "speaker": "Naib",
+  "background": "01",
+  "text": "(Looking across the stage.) SRE seem to know exactly how we’re going to play.",
+  "next": "trial"
+ },
+ "trial": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "The autumn title comes down to this deciding game.",
+  "next": "play",
+  "options": [
+   {
+    "text": "Play the deciding game.",
+    "next": "play",
+    "effects": {}
+   }
+  ]
+ },
+ "bench": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "You watch from the substitutes’ bench. You can hear the crowd, but the final is out of your hands.",
+  "next": "loss"
+ },
+ "win": {
+  "speaker": "narrator",
+  "background": "28",
+  "text": "AUTUMN CHAMPION",
+  "next": "family_check"
+ },
+ "hug": {
+  "speaker": "narrator",
+  "background": "28",
+  "text": "Lily runs straight offstage and into the arms of her parents and brother in the front row.",
+  "next": "hug1"
+ },
+ "hug1": {
+  "speaker": "Lily",
+  "background": "28",
+  "text": "Simon! Did you see? I did it! I made the right choice!",
+  "next": "hug2"
+ },
+ "hug2": {
+  "speaker": "Simon",
+  "background": "28",
+  "text": "(Catching his sister in a hug.) I saw. You were brilliant.",
+  "next": "hug3"
+ },
+ "hug3": {
+  "speaker": "narrator",
+  "background": "28",
+  "text": "You watch from the stage, smiling over the trophy.",
+  "next": "hug4"
+ },
+ "hug4": {
+  "speaker": "Luca",
+  "background": "28",
+  "text": "Do you think I could get my professor to watch me play?",
+  "next": "hug5"
+ },
+ "hug5": {
+  "speaker": "player",
+  "background": "28",
+  "text": "Do you want him to delay your graduation?",
+  "next": "hug6"
+ },
+ "hug6": {
+  "speaker": "Luca",
+  "background": "28",
+  "text": "Hey! Professor Lorenz is very understanding.",
+  "next": "party"
+ },
+ "wave": {
+  "speaker": "narrator",
+  "background": "28",
+  "text": "Lily waves hard at the front row. Her parents don't turn away. There's pride on their faces, though they won't quite admit it.",
+  "next": "wave1"
+ },
+ "wave1": {
+  "speaker": "Lily",
+  "background": "28",
+  "text": "Do you think they understand now?",
+  "next": "wave2"
+ },
+ "wave2": {
+  "speaker": "Naib",
+  "background": "28",
+  "text": "They will.",
+  "next": "wave3"
+ },
+ "wave3": {
+  "speaker": "player",
+  "background": "28",
+  "text": "He means they love you, Lily. Even if they don't get it yet, that won't change.",
+  "next": "party"
+ },
+ "party": {
+  "speaker": "Luca",
+  "background": "28",
+  "text": "(Holding the trophy up in the distance.) Come on! Tang Si booked a table for all of us!",
+  "next": "party1"
+ },
+ "party1": {
+  "speaker": "Qi",
+  "background": "28",
+  "text": "(On the phone.) We're on our way. (To the team.) Let's go celebrate properly.",
+  "next": "party2"
+ },
+ "party2": {
+  "speaker": "narrator",
+  "background": "28",
+  "text": "Gold rains down on the friends beside you. After all the hardship and temptation, you're still together. The Abyss Global Finals don't seem so frightening now.",
+  "next": "party3"
+ },
+ "party3": {
+  "speaker": "player",
+  "background": "28",
+  "text": "Coming!",
+  "next": "qualify"
+ },
+ "loss": {
+  "speaker": "narrator",
+  "background": "backroom",
+  "text": "OPH finish second. Practice in the Training Room or buy supplies at the shop to prepare for the next match.",
+  "next": "loss1"
+ },
+ "loss1": {
+  "speaker": "Lily",
+  "background": "backroom",
+  "text": "(Wiping her eyes.) Mum and Dad said I looked amazing out there. Funny being praised after a loss.",
+  "next": "qualify",
+  "options": [
+   {
+    "text": "You always look amazing.",
+    "next": "qualify",
+    "effects": {
+     "affinity": {
+      "Lily": 5
+     }
+    }
+   },
+   {
+    "text": "Next time we’ll win for them.",
+    "next": "qualify",
+    "effects": {
+     "affinity": {
+      "Qi": 5,
+      "Naib": 5,
+      "Luca": 5,
+      "Lily": 5
+     }
+    }
+   }
+  ]
+ },
+ "qualified": {
+  "speaker": "narrator",
+  "background": "meeting",
+  "text": "OPH qualify for Call of the Abyss.",
+  "next": "done"
+ },
+ "e2": {
+  "speaker": "narrator",
+  "background": "image7.jpeg",
+  "text": "Ending E2 · The IVL Run Ends. Without a summer or autumn title, OPH miss qualification for Call of the Abyss.",
+  "next": "ivl_tv"
+ },
+ "e5": {
+  "speaker": "Naib",
+  "background": "34",
+  "text": "(Peels an apple beside your bed.) The doctor says your hand can't take intensive training anymore.",
+  "next": "hospital"
+ },
+ "ivl_tv": {
+  "background": "image7.jpeg",
+  "speaker": "Lily",
+  "text": "(Hugs a cushion as the final plays on TV.) Next year... we'll be on that screen, right?",
+  "next": "ivl_naib"
+ },
+ "ivl_naib": {
+  "background": "image7.jpeg",
+  "speaker": "Naib",
+  "text": "We will.",
+  "next": "ivl_player"
+ },
+ "ivl_player": {
+  "background": "image7.jpeg",
+  "speaker": "player",
+  "text": "I'll keep working at it!",
+  "next": "done"
+ },
+ "hospital": {
+  "speaker": "Naib",
+  "text": "Keep pushing and even lifting things could become difficult. ...I'm sorry I didn't notice sooner.",
+  "background": "34",
+  "next": "hospital2"
+ },
+ "hospital2": {
+  "speaker": "narrator",
+  "background": "34",
+  "text": "The commentators call OPH's name on TV, but you are no longer among the players. Some injuries stay with you. Ending E5 · Scars.",
+  "next": "done"
+ }
+}

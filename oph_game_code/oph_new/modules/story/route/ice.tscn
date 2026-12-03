@@ -1,0 +1,81 @@
+[gd_scene format=3]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/route/ice.svg" id="glass"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/bezel.svg" id="bezel"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/halo.svg" id="halo"]
+[ext_resource type="Script" path="res://oph_new/modules/story/layers/card.gd" id="code"]
+[sub_resource type="SystemFont" id="font"]
+font_names = PackedStringArray("Bahnschrift","Arial")
+font_weight = 650
+font_italic = true
+[sub_resource type="StyleBoxEmpty" id="empty"]
+[node name="ChapterCard" type="Button"]
+flat = true
+mouse_default_cursor_shape = 2
+script = ExtResource("code")
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/focus = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+
+[node name="Glass" type="TextureRect" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+texture = ExtResource("glass")
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Bezel" type="TextureRect" parent="."]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+texture = ExtResource("bezel")
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Halo" type="TextureRect" parent="."]
+anchor_left = -0.01
+anchor_top = -0.025
+anchor_right = 1.01
+anchor_bottom = 1.0250000000000001
+texture = ExtResource("halo")
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Icon" type="TextureRect" parent="."]
+self_modulate = Color(0.06,0.31,0.48,1)
+anchor_left = 0.055
+anchor_top = 0.28
+anchor_right = 0.215
+anchor_bottom = 0.68
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Metadata" type="Label" parent="."]
+anchor_left = 0.25
+anchor_top = 0.1
+anchor_right = 0.98
+anchor_bottom = 0.42000000000000004
+text = "STAGE 1-1"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_colors/font_color = Color(0.02,0.13,0.23,1)
+theme_override_font_sizes/font_size = 12
+vertical_alignment = 1
+clip_text = true
+
+[node name="Caption" type="Label" parent="."]
+anchor_left = 0.25
+anchor_top = 0.4
+anchor_right = 0.98
+anchor_bottom = 0.88
+text = "Arrival"
+mouse_filter = 2
+theme_override_fonts/font = SubResource("font")
+theme_override_colors/font_color = Color(0.02,0.13,0.23,1)
+theme_override_font_sizes/font_size = 18
+vertical_alignment = 1
+clip_text = true

@@ -1,0 +1,302 @@
+{
+ "start": {
+  "speaker": "narrator",
+  "background": "16",
+  "text": "Autumn prep is brutal. Between his own drills, Naib arranges scrims with every team he can reach. Tonight, the food arrives just as you finish against Wolves.",
+  "next": "start1"
+ },
+ "start1": {
+  "speaker": "player",
+  "background": "16",
+  "text": "(Everyone has slumped over their desks.) I'll get it!",
+  "next": "start2"
+ },
+ "start2": {
+  "speaker": "narrator",
+  "background": "16",
+  "text": "Downstairs, there's no delivery rider. A stranger waits in the shadows.",
+  "next": "bribe"
+ },
+ "bribe": {
+  "speaker": "Stranger",
+  "background": "16",
+  "text": "{name}, right? Never mind who I am. Two little “mistakes” in game two next week. That's all I want.",
+  "next": "bribe1"
+ },
+ "bribe1": {
+  "speaker": "Stranger",
+  "background": "16",
+  "text": "(He holds out an envelope.) A little goodwill. Enough to buy all the top-end gear you want. Keep quiet and no one will know.",
+  "next": "tell",
+  "options": [
+   {
+    "text": "Refuse and tell the team.",
+    "next": "tell",
+    "effects": {
+     "flags": {
+      "clean_refusal": true
+     },
+     "affinity": {
+      "Naib": 5,
+      "Luca": 5,
+      "Qi": 5
+     },
+     "stats": {
+      "operation": 2,
+      "awareness": 2,
+      "reaction": 2,
+      "teamwork": 2,
+      "mentality": 2,
+      "health": 2
+     }
+    }
+   },
+   {
+    "text": "Refuse and keep quiet.",
+    "next": "silent",
+    "effects": {}
+   },
+   {
+    "text": "Take the envelope.",
+    "next": "accept",
+    "effects": {
+     "salary": 500,
+     "flags": {
+      "fixed_match": true,
+      "fix_fee": 500
+     },
+     "affinity": {
+      "Naib": -5
+     }
+    }
+   }
+  ]
+ },
+ "tell": {
+  "speaker": "player",
+  "background": "16",
+  "text": "Are you serious? You want me to throw? (I raise my phone.) Hey, everyone, look! Someone thinks I'm worth bribing.",
+  "next": "tell1"
+ },
+ "tell1": {
+  "speaker": "narrator",
+  "background": "16",
+  "text": "The man hurries away, swearing under his breath.",
+  "next": "tell2"
+ },
+ "tell2": {
+  "speaker": "player",
+  "background": "16",
+  "text": "(I call after him on my way upstairs.) Leaving already? Don't you want some signed OPH photos?",
+  "next": "tell3"
+ },
+ "tell3": {
+  "speaker": "Qi",
+  "background": "16",
+  "text": "What happened?",
+  "next": "tell4"
+ },
+ "tell4": {
+  "speaker": "player",
+  "background": "16",
+  "text": "Some creep tried to buy the match. Me! Has he never heard what a huge OPH fan I am?",
+  "next": "tell5"
+ },
+ "tell5": {
+  "speaker": "Luca",
+  "background": "16",
+  "text": "(Deadpan.) You should've pretended to agree and split the money with us.",
+  "next": "tell6"
+ },
+ "tell6": {
+  "speaker": "Naib",
+  "background": "16",
+  "text": "...I'll report it to the league. Leave it to me. Just train.",
+  "next": "arena"
+ },
+ "silent": {
+  "speaker": "player",
+  "background": "16",
+  "text": "I won't do it. I won't tell anyone about tonight, either. Leave me alone.",
+  "next": "silent1"
+ },
+ "silent1": {
+  "speaker": "Stranger",
+  "background": "16",
+  "text": "(He sneers.) You'll say yes. Bet you won't turn me down again.",
+  "next": "silent2"
+ },
+ "silent2": {
+  "speaker": "narrator",
+  "background": "16",
+  "text": "You head upstairs, distracted.",
+  "next": "silent3"
+ },
+ "silent3": {
+  "speaker": "Qi",
+  "background": "16",
+  "text": "{name}, what's wrong? You look pale.",
+  "next": "silent4"
+ },
+ "silent4": {
+  "speaker": "Luca",
+  "background": "16",
+  "text": "(Perfectly straight-faced.) Was the food poisoned?",
+  "next": "silent5"
+ },
+ "silent5": {
+  "speaker": "player",
+  "background": "16",
+  "text": "Nothing. I'm going to bed. Night, everyone.",
+  "next": "silent6"
+ },
+ "silent6": {
+  "speaker": "narrator",
+  "background": "16",
+  "text": "Sleep won't come. An anonymous text lights your phone. “Same time tomorrow. I'll make an offer you can't refuse.”",
+  "next": "again"
+ },
+ "again": {
+  "speaker": "Stranger",
+  "background": "16",
+  "text": "Made up your mind? Double the money this time.",
+  "next": "tell",
+  "options": [
+   {
+    "text": "Refuse and tell the team.",
+    "next": "tell",
+    "effects": {
+     "flags": {
+      "clean_refusal": true
+     },
+     "affinity": {
+      "Naib": 5,
+      "Luca": 5,
+      "Qi": 5
+     },
+     "stats": {
+      "operation": 2,
+      "awareness": 2,
+      "reaction": 2,
+      "teamwork": 2,
+      "mentality": 2,
+      "health": 2
+     }
+    }
+   },
+   {
+    "text": "Take the doubled offer.",
+    "next": "accept",
+    "effects": {
+     "salary": 1000,
+     "flags": {
+      "fixed_match": true,
+      "fix_fee": 1000
+     }
+    }
+   }
+  ]
+ },
+ "accept": {
+  "speaker": "player",
+  "background": "16",
+  "text": "(I hesitate, then nod.) I'll make the mistakes. I won't promise OPH will lose.",
+  "next": "accept1"
+ },
+ "accept1": {
+  "speaker": "Stranger",
+  "background": "16",
+  "text": "Just do your part.",
+  "next": "accept2"
+ },
+ "accept2": {
+  "speaker": "narrator",
+  "background": "16",
+  "text": "Back at base, you say you feel sick and go to bed. Naib watches you leave. His sigh is too quiet for you to hear.",
+  "next": "arena"
+ },
+ "arena": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "The autumn regular season begins. Another hard-fought match comes down to the deciding game.",
+  "next": "trial"
+ },
+ "trial": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "The deciding round is about to begin.",
+  "next": "play",
+  "options": [
+   {
+    "text": "Play the match.",
+    "next": "play",
+    "effects": {}
+   },
+   {
+    "text": "Skip the match.",
+    "next": "praise",
+    "effects": {}
+   }
+  ]
+ },
+ "rigged": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "One carefully timed “mistake” gets you caught. OPH lose the group match.",
+  "next": "rigged1"
+ },
+ "rigged1": {
+  "speaker": "Luca",
+  "background": "01",
+  "text": "(Frowning at the replay.) Those two mistakes... That's not like you. They look deliberate. I...",
+  "next": "rigged2"
+ },
+ "rigged2": {
+  "speaker": "player",
+  "background": "01",
+  "text": "They weren't! I just... I...",
+  "next": "rigged3"
+ },
+ "rigged3": {
+  "speaker": "Naib",
+  "background": "01",
+  "text": "(He stops Luca.) It happens. Probably nerves. Watch it next time.",
+  "next": "rigged4"
+ },
+ "rigged4": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "You miss the exhaustion and disappointment in his eyes. Back at base, he barely speaks to you.",
+  "next": "loss_tip"
+ },
+ "loss_tip": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "Practice in the Training Room or buy supplies at the shop to improve before your next match.",
+  "next": "done"
+ },
+ "fair_loss": {
+  "speaker": "narrator",
+  "background": "01",
+  "text": "OPH lose the match. You can build your skills in the Training Room or buy supplies at the shop.",
+  "next": "praise"
+ },
+ "praise": {
+  "speaker": "Naib",
+  "background": "01",
+  "text": "Well played. Keep going.",
+  "next": "praise1"
+ },
+ "praise1": {
+  "speaker": "Lily",
+  "background": "01",
+  "text": "So tonight is still...",
+  "next": "praise2"
+ },
+ "praise2": {
+  "speaker": "Luca & {name}",
+  "background": "01",
+  "text": "Hot pot night!",
+  "next": "done"
+ }
+}

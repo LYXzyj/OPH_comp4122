@@ -1,0 +1,223 @@
+{
+  "nodes": {
+    "start": {
+      "speaker": "Rival Trainee",
+      "next": "laugh",
+      "text": "Hey, aren't you the rookie from OPH? Team Homeless? You're really entering Summer League? With whose money?",
+      "background": "gate"
+    },
+    "laugh": {
+      "speaker": "narrator",
+      "next": "call",
+      "text": "Laughter breaks out along the corridor. You clench your fists. Before you can answer, a familiar voice cuts through the noise.",
+      "background": "gate"
+    },
+    "call": {
+      "speaker": "Naib",
+      "next": "respect",
+      "text": "{name}. Come on. We need to get backstage.",
+      "background": "gate"
+    },
+    "respect": {
+      "speaker": "narrator",
+      "next": "guide",
+      "text": "OPH may be on its last legs, but Naib has played every IVL season since the league began. One cool look from its star captain and the rookies drift off, muttering.",
+      "background": "gate"
+    },
+    "Naib": {
+      "speaker": "Naib",
+      "next": "choice",
+      "text": "Nervous? ...That's normal. Once you're up there, play the way you do in practice. Forget what they said. You're up.",
+      "background": "gate"
+    },
+    "Qi": {
+      "speaker": "Qi",
+      "next": "choice",
+      "text": "Take a deep breath. I'll be watching from the stands. I've seen how hard you've worked. Go on.",
+      "background": "gate"
+    },
+    "Luca": {
+      "speaker": "Luca",
+      "next": "choice",
+      "text": "According to my data, your reaction speed improved twelve percent this week! So both the science and my entirely biased personal opinion say you've got a great shot.",
+      "background": "gate"
+    },
+    "Lily": {
+      "speaker": "Lily",
+      "next": "choice",
+      "text": "Assessment day already! I can't wait to see what you've been working on. Little secret: Captain says we're taking you out for welcome hot pot tonight, however you play!",
+      "background": "gate"
+    },
+    "choice": {
+      "speaker": "player",
+      "next": "",
+      "text": "It's almost time to go on.",
+      "background": "gate",
+      "options": [
+        {
+          "text": "Leave it to me.",
+          "next": "host",
+          "effects": {
+            "stats": {
+              "mentality": 5,
+              "teamwork": 3
+            }
+          }
+        },
+        {
+          "text": "Can I really do this?",
+          "next": "shoulder",
+          "effects": {
+            "affinity": {
+              "contact": 5
+            }
+          }
+        }
+      ]
+    },
+    "shoulder": {
+      "speaker": "contact",
+      "next": "host",
+      "text": "(A hand rests on your shoulder.) Of course you can.",
+      "background": "gate"
+    },
+    "host": {
+      "speaker": "Host",
+      "next": "sre",
+      "text": "Welcome to the IVL Rookie Showcase! Each team has sent its brightest young trainees. Who will take first place today?",
+      "background": "backstage"
+    },
+    "sre": {
+      "speaker": "narrator",
+      "next": "begin",
+      "text": "The SRE rookie's jacket is covered in sponsor logos. Last year's Abyss champions look every bit as polished in person. You know better than to take them lightly.",
+      "background": "backstage"
+    },
+    "begin": {
+      "speaker": "Host",
+      "next": "trial",
+      "text": "Players, ready? Let the match begin!",
+      "background": "backstage"
+    },
+    "trial": {
+      "speaker": "system",
+      "next": "",
+      "text": "Trainee Assessment",
+      "background": "backstage",
+      "options": [
+        {
+          "text": "Start assessment",
+          "next": "play",
+          "effects": {}
+        }
+      ]
+    },
+    "failed": {
+      "speaker": "contact",
+      "next": "retry",
+      "text": "It's okay. That was a tough opponent. You can apply again. Come back to practice. I'll go with you.",
+      "background": "backstage"
+    },
+    "win": {
+      "speaker": "narrator",
+      "next": "dance",
+      "text": "You beat SRE. First place among all those rookies. So much for scraping the captain's passing grade!",
+      "background": "map"
+    },
+    "dance": {
+      "speaker": "Luca",
+      "next": "move",
+      "text": "Yes! I knew you could do it! (He almost dances out of his chair.)",
+      "background": "map"
+    },
+    "move": {
+      "speaker": "Qi",
+      "next": "welcome",
+      "text": "Nice work. That last play was beautiful. I knew you had it in you.",
+      "background": "map"
+    },
+    "welcome": {
+      "speaker": "Naib",
+      "next": "dinner",
+      "text": "Welcome to OPH, {name}. Officially. Next time we step out there, it'll be for the league. Let's give it everything.",
+      "background": "map"
+    },
+    "dinner": {
+      "speaker": "Lily",
+      "next": "sauce",
+      "text": "Yes! Come on, Captain promised hot pot tonight!",
+      "background": "map"
+    },
+    "sauce": {
+      "speaker": "Luca",
+      "next": "more",
+      "text": "Lily! That's my chili sauce. Again!",
+      "background": "doorway"
+    },
+    "more": {
+      "speaker": "Naib",
+      "next": "offer",
+      "text": "(Rubbing his forehead.) There's more right here...",
+      "background": "doorway"
+    },
+    "offer": {
+      "speaker": "Lily",
+      "next": "",
+      "text": "Don't be stingy, Luca. Here, {name}. Luca's secret recipe. Want some?",
+      "background": "doorway",
+      "options": [
+        {
+          "text": "Take the sauce. Thanks, Lily!",
+          "next": "coach_intro",
+          "effects": {
+            "stats": {
+              "health": 1
+            },
+            "item": "red_pepper_sauce"
+          }
+        },
+        {
+          "text": "No chili sauce for me, thanks.",
+          "next": "coach_intro",
+          "effects": {}
+        }
+      ]
+    },
+    "coach_intro": {
+      "speaker": "narrator",
+      "next": "coach",
+      "text": "After dinner, Coach hears you took first place. His eyes fill with tears.",
+      "background": "doorway"
+    },
+    "coach": {
+      "speaker": "Coach",
+      "next": "aside",
+      "text": "It's a miracle! From today on I'm your biggest fan. Anyone talks trash about you, they'll have me to answer to!",
+      "background": "doorway"
+    },
+    "aside": {
+      "speaker": "Luca",
+      "next": "schedule",
+      "text": "(Leaning close.) That's Coach. Heart of gold. Gets a little... carried away.",
+      "background": "doorway"
+    },
+    "schedule": {
+      "speaker": "Naib",
+      "next": "hell",
+      "text": "(Finishing his second bowl of rice.) Summer prep starts soon. Take a few days off. Stream if you like. Go out. I'll get you the schedule.",
+      "background": "doorway"
+    },
+    "hell": {
+      "speaker": "Lily",
+      "next": "final",
+      "text": "Oh no. Here comes nightmare mode again!",
+      "background": "doorway"
+    },
+    "final": {
+      "speaker": "system",
+      "next": "done",
+      "text": "Youth Academy complete. Chapter 02 \u00b7 IVL Summer unlocked.",
+      "background": "doorway"
+    }
+  }
+}

@@ -1,0 +1,250 @@
+[gd_scene format=3 uid="uid://udhu7jdq1xub"]
+
+[ext_resource type="Texture2D" uid="uid://hail4hkdge1w" path="res://oph_new/tutorial_assets/choice.png" id="choice"]
+[ext_resource type="Script" uid="uid://sumrdyh8xlh2" path="res://oph_new/modules/story/dialogue.gd" id="code"]
+[ext_resource type="Texture2D" uid="uid://dee2q3d82jewa" path="res://oph_new/tutorial_assets/dialogue.png" id="dialogue"]
+[ext_resource type="Texture2D" uid="uid://cgqq1wrsabdew" path="res://oph_new/modules/story/arrival/art/entrance.png" id="gate"]
+[ext_resource type="Shader" uid="uid://dlq57ngj0jywb" path="res://oph_new/modules/story/arrival/map.gdshader" id="light"]
+[ext_resource type="Texture2D" uid="uid://d0kpvqcqjs17r" path="res://oph_new/modules/assets/base_ref.png" id="map"]
+[ext_resource type="Texture2D" uid="uid://v6ssgwp1r66q" path="res://oph_new/tutorial_assets/nameplate.png" id="nameplate"]
+
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/glass.svg" id="toolbar_glass"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/book.svg" id="toolbar_book"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/layers/bezel.svg" id="toolbar_bezel"]
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/arrival/backstage.png" id="backstage"]
+
+[ext_resource type="Texture2D" path="res://oph_new/modules/story/arrival/doorway.png" id="doorway"]
+
+[sub_resource type="ShaderMaterial" id="light"]
+shader = ExtResource("light")
+
+[sub_resource type="AtlasTexture" id="dialogue_trim"]
+atlas = ExtResource("dialogue")
+region = Rect2(22, 181, 2143, 327)
+
+[sub_resource type="AtlasTexture" id="nameplate_trim"]
+atlas = ExtResource("nameplate")
+region = Rect2(27, 54, 678, 132)
+
+[sub_resource type="StyleBoxEmpty" id="empty"]
+
+[sub_resource type="AtlasTexture" id="choice_trim"]
+atlas = ExtResource("choice")
+region = Rect2(71, 199, 2021, 300)
+
+[sub_resource type="StyleBoxTexture" id="nav"]
+texture = ExtResource("toolbar_glass")
+[sub_resource type="StyleBoxTexture" id="nav_hover"]
+texture = ExtResource("toolbar_bezel")
+
+[node name="Arrival" type="Control" unique_id=2036730870]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("code")
+
+[node name="Entrance" type="TextureRect" parent="." unique_id=439930890]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("gate")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BaseMap" type="TextureRect" parent="." unique_id=717185426]
+visible = false
+material = SubResource("light")
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("map")
+expand_mode = 1
+
+[node name="Backstage" type="TextureRect" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("backstage")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Doorway" type="TextureRect" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("doorway")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Portrait" type="TextureRect" parent="." unique_id=1456354754]
+layout_mode = 0
+anchor_left = -0.06
+anchor_top = 0.045
+anchor_right = 0.58
+anchor_bottom = 1.48
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Exit" type="Button" parent="." unique_id=400495300]
+theme_override_styles/normal = SubResource("nav")
+theme_override_styles/hover = SubResource("nav_hover")
+theme_override_styles/pressed = SubResource("nav")
+layout_mode = 0
+anchor_left = 0.015
+anchor_top = 0.025
+anchor_right = 0.119
+anchor_bottom = 0.089
+text = "❮   EXIT"
+
+[node name="DialogueGlass" type="TextureRect" parent="." unique_id=2092041215]
+layout_mode = 0
+anchor_left = 0.019
+anchor_top = 0.735
+anchor_right = 0.98
+anchor_bottom = 0.973
+mouse_filter = 2
+texture = SubResource("dialogue_trim")
+expand_mode = 1
+
+[node name="Nameplate" type="TextureRect" parent="." unique_id=721300023]
+layout_mode = 0
+anchor_left = 0.065
+anchor_top = 0.69
+anchor_right = 0.31
+anchor_bottom = 0.755
+mouse_filter = 2
+texture = SubResource("nameplate_trim")
+expand_mode = 1
+
+[node name="Speaker" type="Label" parent="." unique_id=142634096]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.101
+anchor_top = 0.702
+anchor_right = 0.29
+anchor_bottom = 0.775
+offset_left = -11.352005
+offset_top = -7.8960266
+offset_right = -11.35202
+offset_bottom = -7.8960266
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Line" type="Label" parent="." unique_id=2028420965]
+layout_mode = 0
+anchor_left = 0.086
+anchor_top = 0.786
+anchor_right = 0.92
+anchor_bottom = 0.927
+theme_override_colors/font_color = Color(0.035, 0.09, 0.3, 1)
+theme_override_font_sizes/font_size = 22
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Advance" type="Button" parent="." unique_id=1852357454]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.02
+anchor_top = 0.74
+anchor_right = 0.98
+anchor_bottom = 0.974
+offset_left = 38.96
+offset_top = 11.47998
+offset_right = 38.95996
+offset_bottom = 11.47998
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+
+[node name="ChoiceFrame0" type="TextureRect" parent="." unique_id=1157552684]
+layout_mode = 0
+anchor_left = 0.46
+anchor_top = 0.354
+anchor_right = 0.967
+anchor_bottom = 0.46
+mouse_filter = 2
+texture = SubResource("choice_trim")
+expand_mode = 1
+
+[node name="Choice0" type="Button" parent="." unique_id=539335394]
+layout_mode = 0
+anchor_left = 0.46
+anchor_top = 0.354
+anchor_right = 0.967
+anchor_bottom = 0.46
+theme_override_colors/font_color = Color(0.03, 0.1, 0.28, 1)
+theme_override_colors/font_hover_color = Color(0.02, 0.32, 0.54, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+autowrap_mode = 3
+
+[node name="ChoiceFrame1" type="TextureRect" parent="." unique_id=1984402122]
+layout_mode = 0
+anchor_left = 0.46
+anchor_top = 0.47
+anchor_right = 0.967
+anchor_bottom = 0.576
+mouse_filter = 2
+texture = SubResource("choice_trim")
+expand_mode = 1
+
+[node name="Choice1" type="Button" parent="." unique_id=719256187]
+layout_mode = 0
+anchor_left = 0.46
+anchor_top = 0.47
+anchor_right = 0.967
+anchor_bottom = 0.576
+theme_override_colors/font_color = Color(0.03, 0.1, 0.28, 1)
+theme_override_colors/font_hover_color = Color(0.02, 0.32, 0.54, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+autowrap_mode = 3
+
+[node name="ChoiceFrame2" type="TextureRect" parent="." unique_id=1542925798]
+layout_mode = 0
+anchor_left = 0.46
+anchor_top = 0.586
+anchor_right = 0.967
+anchor_bottom = 0.692
+mouse_filter = 2
+texture = SubResource("choice_trim")
+expand_mode = 1
+
+[node name="Choice2" type="Button" parent="." unique_id=1487575944]
+layout_mode = 0
+anchor_left = 0.46
+anchor_top = 0.586
+anchor_right = 0.967
+anchor_bottom = 0.692
+theme_override_colors/font_color = Color(0.03, 0.1, 0.28, 1)
+theme_override_colors/font_hover_color = Color(0.02, 0.32, 0.54, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+autowrap_mode = 3
+
+[node name="Review" type="Button" parent="."]
+anchor_left = 0.846
+anchor_top = 0.025
+anchor_right = 0.984
+anchor_bottom = 0.096
+text = "Review"
+icon = ExtResource("toolbar_book")
+theme_override_constants/icon_max_width = 23
+theme_override_styles/normal = SubResource("nav")
+theme_override_styles/hover = SubResource("nav_hover")
+theme_override_styles/pressed = SubResource("nav")

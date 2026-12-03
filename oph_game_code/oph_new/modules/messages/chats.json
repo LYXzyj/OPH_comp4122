@@ -1,0 +1,1302 @@
+{
+ "welcome_naib": {
+  "thread": "Naib",
+  "time": "15:00",
+  "lines": [
+   [
+    "Naib",
+    "@join Team"
+   ],
+   [
+    "Naib",
+    "It's our team chat."
+   ],
+   [
+    "?",
+    "Hi, Captain! I'm so glad to join OPH!",
+    "Understood! I'll get it done, Captain!"
+   ],
+   [
+    "1Naib",
+    "Good. Give it your best."
+   ],
+   [
+    "2Naib",
+    "It's not an assignment. Join if you want to."
+   ],
+   [
+    "Naib",
+    "It just makes it easier to keep in touch."
+   ]
+  ]
+ },
+ "welcome_luca": {
+  "thread": "Luca",
+  "time": "15:00",
+  "lines": [
+   [
+    "Luca",
+    "Hey, welcome to OPH! We're teammates now!"
+   ],
+   [
+    "Luca",
+    "Stick with me. I'll look out for you!"
+   ],
+   [
+    "Luca",
+    "Let me add you to our team chat."
+   ],
+   [
+    "Luca",
+    "@join Team"
+   ],
+   [
+    "?",
+    "You're so enthusiastic I can barely get a word in!",
+    "Okay, Luca! I'll follow your lead!"
+   ],
+   [
+    "Luca",
+    "I heard you topped this year's academy class. I bet we can learn a lot from each other."
+   ],
+   [
+    "Luca",
+    "Anyway, dinner's ready. Come eat!"
+   ]
+  ]
+ },
+ "welcome_lily": {
+  "thread": "Lily",
+  "time": "15:00",
+  "lines": [
+   [
+    "Lily",
+    "Hey, our new teammate is here! I'm Lily. We'll be fighting side by side!"
+   ],
+   [
+    "Lily",
+    "I hear you're amazing. I can't wait to train with you!"
+   ],
+   [
+    "Lily",
+    "Come on, I'll get you into the group!"
+   ],
+   [
+    "Lily",
+    "@join Team"
+   ],
+   [
+    "?",
+    "Hi, Lily! I can't wait to play alongside you!",
+    "Wow, your energy is catching!"
+   ],
+   [
+    "1Lily",
+    "Right?! I knew we'd get along!"
+   ],
+   [
+    "2Lily",
+    "Hehe, I just can't sit still!"
+   ],
+   [
+    "Lily",
+    "Everyone's lovely. Ask us anything!"
+   ]
+  ]
+ },
+ "welcome_qi": {
+  "thread": "Qi",
+  "time": "15:00",
+  "lines": [
+   [
+    "Qi",
+    "Welcome to OPH. We're teammates from today on."
+   ],
+   [
+    "Qi",
+    "If practice wears you out, come find me. I cook, so tell me what you like and what you can't eat."
+   ],
+   [
+    "Qi",
+    "I'll invite you to the team chat so we can stay in touch."
+   ],
+   [
+    "Qi",
+    "@join Team"
+   ],
+   [
+    "?",
+    "Hi, Qi! I'm looking forward to learning from you.",
+    "A teammate who cooks? I'm so lucky!"
+   ],
+   [
+    "1Qi",
+    "We'll look after each other. Take your time."
+   ],
+   [
+    "2Qi",
+    "It's a deal. Come try some after training."
+   ],
+   [
+    "Qi",
+    "Settle in, and let me know if you need anything."
+   ]
+  ]
+ },
+ "team_intro": {
+  "thread": "Team",
+  "time": "15:05",
+  "lines": [
+   [
+    "System",
+    "You joined OPH Fighting."
+   ],
+   [
+    "Naib",
+    "Welcome."
+   ],
+   [
+    "Qi",
+    "OPH is your second home now. If something's difficult or confusing, tell us. We'll help."
+   ],
+   [
+    "Luca",
+    "Yes! Fear not, rookie. King Luca's got your back!"
+   ],
+   [
+    "Lily",
+    "Yay! A new friend! ( •̀ ω •́ )y"
+   ],
+   [
+    "?",
+    "Thanks! I'll work hard and pull my weight!",
+    "Everyone's so welcoming! I actually made my dream team!"
+   ],
+   [
+    "Naib",
+    "Good luck. The joint rookie tournament is in a week. Every team sends its rookies."
+   ],
+   [
+    "Naib",
+    "Do your best. Don't put too much pressure on yourself."
+   ],
+   [
+    "Luca",
+    "@Naib Somehow that made it sound MORE stressful, Captain."
+   ],
+   [
+    "Luca",
+    "Try saying it a little more gently?"
+   ],
+   [
+    "Naib",
+    "…"
+   ],
+   [
+    "Coach",
+    "Here's our team schedule. Take a look."
+   ],
+   [
+    "Coach",
+    "@schedule"
+   ],
+   [
+    "Coach",
+    "One more time, everyone: welcome to OPH!"
+   ]
+  ]
+ },
+ "practice": {
+  "thread": "Team",
+  "time": "18:00",
+  "lines": [
+   [
+    "Lily",
+    "I'm sorry about today. I lost my composure and it affected everyone."
+   ],
+   [
+    "Naib",
+    "It's okay. Watch for it next time."
+   ],
+   [
+    "Luca",
+    "I got greedy for cipher progress and missed the rescue. That's on me too."
+   ],
+   [
+    "Qi",
+    "Why is everyone apologizing? Captain covered it in review. Practice is where mistakes are supposed to show up."
+   ],
+   [
+    "?",
+    "Nobody needs to blame themselves. You were all busy looking after the rookie!",
+    "Qi's right. Every mistake we find in training brings us closer to the trophy!"
+   ],
+   [
+    "Lily",
+    "Yeah! I'll work on it!"
+   ],
+   [
+    "Luca",
+    "Qi! When's dinner? I'm starving!!!"
+   ],
+   [
+    "Qi",
+    "You're sitting right across from me. Why are you asking in the group chat…?"
+   ]
+  ]
+ },
+ "night": {
+  "thread": "Partner",
+  "time": "03:00",
+  "lines": [
+   [
+    "Partner",
+    "Still awake?"
+   ],
+   [
+    "?",
+    "Yeah.",
+    "Asleep. Definitely asleep any second now."
+   ],
+   [
+    "Partner",
+    "Nervous about the rookie tournament?"
+   ],
+   [
+    "?",
+    "A little. I've never played anywhere this official.",
+    "I'd be lying if I said no. I don't have your nerves of steel!"
+   ],
+   [
+    "Partner",
+    "Everybody gets nervous. Get some rest, whether you're at the base or away."
+   ],
+   [
+    "Partner",
+    "Win, and come home for dinner. Lose, and come home for dinner."
+   ]
+  ]
+ },
+ "rookie": {
+  "thread": "Team",
+  "time": "12:00",
+  "lines": [
+   [
+    "Luca",
+    "Why am I more nervous than when I play?"
+   ],
+   [
+    "Lily",
+    "Me too…"
+   ],
+   [
+    "Qi",
+    "Should the two of you play for {id}, then?"
+   ],
+   [
+    "Luca",
+    "No thanks."
+   ],
+   [
+    "Lily",
+    "No thanks."
+   ],
+   [
+    "?",
+    "I finally stopped worrying. Why are YOU nervous now?",
+    "You promised to cheer for me. No backing out!"
+   ],
+   [
+    "1Lily",
+    "I worry about you! Though I guess there's really nothing to worry about."
+   ],
+   [
+    "2Naib",
+    "We won't. See you backstage."
+   ]
+  ]
+ },
+ "rookie_win": {
+  "thread": "Team",
+  "time": "14:00",
+  "lines": [
+   [
+    "Luca",
+    "There! {id} is back!"
+   ],
+   [
+    "Luca",
+    "{id} won! First place! You beat SRE's rookie!"
+   ],
+   [
+    "Lily",
+    "That'll teach them to look down on us!"
+   ],
+   [
+    "?",
+    "My heart's about to jump out of my chest…",
+    "So… did I pass?"
+   ],
+   [
+    "1Qi",
+    "Catch your breath. We'll celebrate back at base."
+   ],
+   [
+    "1Luca",
+    "Yes! This is going to be our year!"
+   ],
+   [
+    "2Naib",
+    "Yeah. With flying colors."
+   ],
+   [
+    "2Luca",
+    "Whoa. Captain, was that a joke?"
+   ],
+   [
+    "2Naib",
+    "…"
+   ]
+  ]
+ },
+ "rookie_loss": {
+  "thread": "Team",
+  "time": "14:00",
+  "lines": [
+   [
+    "Luca",
+    "{id} is back! Oh no. I think they're taking it pretty hard."
+   ],
+   [
+    "Qi",
+    "This mattered to {id}. @Naib Try not to sound so cold."
+   ],
+   [
+    "Naib",
+    "I wasn't…"
+   ],
+   [
+    "Luca",
+    "Captain, maybe give our rookie a hug?"
+   ],
+   [
+    "Lily",
+    "Luca, are you trying to scare them to death?"
+   ],
+   [
+    "?",
+    "I'm sorry. I let you down.",
+    "Maybe I should leave OPH. You deserve a better rookie."
+   ],
+   [
+    "1Naib",
+    "You didn't. You did well."
+   ],
+   [
+    "1Luca",
+    "See? He almost never comforts anyone!"
+   ],
+   [
+    "2Qi",
+    "One match doesn't decide anything. There's summer ahead. Come eat."
+   ],
+   [
+    "2Lily",
+    "@{id} Absolutely not! You're a great teammate. Don't talk about yourself like that!"
+   ]
+  ]
+ },
+ "introductions": {
+  "thread": "Naib",
+  "time": "17:00",
+  "lines": [
+   [
+    "Naib",
+    "Some people want to meet you."
+   ],
+   [
+    "Naib",
+    "@friend Martha"
+   ],
+   [
+    "Naib",
+    "@friend Tracy"
+   ],
+   [
+    "Naib",
+    "It's up to you. They're the other team captains. Good people."
+   ],
+   [
+    "Naib",
+    "@join IVL"
+   ],
+   [
+    "Naib",
+    "SRE and BLK are in there too. Get to know them."
+   ],
+   [
+    "Naib",
+    "If you find somewhere better for you, I won't hold you back."
+   ]
+  ]
+ },
+ "ivl_intro": {
+  "thread": "IVL",
+  "time": "17:10",
+  "lines": [
+   [
+    "System",
+    "You joined the IVL Scrim Room."
+   ],
+   [
+    "Richard",
+    "OPH's new rookie?"
+   ],
+   [
+    "Luca",
+    "That's right. Let me introduce our golden rookie: {id}!"
+   ],
+   [
+    "Partricia",
+    "Welcome. I'm Partricia, SRE."
+   ],
+   [
+    "Richard",
+    "Richard Sterling."
+   ],
+   [
+    "?",
+    "Wait, THAT Sterling? The incredibly rich one?",
+    "Thanks, everyone. How come you're all in one chat? I thought…"
+   ],
+   [
+    "1Richard",
+    "What other Sterling would it be?"
+   ],
+   [
+    "2Qi",
+    "We play hard against each other, but we get along offstage. A group makes booking scrims easier."
+   ],
+   [
+    "Aesop",
+    "Aesop."
+   ],
+   [
+    "Eli",
+    "I watched you play today. Impressive. OPH has a real shot this year."
+   ],
+   [
+    "Eli",
+    "Eli Clark. Call me Eli. Come meet my owl, Brooke Rose, sometime."
+   ],
+   [
+    "Ganji",
+    "You mean your freight truck? That bird's practically a ball."
+   ],
+   [
+    "Ganji",
+    "I'm Ganji, university cricket team. Eli, Tracy, Aesop, Luca and I go to the same school."
+   ],
+   [
+    "Martha",
+    "@Norton Where are you?"
+   ],
+   [
+    "Richard",
+    "Still asleep. @{id} Norton's one of ours. He plays harasser."
+   ],
+   [
+    "?",
+    "Great to meet everyone!",
+    "You're all so friendly. I thought rival teams would be tense around each other."
+   ],
+   [
+    "2Luca",
+    "We get along. I heard things got pretty ugly between ZQ and GG overseas years ago."
+   ],
+   [
+    "2Lily",
+    "Pretty ugly? Everybody knew those teams hated each other."
+   ]
+  ]
+ },
+ "tracy": {
+  "thread": "Tracy",
+  "time": "17:30",
+  "lines": [
+   [
+    "System",
+    "You added BLK. Tracy."
+   ],
+   [
+    "Tracy",
+    "Nice to meet you! You really stood out today."
+   ],
+   [
+    "Tracy",
+    "Just kidding, but… fancy joining BLK?"
+   ],
+   [
+    "?",
+    "You really ARE kidding, right?!",
+    "Thanks for asking, but I'm already with OPH!"
+   ],
+   [
+    "Tracy",
+    "Haha, you're fun. I see why Luca likes you. See you in summer!"
+   ]
+  ]
+ },
+ "martha": {
+  "thread": "Martha",
+  "time": "17:30",
+  "lines": [
+   [
+    "System",
+    "You added SRE. Martha."
+   ],
+   [
+    "Martha",
+    "Hello. Martha, SRE."
+   ],
+   [
+    "Martha",
+    "You made an impression today."
+   ],
+   [
+    "Martha",
+    "And OPH seems close."
+   ],
+   [
+    "?",
+    "I know you. You're one of the star captains.",
+    "Hi, I'm {id}. What makes you say that?"
+   ],
+   [
+    "Martha",
+    "Nothing in particular. Keep it up."
+   ],
+   [
+    "Martha",
+    "I hope one day you'll consider SRE."
+   ]
+  ]
+ },
+ "boost": {
+  "thread": "IVL",
+  "time": "14:00",
+  "lines": [
+   [
+    "Norton",
+    "A Wolves player got caught cheating and boosting. The league banned him."
+   ],
+   [
+    "Richard",
+    "I never understood boosting. It doesn't even pay much."
+   ],
+   [
+    "Ganji",
+    "Listen to the heir talking. “Doesn't pay much.”"
+   ],
+   [
+    "Richard",
+    "Did I bruise your pride?"
+   ],
+   [
+    "Naib",
+    "A shame. He was a strong player."
+   ],
+   [
+    "Tracy",
+    "He threw his future away."
+   ],
+   [
+    "?",
+    "Is boosting that serious?",
+    "Can he ever play in the league again?"
+   ],
+   [
+    "Tracy",
+    "The league takes it seriously. It ranges from account suspensions to lifetime bans. I doubt he'll come back."
+   ],
+   [
+    "Luca",
+    "Better that way. How are pros supposed to compete against cheats?"
+   ],
+   [
+    "Eli",
+    "@{id} People target rookies, ask them to boost, then report them. Has anyone approached you? Turn them down."
+   ],
+   [
+    "Richard",
+    "Is OPH so broke its players have to boost accounts?"
+   ],
+   [
+    "Partricia",
+    "Shut up, Richard."
+   ]
+  ]
+ },
+ "summer": {
+  "thread": "Partner",
+  "time": "01:00",
+  "lines": [
+   [
+    "Partner",
+    "{summer}"
+   ],
+   [
+    "Partner",
+    "We're glad you came. So many talented trainees left OPH when they saw the pay and working conditions."
+   ],
+   [
+    "Partner",
+    "You're the one who stayed. And look how well you've played. Thank you."
+   ],
+   [
+    "?",
+    "This is my dream. I'll stay unless you send me away.",
+    "No thank-yous between us. We're teammates. We trust each other with our backs!"
+   ],
+   [
+    "Partner",
+    "(*^_^*) You always say things like that."
+   ],
+   [
+    "Partner",
+    "All right, I'll stop. It's been a long day. Sleep early."
+   ],
+   [
+    "Partner",
+    "We've got a lot more matches to play side by side."
+   ]
+  ]
+ },
+ "campus": {
+  "thread": "Luca",
+  "time": "15:00",
+  "lines": [
+   [
+    "Luca",
+    "So? Pretty great campus, right?"
+   ],
+   [
+    "?",
+    "Very. I don't think I'd get in!",
+    "Luca Balsa, genius. Good grades AND a pro career!"
+   ],
+   [
+    "Luca",
+    "Nothing compared to our golden rookie."
+   ],
+   [
+    "Luca",
+    "{praise}"
+   ],
+   [
+    "?",
+    "Really?",
+    "You think I can do it?"
+   ],
+   [
+    "Luca",
+    "Of course!"
+   ],
+   [
+    "Luca",
+    "Also, did you get the milk tea? Qi's already waiting at the gate."
+   ]
+  ]
+ },
+ "scrim": {
+  "thread": "IVL",
+  "time": "19:00",
+  "lines": [
+   [
+    "Martha",
+    "Scrim at eight tonight? @Naib @Tracy"
+   ],
+   [
+    "Naib",
+    "Not eight. Nine works."
+   ],
+   [
+    "Tracy",
+    "Captain Workaholic is pushing practice BACK?"
+   ],
+   [
+    "Qi",
+    "He needs to rest. And eat."
+   ],
+   [
+    "?",
+    "Between us, Qi's keeping the captain in line.",
+    "Our REAL captain got mad."
+   ],
+   [
+    "Naib",
+    "Correct."
+   ],
+   [
+    "Eli",
+    "So that's the hierarchy at OPH? I always thought Qi was gentle."
+   ],
+   [
+    "Luca",
+    "Eli, you've never seen her angry."
+   ],
+   [
+    "Ganji",
+    "But her cooking's amazing. When are you coming back to BLK for a team dinner?"
+   ],
+   [
+    "Aesop",
+    "You're just hungry."
+   ]
+  ]
+ },
+ "truth": {
+  "thread": "Partner",
+  "time": "19:30",
+  "lines": [
+   [
+    "Partner",
+    "Why didn't you tell me?"
+   ],
+   [
+    "Partner",
+    "How long were you going to hide it?"
+   ],
+   [
+    "Partner",
+    "Did you think you were doing something noble for the team?"
+   ],
+   [
+    "Partner",
+    "A player once slipped in the shower and hurt his wrist. He never competed again."
+   ],
+   [
+    "Partner",
+    "Do you even think of us as friends?"
+   ],
+   [
+    "Partner",
+    "Say something. I know you're reading."
+   ],
+   [
+    "?",
+    "I'm sorry… /(ㄒoㄒ)/",
+    "I know I was wrong. Why won't you let it go?"
+   ],
+   [
+    "1Partner",
+    "…"
+   ],
+   [
+    "1Partner",
+    "Don't cry. Next time something hurts, tell me right away. I'll take you to the hospital."
+   ],
+   [
+    "2Partner",
+    "Because I'm worried! Because you might never get to stand on the world stage again!"
+   ],
+   [
+    "2Partner",
+    "Do you know how precious a player's hands are?"
+   ],
+   [
+    "2Partner",
+    "I'm angry today. Please don't let this happen again."
+   ]
+  ]
+ },
+ "autumn": {
+  "thread": "Team",
+  "time": "12:00",
+  "lines": [
+   [
+    "Lily",
+    "The Abyss is almost here."
+   ],
+   [
+    "Luca",
+    "I hope we pass qualification!"
+   ],
+   [
+    "Qi",
+    "Unless you've done something seriously wrong, you'll be fine."
+   ],
+   [
+    "Naib",
+    "Rest up. I want you at your best when the Abyss starts."
+   ],
+   [
+    "Qi",
+    "Where's {id}? Haven't seen you today."
+   ],
+   [
+    "?",
+    "I'm back with hotpot ingredients! Let me help you cook, Qi!",
+    "Here! I was reviewing the match in my room."
+   ],
+   [
+    "Qi",
+    "Such hard workers. I'll cook a send-off dinner. Here's to a winning start!"
+   ],
+   [
+    "Luca",
+    "Yes!"
+   ],
+   [
+    "Naib",
+    "Rest counts too. Autumn's over. Maybe we should take a team trip."
+   ],
+   [
+    "Luca",
+    "Really?! Where? Should we ask BLK along?"
+   ],
+   [
+    "Qi",
+    "Somewhere near Shanghai. The finals are there anyway."
+   ],
+   [
+    "Lily",
+    "Long live Qi!"
+   ]
+  ]
+ },
+ "coach": {
+  "thread": "IVL",
+  "time": "01:00",
+  "lines": [
+   [
+    "Richard",
+    "OPH, what just happened? Why is your coach onstage?"
+   ],
+   [
+    "Partricia",
+    "The rules allow it, but it's… unusual."
+   ],
+   [
+    "Ganji",
+    "Head coach warming up? He's really playing in a suit?"
+   ],
+   [
+    "?",
+    "We only just found out how good he is ourselves…",
+    "Qi had an emergency. We didn't expect Coach to finish picks and bans and then play!"
+   ],
+   [
+    "Luca",
+    "+1"
+   ],
+   [
+    "Lily",
+    "+1"
+   ],
+   [
+    "Naib",
+    "+1"
+   ],
+   [
+    "Tracy",
+    "+1"
+   ],
+   [
+    "Eli",
+    "Captain…?"
+   ],
+   [
+    "Tracy",
+    "Just keeping the chain going."
+   ],
+   [
+    "Tracy",
+    "Anyone hungry? Nanjing Road has great food."
+   ],
+   [
+    "Eli",
+    "At THIS hour?"
+   ],
+   [
+    "Norton",
+    "Night's just getting started. Count me in, Captain Tracy."
+   ],
+   [
+    "Martha",
+    "I'll pass. Have fun."
+   ],
+   [
+    "?",
+    "Yes please! Captain, I want to go too.",
+    "Captain. Captain. Captain."
+   ],
+   [
+    "Naib",
+    "…All right. Don't eat too much."
+   ],
+   [
+    "Richard",
+    "OPH has a lot of rules."
+   ],
+   [
+    "Luca",
+    "That's how our captain shows his love!"
+   ]
+  ]
+ },
+ "qi_sub": {
+  "thread": "Qi",
+  "time": "08:00",
+  "lines": [
+   [
+    "Qi",
+    "I'm sorry, {id}. Tang Si is sick. I need to go see her."
+   ],
+   [
+    "Qi",
+    "I'm sorry I can't play alongside you."
+   ],
+   [
+    "Qi",
+    "I spoke to Coach. He'll find a substitute."
+   ],
+   [
+    "?",
+    "Qi, did Coach mention that HE'S the substitute…?",
+    "Is there some secret OPH rule? Why is our coach a former SRE player?!"
+   ],
+   [
+    "Qi",
+    "?"
+   ],
+   [
+    "Qi",
+    "!!!"
+   ]
+  ]
+ },
+ "mvp": {
+  "thread": "Partner",
+  "time": "21:00",
+  "lines": [
+   [
+    "Partner",
+    "You played beautifully today."
+   ],
+   [
+    "Partner",
+    "MVP! Everyone's talking about you in the group."
+   ],
+   [
+    "?",
+    "If it hadn't been for you…",
+    "We did that together. I couldn't have done it without you."
+   ],
+   [
+    "Partner",
+    "Don't be silly."
+   ],
+   [
+    "Partner",
+    "The future belongs to you."
+   ],
+   [
+    "Partner",
+    "They're making dinner plans again. Relax a little before the final."
+   ]
+  ]
+ },
+ "semi": {
+  "thread": "IVL",
+  "time": "20:37",
+  "lines": [
+   [
+    "Luca",
+    "Pretty slick play today, right?"
+   ],
+   [
+    "Richard",
+    "Decent. Hope you're that confident in the final."
+   ],
+   [
+    "Ganji",
+    "Cocky much?!"
+   ],
+   [
+    "Tracy",
+    "It really was good. None of us saw that last play coming."
+   ],
+   [
+    "Tracy",
+    "Can't figure you out. Mysterious club."
+   ],
+   [
+    "?",
+    "All thanks to our captain's leadership!",
+    "OPH for life!"
+   ],
+   [
+    "Tracy",
+    "Whoops. Looks like you've got a devoted believer."
+   ],
+   [
+    "Martha",
+    "See you in the final. Everyone played well. What a match."
+   ],
+   [
+    "Naib",
+    "See you there."
+   ]
+  ]
+ },
+ "gold": {
+  "thread": "Team",
+  "time": "18:39",
+  "lines": [
+   [
+    "Luca",
+    "We won! WE WON! We're champions!"
+   ],
+   [
+    "Lily",
+    "I'm going to cry. Tears fall, OPH rises!"
+   ],
+   [
+    "Qi",
+    "I'm a little emotional too. Tang Si watched the stream. Dinner's on her."
+   ],
+   [
+    "Naib",
+    "Mm."
+   ],
+   [
+    "?",
+    "Smile, Captain! We just won the championship!",
+    "So THIS is esports. Our signature picks… I'm crying."
+   ],
+   [
+    "1Naib",
+    "I did smile. Check the stream."
+   ],
+   [
+    "2Luca",
+    "Seriously… match point. One last dance with the partner I trusted most!"
+   ],
+   [
+    "Lily",
+    "When that exit gate lit up, it felt like redemption. I'm printing our team photo for the front door!"
+   ]
+  ]
+ },
+ "congrats": {
+  "thread": "IVL",
+  "time": "18:37",
+  "lines": [
+   [
+    "Martha",
+    "Congratulations. Losing was an honor in a match like that."
+   ],
+   [
+    "Richard",
+    "Well played. I'd have picked my signature survivor in that last round too."
+   ],
+   [
+    "Ganji",
+    "Why am I tearing up? You came back on years of trust and practice with your picks. You earned it."
+   ],
+   [
+    "Tracy",
+    "Congrats, OPH. All that work finally paid off."
+   ],
+   [
+    "Aesop",
+    "Congratulations."
+   ],
+   [
+    "Eli",
+    "Congratulations. It took a lot to get here."
+   ],
+   [
+    "Luca",
+    "Still feels like a dream."
+   ],
+   [
+    "?",
+    "Same… We really did it! We beat SRE!",
+    "You're all so kind. Is this what it means to come from the same league?"
+   ],
+   [
+    "1Norton",
+    "Hey, once is enough! Kidding. Congratulations."
+   ],
+   [
+    "Naib",
+    "Thanks, everyone. Let's scrim again. @Luca It's real. We won."
+   ],
+   [
+    "Partricia",
+    "Fair win. See you next year, though."
+   ],
+   [
+    "Qi",
+    "OPH will be ready."
+   ]
+  ]
+ },
+ "silver": {
+  "thread": "Team",
+  "time": "01:54",
+  "lines": [
+   [
+    "Naib",
+    "Take a breath. There's always next year."
+   ],
+   [
+    "Lily",
+    "How many next years do we get?"
+   ],
+   [
+    "?",
+    "We'll get there. Someday…",
+    "Let's try again. What if we make it?"
+   ],
+   [
+    "Qi",
+    "{id} is right. Second this year. We keep going next year."
+   ],
+   [
+    "Me",
+    "Victory will come to OPH!"
+   ],
+   [
+    "Me",
+    "Keep on fighting! We're OPH!"
+   ]
+  ]
+ },
+ "blocked": {
+  "thread": "Partner",
+  "time": "09:00",
+  "lines": [
+   [
+    "Partner",
+    "Are you there?"
+   ],
+   [
+    "Partner",
+    "Come talk to me."
+   ],
+   [
+    "Partner",
+    "If you want to explain, we'll listen."
+   ],
+   [
+    "?",
+    "I'm sorry… It's my fault. I lost my head and let you all down.",
+    "(Say nothing.)"
+   ],
+   [
+    "Partner",
+    "…"
+   ],
+   [
+    "Partner",
+    "You really have changed."
+   ],
+   [
+    "Partner",
+    "Let's leave it here. There's no place for you at OPH anymore."
+   ],
+   [
+    "Partner",
+    "Go."
+   ],
+   [
+    "System",
+    "Your contact blocked you."
+   ]
+  ]
+ },
+ "left": {
+  "thread": "IVL",
+  "time": "11:00",
+  "lines": [
+   [
+    "Martha",
+    "Will you be at the Abyss this year?"
+   ],
+   [
+    "Tracy",
+    "We'll be there. Naib…?"
+   ],
+   [
+    "Naib",
+    "Yes."
+   ],
+   [
+    "Richard",
+    "Wasn't one of your players banned?"
+   ],
+   [
+    "Naib",
+    "Coach will play."
+   ],
+   [
+    "Richard",
+    "Good luck. I hope we'll meet as equals."
+   ],
+   [
+    "Tracy",
+    "OPH is so quiet now."
+   ],
+   [
+    "Eli",
+    "The old {id} wouldn't recognize who they've become."
+   ],
+   [
+    "Eli",
+    "The person who promised to stay with OPH lost sight of why they started."
+   ],
+   [
+    "System",
+    "You left the group."
+   ]
+  ]
+ },
+ "injury": {
+  "thread": "Team",
+  "time": "21:00",
+  "lines": [
+   [
+    "Lily",
+    "What happened?! Why so suddenly?!"
+   ],
+   [
+    "Luca",
+    "{id}, your hand looked off in practice. Has it been hurting all this time?!"
+   ],
+   [
+    "Qi",
+    "Easy, everyone. {id} didn't want to hold us back. Captain's gone to see them."
+   ],
+   [
+    "?",
+    "I'm sorry. I thought I could hold on…",
+    "I know, I know. I'm sorry. Captain already gave me an earful. >M<"
+   ],
+   [
+    "Naib",
+    "Good. Don't let it happen again."
+   ],
+   [
+    "Luca",
+    "You scared me half to death! I'm going to cry!"
+   ],
+   [
+    "Lily",
+    "As long as you're okay. We'll bring the trophy home for you!"
+   ]
+  ]
+ }
+}
