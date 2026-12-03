@@ -1,0 +1,2 @@
+KeepOnFighting.exe/OPH.exe filter=lfs diff=lfs merge=lfs -text
+KeepOnFighting.exe/OPH.pck filter=lfs diff=lfs merge=lfs -text
